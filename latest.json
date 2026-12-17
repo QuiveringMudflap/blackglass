@@ -1,5 +1,5 @@
 {
-  "version": "2.7",
-  "sha256": "4cad4dea4aa0f31e063875c33c98fb3c3a8f6a54dc555b56bffdf7853d717e9d",
-  "notes": "Buttons now sink into the background with a real shadow instead of the droplet. Pills on Home have no outline. The cards under the player start off screen. Shuffle, repeat and Connect follow your theme colour."
+  "version": "2.8",
+  "sha256": "dcc46774e96c0e7b1b195916fe950892790c85fd29169f44569ec24233821837",
+  "notes": "Sharp covers when a pill zooms open. Bigger playlist covers. Darker mini player. Your background stays put when you scroll, with a clean top bar instead of the blur. Slight shadows on names and covers."
 }
