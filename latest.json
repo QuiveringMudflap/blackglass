@@ -1,5 +1,5 @@
 {
-  "version": "2.8",
-  "sha256": "dcc46774e96c0e7b1b195916fe950892790c85fd29169f44569ec24233821837",
-  "notes": "Sharp covers when a pill zooms open. Bigger playlist covers. Darker mini player. Your background stays put when you scroll, with a clean top bar instead of the blur. Slight shadows on names and covers."
+  "version": "2.9",
+  "sha256": "a81eac311bc6726617e6d39cdc1e5e4d21022f81bac1100475b8e5b41d2b30bc",
+  "notes": "The card no longer covers the play button, and stays hidden until you scroll. Squircle cover and ring with matching corners. Glass play button. Centred playlist titles. Softer presses. See-through cards on themes, and no more thin line."
 }
