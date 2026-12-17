@@ -1,5 +1,5 @@
 {
-  "version": "3.4",
-  "sha256": "f67c4102ad41fa23c12fca2a6d67df9e69bc14deb36ea835b9c13d7c8c397c6d",
-  "notes": "Playlist header (name, saves, buttons, play button) fully fades out when you scroll, so nothing sits over your songs."
+  "version": "3.5",
+  "sha256": "3cdf43a3387f261d2a5fefca1c669b8ceac3c8832098a622776fe034418550c0",
+  "notes": "Close arrow and playlist name in the player are gone for real, times move up into that space. Songs with videos get the big cover and squircle bar. Black look tile is actually black."
 }
