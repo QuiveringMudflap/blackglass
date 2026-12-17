@@ -1,5 +1,5 @@
 {
-  "version": "3.1",
-  "sha256": "83225b6201e4c7febe1b5fd3fd6071ed9ef4ed71ba14ecbb1a3ac8ce5227ea3a",
-  "notes": "Steady title on playlists. Buttons slide left where the preview was. Softer cover shadows. Skip and back icons made of glass. Ring back on songs with videos. 3D background always on, follows how you tilt the phone, and drifts more."
+  "version": "3.2",
+  "sha256": "76b77bd99853f167eba5c0dab86e01d36482dda2e08ca1bc02a19947feb33c39",
+  "notes": "Pages clear the top when you scroll. Grainy gradients on the Search squares. Ring keeps its shape between songs. The lyric line in the player stays in its own box."
 }
