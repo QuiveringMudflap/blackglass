@@ -1,5 +1,5 @@
 {
-  "version": "2.6",
-  "sha256": "b494c0ea99fe6d5d8aad469d5532bb86fbd8971a79875a1ec982ba49ff61f633",
-  "notes": "Songs with a looping video no longer leave a black bar when you scroll, in the player or behind the lyrics card. The bar at the top of the player is lighter and softer."
+  "version": "2.7",
+  "sha256": "4cad4dea4aa0f31e063875c33c98fb3c3a8f6a54dc555b56bffdf7853d717e9d",
+  "notes": "Buttons now sink into the background with a real shadow instead of the droplet. Pills on Home have no outline. The cards under the player start off screen. Shuffle, repeat and Connect follow your theme colour."
 }
