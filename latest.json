@@ -1,5 +1,5 @@
 {
-  "version": "2.9",
-  "sha256": "a81eac311bc6726617e6d39cdc1e5e4d21022f81bac1100475b8e5b41d2b30bc",
-  "notes": "The card no longer covers the play button, and stays hidden until you scroll. Squircle cover and ring with matching corners. Glass play button. Centred playlist titles. Softer presses. See-through cards on themes, and no more thin line."
+  "version": "3.0",
+  "sha256": "0b1796815bcd5548390d09239260e2b534ae72dc7a9b38c11b6b8b4989ddb669",
+  "notes": "Pills all the same shape. Softer word shadows, no smudge under headings. Clean top bar on playlists. Glass Queue. No preview button. Cover never over the title, bigger titles. No videos in the player. Ring and background follow your swipe. Glass skip buttons. Squircle covers everywhere."
 }
