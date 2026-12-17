@@ -1,5 +1,5 @@
 {
-  "version": "2.5",
-  "sha256": "0510e491acc26f84577a1e692ce9b7c2a4424bc1c174456dd688451138c932fc",
-  "notes": "Glass Queue, Connect and player cards. Pills zoom into the playlist by its cover. Grain wallpapers that follow your finger. Cover shadow, no more cut-off cover. Themes with your own gradients, including Oskar in black and red."
+  "version": "2.6",
+  "sha256": "b494c0ea99fe6d5d8aad469d5532bb86fbd8971a79875a1ec982ba49ff61f633",
+  "notes": "Songs with a looping video no longer leave a black bar when you scroll, in the player or behind the lyrics card. The bar at the top of the player is lighter and softer."
 }
