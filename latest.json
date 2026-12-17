@@ -1,5 +1,5 @@
 {
-  "version": "3.3",
-  "sha256": "b54fdf4fedba6622d1aab0bd2d18e0a4dc88be1faf1e6b1c0d3c8384809dabc7",
-  "notes": "Pills all squircles, skip/back glass is just the icon shape, preview stays gone, small shadows in the player, background only moves with your finger, video songs keep the big cover and ring. New: background moves to the music, liquid tab bar, hold the cover for lock-in, pull the mini player down to skip, optional song-coloured pages."
+  "version": "3.4",
+  "sha256": "f67c4102ad41fa23c12fca2a6d67df9e69bc14deb36ea835b9c13d7c8c397c6d",
+  "notes": "Playlist header (name, saves, buttons, play button) fully fades out when you scroll, so nothing sits over your songs."
 }
