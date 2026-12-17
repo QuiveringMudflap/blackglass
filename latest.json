@@ -1,5 +1,5 @@
 {
-  "version": "3.2",
-  "sha256": "76b77bd99853f167eba5c0dab86e01d36482dda2e08ca1bc02a19947feb33c39",
-  "notes": "Pages clear the top when you scroll. Grainy gradients on the Search squares. Ring keeps its shape between songs. The lyric line in the player stays in its own box."
+  "version": "3.3",
+  "sha256": "b54fdf4fedba6622d1aab0bd2d18e0a4dc88be1faf1e6b1c0d3c8384809dabc7",
+  "notes": "Pills all squircles, skip/back glass is just the icon shape, preview stays gone, small shadows in the player, background only moves with your finger, video songs keep the big cover and ring. New: background moves to the music, liquid tab bar, hold the cover for lock-in, pull the mini player down to skip, optional song-coloured pages."
 }
