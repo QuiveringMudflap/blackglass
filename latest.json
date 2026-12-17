@@ -1,5 +1,5 @@
 {
-  "version": "3.5",
-  "sha256": "3cdf43a3387f261d2a5fefca1c669b8ceac3c8832098a622776fe034418550c0",
-  "notes": "Close arrow and playlist name in the player are gone for real, times move up into that space. Songs with videos get the big cover and squircle bar. Black look tile is actually black."
+  "version": "3.6",
+  "sha256": "d7bc40623dbe10a464cae38699b6886a1bfe8e07075e54cfb3e44541c381e3aa",
+  "notes": "Playlist cover and name stay while you scroll; the header only fades once your songs reach the top."
 }
