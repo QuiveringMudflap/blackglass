@@ -1,5 +1,5 @@
 {
-  "version": "3.19",
-  "sha256": "49974e3901cd458fe326f1c92737e986fb9dc8783cb8cd86cdda1df58346e98b",
-  "notes": "The wallpaper no longer bounces to the music."
+  "version": "3.20",
+  "sha256": "13b5fdfb73119748a5cd81356e6c172877cbaf9c1e86ef17d761b3efaed721e3",
+  "notes": "Share and the dots on playlists slide over next to download."
 }
