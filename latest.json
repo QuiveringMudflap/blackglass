@@ -1,5 +1,5 @@
 {
-  "version": "3.24",
-  "sha256": "a061ac054ecec6d7a8b3db95be2eec4829d64335c17319422f67d9d09231813b",
-  "notes": "Queue keeps its glass when pulled all the way up. Double-tap either side of the cover to skip. Swiping the cover works every time. Bigger play button. Title and artist taps land on the text."
+  "version": "3.25",
+  "sha256": "6a396e7e58143af0f394e7a40e01f29b817ee2930c04eacc764020a04242e3c5",
+  "notes": "Smart shuffle skips as many in a row as it needs to."
 }
