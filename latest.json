@@ -1,5 +1,5 @@
 {
-  "version": "3.23",
-  "sha256": "434d142e6ca8fbce55f297722b0704c140dd43455f5e01a1f575497a9f171bb0",
-  "notes": "Smart shuffle remembers songs you skip straight away and skips them for you. Swipe the mini player up to jump to your Home shortcuts."
+  "version": "3.24",
+  "sha256": "a061ac054ecec6d7a8b3db95be2eec4829d64335c17319422f67d9d09231813b",
+  "notes": "Queue keeps its glass when pulled all the way up. Double-tap either side of the cover to skip. Swiping the cover works every time. Bigger play button. Title and artist taps land on the text."
 }
