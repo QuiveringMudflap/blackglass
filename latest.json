@@ -1,5 +1,5 @@
 {
-  "version": "3.13",
-  "sha256": "2b7c379904441fbaeef4d00afe1c1d23f0834129a4bf057ea321684b09d4bb76",
-  "notes": "Wallpaper page has a proper background. Hold a wallpaper to leave it out of Surprise me."
+  "version": "3.14",
+  "sha256": "c8edeb9954d807f5c621be7e6f107713aeb60a842020eeb94c00ca5807a7ee8e",
+  "notes": "Pausing a song with a video no longer shrinks and scrambles the whole player."
 }
