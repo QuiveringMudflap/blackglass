@@ -69,7 +69,7 @@ Use the newest iloader. Older versions can't sign LiveContainer properly.
 
 ### 3. Add BlackGlass
 
-1. On your phone, download the newest `BlackGlass-X.X.dylib` from the [`builds`](builds) folder. The newest version number is in [`latest.json`](latest.json).
+1. On your phone, **[download BlackGlass](https://raw.githubusercontent.com/QuiveringMudflap/blackglass/main/builds/BlackGlass-latest.dylib)**. That link is always the newest version. Older versions are in the [`builds`](builds) folder.
 2. In LiveContainer go to the **Tweaks** tab, tap **+** and choose **Create new folder**. Call it `BlackGlass`.
 3. Open that folder, tap **+**, choose **Import tweak** and pick the `.dylib` you downloaded.
 4. Go back to your apps, long-press **Spotify > Settings > Tweak folder** and choose `BlackGlass`.
