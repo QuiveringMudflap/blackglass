@@ -1,5 +1,5 @@
 {
-  "version": "3.20",
-  "sha256": "13b5fdfb73119748a5cd81356e6c172877cbaf9c1e86ef17d761b3efaed721e3",
-  "notes": "Share and the dots on playlists slide over next to download."
+  "version": "3.21",
+  "sha256": "251d09ae668edfcbda10f24e6dc8a73688f8fb0559a0a4a39d86d46d1c98deb7",
+  "notes": "Search squares each get their own pattern in their own colour."
 }
