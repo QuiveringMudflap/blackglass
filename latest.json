@@ -1,5 +1,5 @@
 {
-  "version": "3.6",
-  "sha256": "d7bc40623dbe10a464cae38699b6886a1bfe8e07075e54cfb3e44541c381e3aa",
-  "notes": "Playlist cover and name stay while you scroll; the header only fades once your songs reach the top."
+  "version": "3.7",
+  "sha256": "e2a498cf53c4e8e4cffc8fc0ea80c4344ea15d49640028562b27f975dd53b013",
+  "notes": "Lock-in is gone. Hold the player cover or a playlist/album cover to see it big: pinch or double-tap to zoom, drag down to close, save button."
 }
