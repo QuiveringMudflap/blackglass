@@ -1,5 +1,5 @@
 {
-  "version": "3.21",
-  "sha256": "251d09ae668edfcbda10f24e6dc8a73688f8fb0559a0a4a39d86d46d1c98deb7",
-  "notes": "Search squares each get their own pattern in their own colour."
+  "version": "3.22",
+  "sha256": "ad3e14565c17911973683840c89815b6c4260316e3a6f9ee08ab525ad2718ac3",
+  "notes": "Buttons inside glass pills press in the pill's own shape."
 }
