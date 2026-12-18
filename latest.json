@@ -1,5 +1,5 @@
 {
-  "version": "3.12",
-  "sha256": "6565f3f64fb7a4d2a18873f74871d864fbf2521a711fab7c80de83bd744711fb",
-  "notes": "Skip and back are glass-shaped icons with no boxes. The short-video row on Home is gone."
+  "version": "3.13",
+  "sha256": "2b7c379904441fbaeef4d00afe1c1d23f0834129a4bf057ea321684b09d4bb76",
+  "notes": "Wallpaper page has a proper background. Hold a wallpaper to leave it out of Surprise me."
 }
