@@ -1,8 +1,12 @@
 {
-  "version": "3.29",
-  "sha256": "b90c298cd23f9ff88fabdf5ac8aa60cc10fd0bfba81a3b823ae4d3f1705232f8",
-  "notes": "More space between the song title and the queue and save buttons.",
+  "version": "3.30",
+  "sha256": "3d6dc179d4706a066a690e990093568966e3e75464e20554f174364d5a02a6ff",
+  "notes": "Connect sheet is clear glass. New Lab switch in Settings: Cover Flow when you swipe songs, and rings of light when you touch the player's wallpaper.",
   "history": [
+    {
+      "version": "3.30",
+      "notes": "Connect sheet is clear glass. New Lab switch in Settings: Cover Flow when you swipe songs, and rings of light when you touch the player's wallpaper."
+    },
     {
       "version": "3.29",
       "notes": "More space between the song title and the queue and save buttons."
