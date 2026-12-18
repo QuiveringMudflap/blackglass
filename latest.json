@@ -1,5 +1,5 @@
 {
-  "version": "3.9",
-  "sha256": "09dc2c66451d7b0ac3147ee5bb5baa35e0b7f9e271e2e886ab9788134871f552",
-  "notes": "No more blank strip at the top of Home when you scroll."
+  "version": "3.10",
+  "sha256": "81c9087597768c8c031fcf2cb8d61061b9f2bef275c1286f679bc9217781589f",
+  "notes": "If a newer version comes out while one is waiting for a restart, it grabs the newer one instead of getting stuck."
 }
