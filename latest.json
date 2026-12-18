@@ -1,5 +1,5 @@
 {
-  "version": "3.26",
-  "sha256": "dbe826df99e9ec2c1f140054d3e0b1b706270302deb9d63b0890e42a08838e41",
-  "notes": "No more dark box above the title when you tap it; the title itself takes the tap."
+  "version": "3.27",
+  "sha256": "84fde650413e5a57f9012494dae6613999f409909764e6230647cdb71d3cecce",
+  "notes": "It's New Music Friday is hidden on Home."
 }
