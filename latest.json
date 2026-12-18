@@ -1,5 +1,5 @@
 {
-  "version": "3.10",
-  "sha256": "81c9087597768c8c031fcf2cb8d61061b9f2bef275c1286f679bc9217781589f",
-  "notes": "If a newer version comes out while one is waiting for a restart, it grabs the newer one instead of getting stuck."
+  "version": "3.11",
+  "sha256": "2cca761220bd09f014d1bc00d1070ccd79e274d2bf6d0329a08c4f71f52c4a22",
+  "notes": "Hides Classic Queer Albums cards and shelves."
 }
