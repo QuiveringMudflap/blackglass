@@ -1,5 +1,5 @@
 {
-  "version": "3.14",
-  "sha256": "c8edeb9954d807f5c621be7e6f107713aeb60a842020eeb94c00ca5807a7ee8e",
-  "notes": "Pausing a song with a video no longer shrinks and scrambles the whole player."
+  "version": "3.15",
+  "sha256": "1f5dc3c7cc65d40a4795d9ebeac5aaef96d333c017dcfd6b7b1dc2e5ec8df65d",
+  "notes": "Wallpaper stays when you scroll down the player. Queue button left of the title, matching the save button. Video songs lose the extra small cover. Playlist preview never flashes."
 }
