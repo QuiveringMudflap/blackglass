@@ -1,5 +1,5 @@
 {
-  "version": "3.8",
-  "sha256": "7bfeabb9eb57ba42a619efde9298270a236e296151cd6890de846bec978fe6ad",
-  "notes": "Home pills shrink their picture before it loads, so no flat sides. Search squares found more ways. Video songs hide the small thumbnail. Pull the mini player down and the next song rises behind it. Jelly tab bar. Music pulse listens in more places."
+  "version": "3.9",
+  "sha256": "09dc2c66451d7b0ac3147ee5bb5baa35e0b7f9e271e2e886ab9788134871f552",
+  "notes": "No more blank strip at the top of Home when you scroll."
 }
