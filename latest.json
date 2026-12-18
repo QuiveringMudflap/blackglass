@@ -1,5 +1,5 @@
 {
-  "version": "3.17",
-  "sha256": "e0885a7f6928b69116cf1a7dbae0986185590be611d5d7df52ed47d7772f1795",
-  "notes": "Grain sits on top of pages now, so glass doesn't stretch it. Search squares get one more way to be found."
+  "version": "3.18",
+  "sha256": "f7ea313afa580b8739cb6a5894815c5d19f5787af59456f8b6aea2392a8e29d5",
+  "notes": "The small cover next to the title is gone for good."
 }
