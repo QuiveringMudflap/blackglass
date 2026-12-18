@@ -1,5 +1,5 @@
 {
-  "version": "3.22",
-  "sha256": "ad3e14565c17911973683840c89815b6c4260316e3a6f9ee08ab525ad2718ac3",
-  "notes": "Buttons inside glass pills press in the pill's own shape."
+  "version": "3.23",
+  "sha256": "434d142e6ca8fbce55f297722b0704c140dd43455f5e01a1f575497a9f171bb0",
+  "notes": "Smart shuffle remembers songs you skip straight away and skips them for you. Swipe the mini player up to jump to your Home shortcuts."
 }
