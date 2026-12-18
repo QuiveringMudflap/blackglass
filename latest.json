@@ -1,5 +1,5 @@
 {
-  "version": "3.25",
-  "sha256": "6a396e7e58143af0f394e7a40e01f29b817ee2930c04eacc764020a04242e3c5",
-  "notes": "Smart shuffle skips as many in a row as it needs to."
+  "version": "3.26",
+  "sha256": "dbe826df99e9ec2c1f140054d3e0b1b706270302deb9d63b0890e42a08838e41",
+  "notes": "No more dark box above the title when you tap it; the title itself takes the tap."
 }
