@@ -1,8 +1,12 @@
 {
-  "version": "3.30",
-  "sha256": "3d6dc179d4706a066a690e990093568966e3e75464e20554f174364d5a02a6ff",
-  "notes": "Connect sheet is clear glass. New Lab switch in Settings: Cover Flow when you swipe songs, and rings of light when you touch the player's wallpaper.",
+  "version": "3.31",
+  "sha256": "7480092d0c0e654407932034e2ab86e3de4a0eefcb772fd319b69bddbd1220d9",
+  "notes": "Spotify's pop-up offers (like the Audiobooks+ one) now close themselves the moment they show up. Toggle in Settings: Close Spotify's pop-up offers.",
   "history": [
+    {
+      "version": "3.31",
+      "notes": "Spotify's pop-up offers (like the Audiobooks+ one) now close themselves the moment they show up. Toggle in Settings: Close Spotify's pop-up offers."
+    },
     {
       "version": "3.30",
       "notes": "Connect sheet is clear glass. New Lab switch in Settings: Cover Flow when you swipe songs, and rings of light when you touch the player's wallpaper."
