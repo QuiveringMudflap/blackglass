@@ -1,5 +1,15 @@
 {
-  "version": "3.27",
-  "sha256": "84fde650413e5a57f9012494dae6613999f409909764e6230647cdb71d3cecce",
-  "notes": "It's New Music Friday is hidden on Home."
+  "version": "3.28",
+  "sha256": "a24fab64a9a80e59f3c15cca367609ddfa834b0181646c5904564609a7e8c052",
+  "notes": "BlackGlass now checks for updates by itself every few minutes and pops up with what's new.",
+  "history": [
+    {
+      "version": "3.28",
+      "notes": "BlackGlass now checks for updates by itself every few minutes and pops up with what's new."
+    },
+    {
+      "version": "3.27",
+      "notes": "It's New Music Friday is hidden on Home."
+    }
+  ]
 }
