@@ -1,8 +1,12 @@
 {
-  "version": "3.31",
-  "sha256": "7480092d0c0e654407932034e2ab86e3de4a0eefcb772fd319b69bddbd1220d9",
-  "notes": "Spotify's pop-up offers (like the Audiobooks+ one) now close themselves the moment they show up. Toggle in Settings: Close Spotify's pop-up offers.",
+  "version": "3.32",
+  "sha256": "9045ad424630444ae65b3b3111917262f7e618a5f0263c15c032dd6375579030",
+  "notes": "The 'turn on push notifications' nag now closes itself too. Pop-ups that came out white with white text get a dark card so you can read them.",
   "history": [
+    {
+      "version": "3.32",
+      "notes": "The 'turn on push notifications' nag now closes itself too. Pop-ups that came out white with white text get a dark card so you can read them."
+    },
     {
       "version": "3.31",
       "notes": "Spotify's pop-up offers (like the Audiobooks+ one) now close themselves the moment they show up. Toggle in Settings: Close Spotify's pop-up offers."
