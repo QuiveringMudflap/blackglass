@@ -1,8 +1,12 @@
 {
-  "version": "3.61",
-  "sha256": "39e0209cac3be04be3b4ee467737caa78c30601b557546b9c01494a258eafd6e",
-  "notes": "Album covers in Rewind. Your own play count under every song's title, and in the player. The lyrics card's buttons aren't cut off any more. Playlist buttons sit evenly, and pressing the Add and Sort strip no longer dents all of it.",
+  "version": "3.62",
+  "sha256": "0034f49f53f1a6ae4feb214c886293e70f8cd2044a99568ca40e85564e494c0c",
+  "notes": "A movie start: the camera creeps up on the logo while Spotify loads, light runs across it, then you fly through it into Home.",
   "history": [
+    {
+      "version": "3.62",
+      "notes": "A movie start: the camera creeps up on the logo while Spotify loads, light runs across it, then you fly through it into Home."
+    },
     {
       "version": "3.61",
       "notes": "Album covers in Rewind. Your own play count under every song's title, and in the player. The lyrics card's buttons aren't cut off any more. Playlist buttons sit evenly, and pressing the Add and Sort strip no longer dents all of it."
@@ -58,10 +62,6 @@
     {
       "version": "3.48",
       "notes": "Artist pages cleaned up: no more Clips, no dark bands behind cards, the photo melts into the background, lists fade out at the top instead of being cut off, and cards share the same round corners."
-    },
-    {
-      "version": "3.47",
-      "notes": "Crash reports now name what broke. If BlackGlass crashes twice in the same spot soon after opening, it turns the player redesign off by itself, then sits out completely if that isn't enough, until the next update."
     }
   ]
 }
