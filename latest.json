@@ -1,8 +1,12 @@
 {
-  "version": "3.86",
-  "sha256": "bd0a0cebf9b39a3e25543f53f420a1523fdd026a818ef32b17057bde22384841",
-  "notes": "A living Search page: the background and every square flow like slow heat and warm up where you touch. Tap an artist's name in a playlist to open their page. The owner's name and the three dots at the top of a playlist stay where they belong.",
+  "version": "3.87",
+  "sha256": "3cb228243bb9d32028563dd97275f15ce548f12bdc049c34c11fd4ec58772638",
+  "notes": "Queue, Connect and the menus are frosted glass that shows what's behind them, without the theme's colour, and their corners fit.",
   "history": [
+    {
+      "version": "3.87",
+      "notes": "Queue, Connect and the menus are frosted glass that shows what's behind them, without the theme's colour, and their corners fit."
+    },
     {
       "version": "3.86",
       "notes": "A living Search page: the background and every square flow like slow heat and warm up where you touch. Tap an artist's name in a playlist to open their page. The owner's name and the three dots at the top of a playlist stay where they belong."
@@ -58,10 +62,6 @@
     {
       "version": "3.73",
       "notes": "Play counts animate to their next number, with eight styles to pick from (Settings, Home and playlists, Number animation). Your own plays get lighter the more you've played a song."
-    },
-    {
-      "version": "3.72",
-      "notes": "Sort a playlist by goodness, and flip any order, from Spotify's own Sort menu. Play counts move from today. Song count beside the hours. Small shadow behind the clock while you scroll. The filters on Home aren't cut in half any more."
     }
   ]
 }
