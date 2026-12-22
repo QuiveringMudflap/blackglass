@@ -1,8 +1,12 @@
 {
-  "version": "3.64",
-  "sha256": "ca6150f099af514e54343c350d58e7e73da4695ad54831612117a25e9fac818c",
-  "notes": "The start-up logo stays perfectly sharp as you fly in, and you go through one of its gaps with Home already on the other side. No fade.",
+  "version": "3.65",
+  "sha256": "38cb75f5609d33e38342e4454d65cc80c07acf4c44c80b32002813fe982c6cd1",
+  "notes": "A proper camera move at start-up: a breath back, a dive through the very middle of the logo, then slow motion as Home settles. The dark ring round the logo is gone.",
   "history": [
+    {
+      "version": "3.65",
+      "notes": "A proper camera move at start-up: a breath back, a dive through the very middle of the logo, then slow motion as Home settles. The dark ring round the logo is gone."
+    },
     {
       "version": "3.64",
       "notes": "The start-up logo stays perfectly sharp as you fly in, and you go through one of its gaps with Home already on the other side. No fade."
@@ -58,10 +62,6 @@
     {
       "version": "3.51",
       "notes": "Every song in a playlist has a goodness gauge from 0 to 100%: how often shuffle plays it. Tap it to rate the song yourself. The three-dots menu has Reset goodness and Rate. Songs now scroll right off the top of the phone instead of fading out."
-    },
-    {
-      "version": "3.50",
-      "notes": "Play counts on song rows everywhere, like on desktop. Show all next to Popular lists every song by an artist, most played first, with its plays. The Follow button sits where it should with matching glass, and the artist photo fades out fully instead of ending in a line."
     }
   ]
 }
