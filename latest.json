@@ -1,8 +1,12 @@
 {
-  "version": "3.73",
-  "sha256": "b736ee0942398e932d73bc6e7640a7ab47aae0428b1b3a233a021acb9f57c798",
-  "notes": "Play counts animate to their next number, with eight styles to pick from (Settings, Home and playlists, Number animation). Your own plays get lighter the more you've played a song.",
+  "version": "3.74",
+  "sha256": "c0da17c681112ea9cfe369737b8a78c8edecc32db0af34aed97cc30f655cb608",
+  "notes": "Menus and other pull-up pages keep one dark frosted background, at every height and while you drag them. The goodness row matches the rows around it. Play counts use Drop, with less movement.",
   "history": [
+    {
+      "version": "3.74",
+      "notes": "Menus and other pull-up pages keep one dark frosted background, at every height and while you drag them. The goodness row matches the rows around it. Play counts use Drop, with less movement."
+    },
     {
       "version": "3.73",
       "notes": "Play counts animate to their next number, with eight styles to pick from (Settings, Home and playlists, Number animation). Your own plays get lighter the more you've played a song."
@@ -58,10 +62,6 @@
     {
       "version": "3.60",
       "notes": "The heart is simply on or off. Fixed a settings row that got a goodness ring over its words."
-    },
-    {
-      "version": "3.59",
-      "notes": "The dent when you press a button has the same corners as the button."
     }
   ]
 }
