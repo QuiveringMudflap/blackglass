@@ -59,8 +59,8 @@ final class BlackGlassTests: XCTestCase {
     func test06_swipeUpShortcuts() {
         start(); drag(0, -70); Thread.sleep(forTimeInterval: 0.6)
         XCTAssertTrue(app.staticTexts["Jump to"].exists); shot("shortcuts")
-        let p = app.staticTexts.matching(identifier: "Mix 3").allElementsBoundByIndex.last
-        XCTAssertNotNil(p); p?.tap(); Thread.sleep(forTimeInterval: 1.5)
+        app.coordinate(withNormalizedOffset: .zero).withOffset(CGVector(dx: 106, dy: 544)).tap(); Thread.sleep(forTimeInterval: 1.5)
+        XCTAssertTrue(events().contains { $0.what == "pillPressed pill 2" }, "must open the one that was picked: \(events().map(\.what))")
         XCTAssertTrue(events().contains { $0.what == "pageOpen" }, "picking a shortcut must open it")
         measure("Shortcut, tap to playlist open", "touchUp", "pageOpen")
     }
@@ -76,6 +76,21 @@ final class BlackGlassTests: XCTestCase {
         start(); app.buttons["pill 2"].tap(); Thread.sleep(forTimeInterval: 1.5)
         XCTAssertTrue(events().contains { $0.what == "pageOpen" }); shot("playlist")
         measure("Home pill, tap to playlist open", "touchUp", "pageOpen")
+        measure("Home pill, tap to cover settled", "touchUp", "pageClear")
+    }
+    func test12_pageWithoutCoverIsClearFast() {
+        start(); app.buttons["pill 7"].tap(); Thread.sleep(forTimeInterval: 3); shot("nocover")
+        let e = events()
+        guard let a = e.first(where: { $0.what.hasPrefix("pillPressed") }), let b = e.first(where: { $0.what == "pageClear" }) else { XCTFail("no page"); return }
+        XCTAssertLessThan(b.t - a.t, 1.4, "a cover sat on top of the songs")
+        measure("Page with no cover, tap to clear", "touchUp", "pageClear")
+    }
+    func test13_mixedSwipesFast() {
+        start()
+        for _ in 0..<5 { drag(0, 45, 900); drag(100, 0) }
+        Thread.sleep(forTimeInterval: 1.5)
+        let l = events().last!
+        XCTAssertEqual(l.song, 7, "five skips, five restarts, mixed"); XCTAssertEqual(l.restarts, 5); XCTAssertEqual(l.swiped, 0)
     }
     func test09_offerClosesItself() {
         start("offer"); Thread.sleep(forTimeInterval: 3)

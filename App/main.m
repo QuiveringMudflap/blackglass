@@ -37,10 +37,10 @@ static void go(int to) {
 @end
 @implementation Win
 - (void)sendEvent:(UIEvent *)e {
-    [super sendEvent:e];
     UITouch *t = e.allTouches.anyObject;
     if (e.type == UIEventTypeTouches && t.phase == UITouchPhaseBegan) note(@"touchDown");
     if (e.type == UIEventTypeTouches && (t.phase == UITouchPhaseEnded || t.phase == UITouchPhaseCancelled)) note(@"touchUp");
+    [super sendEvent:e];
 }
 @end
 
@@ -94,7 +94,7 @@ __attribute__((objc_runtime_name("NowPlaying_ViewPageImpl.NowPlayingOverlayConta
     [self.view addSubview:p.view];
     [p didMoveToParentViewController:self];
     UIButton *x = [UIButton buttonWithType:UIButtonTypeSystem];
-    x.frame = CGRectMake(12, 60, 60, 44);
+    x.frame = CGRectMake(160, UIScreen.mainScreen.bounds.size.height - 110, 80, 44); // BlackGlass hides the one up top on purpose
     x.accessibilityIdentifier = @"closePlayer";
     [x setTitle:@"Close" forState:UIControlStateNormal];
     [x addTarget:self action:@selector(bye) forControlEvents:UIControlEventTouchUpInside];
@@ -166,9 +166,28 @@ __attribute__((objc_runtime_name("Mock.InteractableLayoutBackingButton")))
 @end
 
 @interface List : UITableViewController
+@property (nonatomic) BOOL plain;
+@property (nonatomic) CADisplayLink *eye;
 @end
 @implementation List
-- (void)viewDidLoad { [super viewDidLoad]; [self.tableView registerClass:UITableViewCell.class forCellReuseIdentifier:@"r"]; self.tableView.rowHeight = 64; self.tableView.accessibilityIdentifier = @"playlist"; }
+- (void)viewDidLoad { [super viewDidLoad]; [self.tableView registerClass:UITableViewCell.class forCellReuseIdentifier:@"r"]; self.tableView.rowHeight = 64; self.tableView.accessibilityIdentifier = @"playlist";
+    if (!_plain) {
+        CGFloat W = UIScreen.mainScreen.bounds.size.width;
+        UIView *h = [[UIView alloc] initWithFrame:CGRectMake(0, 0, W, 330)];
+        UIImageView *c = [[UIImageView alloc] initWithImage:cover(2, 600)];
+        c.frame = CGRectMake((W - 260) / 2, 40, 260, 260);
+        [h addSubview:c];
+        self.tableView.tableHeaderView = h;
+    }
+    _eye = [CADisplayLink displayLinkWithTarget:self selector:@selector(look)];
+    [_eye addToRunLoop:NSRunLoop.mainRunLoop forMode:NSRunLoopCommonModes];
+}
+- (void)look { // when nothing is left flying over the page
+    for (UIView *v in self.navigationController.view.subviews) if ([v isKindOfClass:UIImageView.class] && v.bounds.size.width > 100) return;
+    if (!self.view.window) return;
+    [_eye invalidate];
+    note(@"pageClear");
+}
 - (void)viewDidAppear:(BOOL)a { [super viewDidAppear:a]; note(@"pageOpen"); }
 - (NSInteger)tableView:(UITableView *)t numberOfRowsInSection:(NSInteger)s { return 60; }
 - (UITableViewCell *)tableView:(UITableView *)t cellForRowAtIndexPath:(NSIndexPath *)i {
@@ -197,11 +216,11 @@ __attribute__((objc_runtime_name("Mock.InteractableLayoutBackingButton")))
         UILabel *l = [[UILabel alloc] initWithFrame:CGRectMake(64, 0, w - 70, 56)];
         l.text = [NSString stringWithFormat:@"Mix %d", i + 1]; l.textColor = UIColor.whiteColor; l.font = [UIFont boldSystemFontOfSize:13];
         [b addSubview:l];
-        [b addTarget:self action:@selector(open) forControlEvents:UIControlEventTouchUpInside];
+        [b addTarget:self action:@selector(open:) forControlEvents:UIControlEventTouchUpInside];
         [self.view addSubview:b];
     }
 }
-- (void)open { note(@"pillPressed"); [self.navigationController pushViewController:[List new] animated:YES]; }
+- (void)open:(UIButton *)b { note([@"pillPressed " stringByAppendingString:b.accessibilityLabel]); List *l = [List new]; l.plain = [b.accessibilityLabel hasSuffix:@"7"]; [self.navigationController pushViewController:l animated:YES]; }
 @end
 
 @interface Popup : UIViewController
