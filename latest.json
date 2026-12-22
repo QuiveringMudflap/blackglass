@@ -1,8 +1,12 @@
 {
-  "version": "3.65",
-  "sha256": "38cb75f5609d33e38342e4454d65cc80c07acf4c44c80b32002813fe982c6cd1",
-  "notes": "A proper camera move at start-up: a breath back, a dive through the very middle of the logo, then slow motion as Home settles. The dark ring round the logo is gone.",
+  "version": "3.66",
+  "sha256": "469364ee3b3a82b5d0797f881dbb1407d330ed67c35bc6a79f81cf162adfe79d",
+  "notes": "The player shows the song's goodness: a ring round the heart, and the number under the artist. Tap the number to change it.",
   "history": [
+    {
+      "version": "3.66",
+      "notes": "The player shows the song's goodness: a ring round the heart, and the number under the artist. Tap the number to change it."
+    },
     {
       "version": "3.65",
       "notes": "A proper camera move at start-up: a breath back, a dive through the very middle of the logo, then slow motion as Home settles. The dark ring round the logo is gone."
@@ -58,10 +62,6 @@
     {
       "version": "3.52",
       "notes": "Friends list uses Spotify's current listening feed, so everyone in Spotify's own friends row should show here too. Each friend has the cover of their song on their picture, and a ring while they're listening right now."
-    },
-    {
-      "version": "3.51",
-      "notes": "Every song in a playlist has a goodness gauge from 0 to 100%: how often shuffle plays it. Tap it to rate the song yourself. The three-dots menu has Reset goodness and Rate. Songs now scroll right off the top of the phone instead of fading out."
     }
   ]
 }
