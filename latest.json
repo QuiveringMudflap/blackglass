@@ -1,8 +1,12 @@
 {
-  "version": "3.46",
-  "sha256": "efd623a5c345a84f70e039d6bb808ff728bb49c5b0542ca87ecdb94355b40da5",
-  "notes": "Fixes several bugs that could crash the app at random or when opening the player. If it still crashes twice in a row soon after opening, BlackGlass now switches parts off by itself so you can keep using it. Swiping the mini player down skips straight away with a small bounce. The crash pop-up stays until you answer it.",
+  "version": "3.47",
+  "sha256": "06fedece7b94e08fc5affb71d4c0f403fe469f06aeae5c8637aa165dccceb240",
+  "notes": "Crash reports now name what broke. If BlackGlass crashes twice in the same spot soon after opening, it turns the player redesign off by itself, then sits out completely if that isn't enough, until the next update.",
   "history": [
+    {
+      "version": "3.47",
+      "notes": "Crash reports now name what broke. If BlackGlass crashes twice in the same spot soon after opening, it turns the player redesign off by itself, then sits out completely if that isn't enough, until the next update."
+    },
     {
       "version": "3.46",
       "notes": "Fixes several bugs that could crash the app at random or when opening the player. If it still crashes twice in a row soon after opening, BlackGlass now switches parts off by itself so you can keep using it. Swiping the mini player down skips straight away with a small bounce. The crash pop-up stays until you answer it."
@@ -58,10 +62,6 @@
     {
       "version": "3.32",
       "notes": "The 'turn on push notifications' nag now closes itself too. Pop-ups that came out white with white text get a dark card so you can read them."
-    },
-    {
-      "version": "3.31",
-      "notes": "Spotify's pop-up offers (like the Audiobooks+ one) now close themselves the moment they show up. Toggle in Settings: Close Spotify's pop-up offers."
     }
   ]
 }
