@@ -1,8 +1,12 @@
 {
-  "version": "3.39",
-  "sha256": "320da60eda11bedbc3497f5e118fc20e8849ba16befd88f724a9064bcccae29d",
-  "notes": "Cyber sigil fixes: Spotify's Home no longer shows through ours, covers show up instead of black slabs, and the grey strip above the tabs is gone. The Jam bar matches the mini player now, in both themes.",
+  "version": "3.40",
+  "sha256": "2cff784068d1cebf3932cd4154b2c9470c8ad0a617b57b827b4cee4b89b10906",
+  "notes": "Cyber sigil has new fonts: jagged metal lettering for titles, sharp techy lettering for the small stuff. Drop shadows behind everything: words, covers, slabs, icons, thorns and the tab bar.",
   "history": [
+    {
+      "version": "3.40",
+      "notes": "Cyber sigil has new fonts: jagged metal lettering for titles, sharp techy lettering for the small stuff. Drop shadows behind everything: words, covers, slabs, icons, thorns and the tab bar."
+    },
     {
       "version": "3.39",
       "notes": "Cyber sigil fixes: Spotify's Home no longer shows through ours, covers show up instead of black slabs, and the grey strip above the tabs is gone. The Jam bar matches the mini player now, in both themes."
