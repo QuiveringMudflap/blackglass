@@ -1,8 +1,12 @@
 {
-  "version": "3.57",
-  "sha256": "8a399ddb9d60248caf38ada3f79a4a8c0377fad71a22f129d70b0c0a39af2c17",
-  "notes": "The friends button by Home's filters is gone, since friends are across the top now.",
+  "version": "3.58",
+  "sha256": "c2c85fba710cf366ba3be41868bc95da5206677b34ed4741a01be75417f80632",
+  "notes": "Artist pictures on Home are cropped instead of squeezed, and smoother. A song at 50 goodness looks like normal; lower gets darker, higher gets brighter.",
   "history": [
+    {
+      "version": "3.58",
+      "notes": "Artist pictures on Home are cropped instead of squeezed, and smoother. A song at 50 goodness looks like normal; lower gets darker, higher gets brighter."
+    },
     {
       "version": "3.57",
       "notes": "The friends button by Home's filters is gone, since friends are across the top now."
@@ -58,10 +62,6 @@
     {
       "version": "3.44",
       "notes": "Background speed slider in Settings > Player, from still to 5x. It starts a bit faster than before. The big playlist cover keeps one size while you scroll, always stays clear of the title, and has its glass edge back instead of the drop shadow."
-    },
-    {
-      "version": "3.43",
-      "notes": "The next songs' covers load ahead of time, so the right one is on the back when you turn the player cover. The old cover no longer blinks back after a skip, the turning cover stays inside its ring, its edge matches the cover it belongs to, and the title fades instead of snapping. New in Settings > Help: record stutters for 30 seconds."
     }
   ]
 }
