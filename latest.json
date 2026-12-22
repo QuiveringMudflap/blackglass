@@ -1,8 +1,12 @@
 {
-  "version": "3.63",
-  "sha256": "f051bb3bd517575dc4240b7d61f0903978189e52238badd2cb839eada68346bc",
-  "notes": "The movie start finds Spotify's loading screen more reliably, and the report says what it saw.",
+  "version": "3.64",
+  "sha256": "ca6150f099af514e54343c350d58e7e73da4695ad54831612117a25e9fac818c",
+  "notes": "The start-up logo stays perfectly sharp as you fly in, and you go through one of its gaps with Home already on the other side. No fade.",
   "history": [
+    {
+      "version": "3.64",
+      "notes": "The start-up logo stays perfectly sharp as you fly in, and you go through one of its gaps with Home already on the other side. No fade."
+    },
     {
       "version": "3.63",
       "notes": "The movie start finds Spotify's loading screen more reliably, and the report says what it saw."
@@ -58,10 +62,6 @@
     {
       "version": "3.50",
       "notes": "Play counts on song rows everywhere, like on desktop. Show all next to Popular lists every song by an artist, most played first, with its plays. The Follow button sits where it should with matching glass, and the artist photo fades out fully instead of ending in a line."
-    },
-    {
-      "version": "3.49",
-      "notes": "Smart shuffle only learns from swiping the mini player down and double-tapping beside the cover. Playlist covers are smaller, no longer flicker between two sizes, and nothing darkens them. The gap between save and share is closed."
     }
   ]
 }
