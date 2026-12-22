@@ -1,8 +1,12 @@
 {
-  "version": "3.55",
-  "sha256": "5323cd824945f1e090dc58d0bf10b62a2108351865ee1aa0ed384936687aa461",
-  "notes": "Goodness starts at 50, goes up as you listen with no limit, and dims or brightens each song. A small heart between the times in the player. The Reset goodness row in the song menu shows now, and the menu's top is no longer cut off.",
+  "version": "3.56",
+  "sha256": "c59f20262f047cf4d7a5b2ec09b1a5287344c28d4c5cd0bb3b1a527f0b2dfbd5",
+  "notes": "Artists on Home use their square pictures. Drop shadows are gone from names, covers and icons. The goodness row only shows in a song's menu, not in Queue. Songs with a video get a cover that fits above the controls. Friends row on Home stays in view.",
   "history": [
+    {
+      "version": "3.56",
+      "notes": "Artists on Home use their square pictures. Drop shadows are gone from names, covers and icons. The goodness row only shows in a song's menu, not in Queue. Songs with a video get a cover that fits above the controls. Friends row on Home stays in view."
+    },
     {
       "version": "3.55",
       "notes": "Goodness starts at 50, goes up as you listen with no limit, and dims or brightens each song. A small heart between the times in the player. The Reset goodness row in the song menu shows now, and the menu's top is no longer cut off."
@@ -58,10 +62,6 @@
     {
       "version": "3.42",
       "notes": "Fixes a likely crash in song tracking and cuts the sigil theme's memory use. If Spotify crashes, the next launch offers a report you can copy and paste to Claude. It's also in Settings > Help."
-    },
-    {
-      "version": "3.41",
-      "notes": "Cyber sigil is back to the default font. Shadows stay."
     }
   ]
 }
