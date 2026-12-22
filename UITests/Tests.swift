@@ -19,6 +19,16 @@ final class BlackGlassTests: XCTestCase {
         XCTAssertTrue(events().contains { $0.what == "ready" }, "app and plugin did not start: \(events().map(\.what))")
         Thread.sleep(forTimeInterval: 1.2)
     }
+    // Waits for something to happen rather than guessing how slow the machine is today.
+    @discardableResult func until(_ most: Double = 12, _ ok: ([Ev]) -> Bool) -> Bool {
+        let end = Date().addingTimeInterval(most)
+        while Date() < end { if ok(events()) { return true }; Thread.sleep(forTimeInterval: 0.1) }
+        return false
+    }
+    func saw(_ w: String) -> Bool { until { $0.contains { $0.what == w } } }
+    override class func setUp() { // the very first launch on a fresh phone is slow; get it out of the way
+        let a = XCUIApplication(); a.launch(); Thread.sleep(forTimeInterval: 8); a.terminate()
+    }
     var card: XCUICoordinate { app.coordinate(withNormalizedOffset: .zero).withOffset(CGVector(dx: app.frame.width / 2, dy: app.frame.height - 132)) }
     func drag(_ dx: CGFloat, _ dy: CGFloat, _ v: XCUIGestureVelocity = 700, hold: Double = 0) {
         card.press(forDuration: 0.01, thenDragTo: card.withOffset(CGVector(dx: dx, dy: dy)), withVelocity: v, thenHoldForDuration: hold)
@@ -33,12 +43,12 @@ final class BlackGlassTests: XCTestCase {
     }
 
     func test01_swipeLeftRestarts() {
-        start(); shot("home"); drag(-120, 0); Thread.sleep(forTimeInterval: 1)
+        start(); shot("home"); drag(-120, 0); until { $0.last?.restarts == 1 }; Thread.sleep(forTimeInterval: 1)
         let l = events().last!
         XCTAssertEqual(l.song, 2, "left must not change the song"); XCTAssertEqual(l.restarts, 1); XCTAssertEqual(l.swiped, 0)
     }
     func test02_swipeRightRestarts() {
-        start(); drag(120, 0); Thread.sleep(forTimeInterval: 1)
+        start(); drag(120, 0); until { $0.last?.restarts == 1 }; Thread.sleep(forTimeInterval: 1)
         let l = events().last!
         XCTAssertEqual(l.song, 2, "right must not change the song"); XCTAssertEqual(l.restarts, 1); XCTAssertEqual(l.prev, 0)
     }
@@ -93,17 +103,17 @@ final class BlackGlassTests: XCTestCase {
         XCTAssertEqual(l.song, 7, "five skips, five restarts, mixed"); XCTAssertEqual(l.restarts, 5); XCTAssertEqual(l.swiped, 0)
     }
     func test09_offerClosesItself() {
-        start("offer"); Thread.sleep(forTimeInterval: 3)
+        start("offer"); _ = saw("popupShown"); _ = saw("popupDismissed")
         let w = events().map(\.what)
         XCTAssertTrue(w.contains("popupShown")); XCTAssertTrue(w.contains("popupDismissed")); XCTAssertFalse(w.contains("popupAccepted"))
     }
     func test10_notificationNagClosesItself() {
-        start("nag"); Thread.sleep(forTimeInterval: 3)
+        start("nag"); _ = saw("popupShown"); _ = saw("popupDismissed")
         let w = events().map(\.what)
         XCTAssertTrue(w.contains("popupDismissed")); XCTAssertFalse(w.contains("popupAccepted"))
     }
     func test11_realQuestionStaysAndIsReadable() {
-        start("ask"); Thread.sleep(forTimeInterval: 4); shot("question")
+        start("ask"); _ = saw("popupShown"); until { $0.contains { $0.what.hasPrefix("box") } }; Thread.sleep(forTimeInterval: 1); shot("question")
         let w = events().map(\.what)
         XCTAssertFalse(w.contains("popupDismissed"), "a real question must not be closed"); XCTAssertTrue(w.contains("boxDark"), "white text on white")
     }
