@@ -1,0 +1,60 @@
+Test Case '-[StandInUITests.BlackGlassTests test21_flipHalfwayAndBack]' failed (59.190 seconds).
+Test Case '-[StandInUITests.BlackGlassTests test26_noSignInSaysSo]' started.
+    t =     0.00s Start Test at 2026-12-22 07:21:12.104
+    t =     0.15s Set Up
+    t =     0.15s Open test.blackglass.StandIn
+    t =     0.16s     Launch test.blackglass.StandIn
+    t =     0.16s         Terminate test.blackglass.StandIn:12492
+2026-12-22 07:21:14.322 xcodebuild[5996:22811] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-22 07:21:14.322 xcodebuild[5996:22811] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     4.51s         Setting up automation session
+    t =    19.76s         Wait for test.blackglass.StandIn to idle
+    t =    37.14s Find the Target Application 'test.blackglass.StandIn'
+    t =    37.31s Find the Target Application 'test.blackglass.StandIn'
+    t =    37.39s Find the Target Application 'test.blackglass.StandIn'
+    t =    37.43s Find the Target Application 'test.blackglass.StandIn'
+    t =    37.46s Press Target Application 'test.blackglass.StandIn'[0.00, 0.00] -> (201.0, 742.0) for 0.7 seconds, then drag to Target Application 'test.blackglass.StandIn'[0.00, 0.00] -> (201.0, 742.0) -> (0.0, -40.0) with velocity of 300.00 pixels per second, and then hold for 0.1 seconds 
+    t =    37.46s     Wait for test.blackglass.StandIn to idle
+    t =    37.46s     Find the Target Application 'test.blackglass.StandIn'
+    t =    37.51s     Check for interrupting elements affecting "StandIn" Application
+    t =    37.56s     Synthesize event
+    t =    37.56s         Find the Target Application 'test.blackglass.StandIn'
+    t =    37.59s         Find the Target Application 'test.blackglass.StandIn'
+    t =    37.62s         Find the Target Application 'test.blackglass.StandIn'
+    t =    37.64s         Find the Target Application 'test.blackglass.StandIn'
+    t =    37.67s         Find the Target Application 'test.blackglass.StandIn'
+    t =    38.87s     Wait for test.blackglass.StandIn to idle
+    t =    40.36s Checking existence of `StaticText (First Match)`
+    t =    40.42s Tear Down
+Test Case '-[StandInUITests.BlackGlassTests test26_noSignInSaysSo]' passed (40.677 seconds).
+Test Case '-[StandInUITests.BlackGlassTests test31_realErrorsStay]' started.
+    t =     0.00s Start Test at 2026-12-22 07:21:52.781
+    t =     0.05s Set Up
+    t =     0.05s Open test.blackglass.StandIn
+    t =     0.05s     Launch test.blackglass.StandIn
+    t =     0.05s         Terminate test.blackglass.StandIn:14495
+2026-12-22 07:21:53.861 xcodebuild[5996:22811] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-22 07:21:53.861 xcodebuild[5996:22811] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.77s         Setting up automation session
+    t =     7.95s         Wait for test.blackglass.StandIn to idle
+    t =    29.06s Tear Down
+Test Case '-[StandInUITests.BlackGlassTests test31_realErrorsStay]' passed (29.303 seconds).
+Test Suite 'BlackGlassTests' failed at 2026-12-22 07:22:22.084.
+	 Executed 5 tests, with 1 failure (0 unexpected) in 236.215 (272.247) seconds
+Test Suite 'StandInUITests.xctest' failed at 2026-12-22 07:22:22.086.
+	 Executed 5 tests, with 1 failure (0 unexpected) in 236.215 (272.249) seconds
+Test Suite 'Selected tests' failed at 2026-12-22 07:22:22.087.
+	 Executed 5 tests, with 1 failure (0 unexpected) in 236.215 (272.253) seconds
+2026-12-22 07:23:22.825 xcodebuild[5996:22811] [MT] IDETestOperationsObserverDebug: 419.338 elapsed -- Testing started completed.
+2026-12-22 07:23:22.832 xcodebuild[5996:22811] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-22 07:23:22.833 xcodebuild[5996:22811] [MT] IDETestOperationsObserverDebug: 419.338 sec, +419.338 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/Library/Developer/Xcode/DerivedData/BGTest-bwqldxuwtkygpidtzewsawurvvre/Logs/Test/Test-StandIn-2026.12.22_07-16-16-+0000.xcresult
+
+Failing tests:
+	BlackGlassTests.test21_flipHalfwayAndBack()
+
+** TEST EXECUTE FAILED **
+
+Testing started

@@ -1,0 +1,9 @@
+Test Case '-[StandInUITests.BlackGlassTests test05_smallNudgeDoesNothing]' passed (30.539 seconds).
+Test Case '-[StandInUITests.BlackGlassTests test13_mixedSwipesFast]' passed (76.507 seconds).
+/Users/runner/work/blackglass/blackglass/UITests/Tests.swift:139: error: -[StandInUITests.BlackGlassTests test21_flipHalfwayAndBack] : XCTAssertEqual failed: ("1") is not equal to ("0")
+Test Case '-[StandInUITests.BlackGlassTests test21_flipHalfwayAndBack]' failed (59.190 seconds).
+Test Case '-[StandInUITests.BlackGlassTests test26_noSignInSaysSo]' passed (40.677 seconds).
+Test Case '-[StandInUITests.BlackGlassTests test31_realErrorsStay]' passed (29.303 seconds).
+	 Executed 5 tests, with 1 failure (0 unexpected) in 236.215 (272.247) seconds
+	 Executed 5 tests, with 1 failure (0 unexpected) in 236.215 (272.249) seconds
+	 Executed 5 tests, with 1 failure (0 unexpected) in 236.215 (272.253) seconds
