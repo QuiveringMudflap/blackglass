@@ -1,8 +1,12 @@
 {
-  "version": "3.85",
-  "sha256": "8988a3e3b77baa6c887f223b42c9521d2ea7609384d4a6d8c87e4dedd87a5f0e",
-  "notes": "Artist pages: the small name and back arrow no longer sit on top of the buttons and songs, no more double play counts, and Follow and Show all line up with the page.",
+  "version": "3.86",
+  "sha256": "bd0a0cebf9b39a3e25543f53f420a1523fdd026a818ef32b17057bde22384841",
+  "notes": "A living Search page: the background and every square flow like slow heat and warm up where you touch. Tap an artist's name in a playlist to open their page. The owner's name and the three dots at the top of a playlist stay where they belong.",
   "history": [
+    {
+      "version": "3.86",
+      "notes": "A living Search page: the background and every square flow like slow heat and warm up where you touch. Tap an artist's name in a playlist to open their page. The owner's name and the three dots at the top of a playlist stay where they belong."
+    },
     {
       "version": "3.85",
       "notes": "Artist pages: the small name and back arrow no longer sit on top of the buttons and songs, no more double play counts, and Follow and Show all line up with the page."
@@ -58,10 +62,6 @@
     {
       "version": "3.72",
       "notes": "Sort a playlist by goodness, and flip any order, from Spotify's own Sort menu. Play counts move from today. Song count beside the hours. Small shadow behind the clock while you scroll. The filters on Home aren't cut in half any more."
-    },
-    {
-      "version": "3.71",
-      "notes": "Slow wind in the player's grain (Settings, Player, Wind in the grain puts it back). Goodness past 100 brings a song round again: 200 is twice as often. Player background no longer turns flat when you scroll. People page fixed. Hole beside Music closed."
     }
   ]
 }
