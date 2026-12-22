@@ -1,8 +1,12 @@
 {
-  "version": "3.62",
-  "sha256": "0034f49f53f1a6ae4feb214c886293e70f8cd2044a99568ca40e85564e494c0c",
-  "notes": "A movie start: the camera creeps up on the logo while Spotify loads, light runs across it, then you fly through it into Home.",
+  "version": "3.63",
+  "sha256": "f051bb3bd517575dc4240b7d61f0903978189e52238badd2cb839eada68346bc",
+  "notes": "The movie start finds Spotify's loading screen more reliably, and the report says what it saw.",
   "history": [
+    {
+      "version": "3.63",
+      "notes": "The movie start finds Spotify's loading screen more reliably, and the report says what it saw."
+    },
     {
       "version": "3.62",
       "notes": "A movie start: the camera creeps up on the logo while Spotify loads, light runs across it, then you fly through it into Home."
@@ -58,10 +62,6 @@
     {
       "version": "3.49",
       "notes": "Smart shuffle only learns from swiping the mini player down and double-tapping beside the cover. Playlist covers are smaller, no longer flicker between two sizes, and nothing darkens them. The gap between save and share is closed."
-    },
-    {
-      "version": "3.48",
-      "notes": "Artist pages cleaned up: no more Clips, no dark bands behind cards, the photo melts into the background, lists fade out at the top instead of being cut off, and cards share the same round corners."
     }
   ]
 }
