@@ -1,8 +1,12 @@
 {
-  "version": "3.38",
-  "sha256": "537e02fa1c1043ab458176b4a084436edf92be49450b07c6bb64371ce38503ec",
-  "notes": "The player cover turns the other way now, and has real thickness. Playlist covers are still big, but clean: no more painted edges. Cyber sigil is chaos: thickets, thorns, runes and embers everywhere. Adding to a playlist uses a new route to Spotify, and its panel is solid enough to read. The Home filters no longer slide under the friends button.",
+  "version": "3.39",
+  "sha256": "320da60eda11bedbc3497f5e118fc20e8849ba16befd88f724a9064bcccae29d",
+  "notes": "Cyber sigil fixes: Spotify's Home no longer shows through ours, covers show up instead of black slabs, and the grey strip above the tabs is gone. The Jam bar matches the mini player now, in both themes.",
   "history": [
+    {
+      "version": "3.39",
+      "notes": "Cyber sigil fixes: Spotify's Home no longer shows through ours, covers show up instead of black slabs, and the grey strip above the tabs is gone. The Jam bar matches the mini player now, in both themes."
+    },
     {
       "version": "3.38",
       "notes": "The player cover turns the other way now, and has real thickness. Playlist covers are still big, but clean: no more painted edges. Cyber sigil is chaos: thickets, thorns, runes and embers everywhere. Adding to a playlist uses a new route to Spotify, and its panel is solid enough to read. The Home filters no longer slide under the friends button."
