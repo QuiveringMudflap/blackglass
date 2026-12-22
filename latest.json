@@ -1,8 +1,12 @@
 {
-  "version": "3.58",
-  "sha256": "c2c85fba710cf366ba3be41868bc95da5206677b34ed4741a01be75417f80632",
-  "notes": "Artist pictures on Home are cropped instead of squeezed, and smoother. A song at 50 goodness looks like normal; lower gets darker, higher gets brighter.",
+  "version": "3.59",
+  "sha256": "053c479853aa17bb1687892b2d15196c9fe6697c23f281cdab4a7692d31121ce",
+  "notes": "The dent when you press a button has the same corners as the button.",
   "history": [
+    {
+      "version": "3.59",
+      "notes": "The dent when you press a button has the same corners as the button."
+    },
     {
       "version": "3.58",
       "notes": "Artist pictures on Home are cropped instead of squeezed, and smoother. A song at 50 goodness looks like normal; lower gets darker, higher gets brighter."
@@ -58,10 +62,6 @@
     {
       "version": "3.45",
       "notes": "Screen reports no longer include your Spotify username."
-    },
-    {
-      "version": "3.44",
-      "notes": "Background speed slider in Settings > Player, from still to 5x. It starts a bit faster than before. The big playlist cover keeps one size while you scroll, always stays clear of the title, and has its glass edge back instead of the drop shadow."
     }
   ]
 }
