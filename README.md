@@ -58,9 +58,9 @@ Everything can be switched on and off in BlackGlass settings.
 
 ## What you need
 
-- An iPhone on **iOS 15 or later** (built and tested on iOS 27)
+- An iPhone on **iOS 15 or later** (made on iOS 27)
 - A computer (Windows, Mac or Linux), **only for the first setup**
-- A USB cable
+- A USB cable that carries data, not a charge-only one
 - An Apple Account. A free one works.
 - A decrypted **Spotify IPA**. BlackGlass is made for **Spotify 9.0.98**, the version inside SpotC++ 2.6.3 (see [Credits](#credits)). This repo doesn't host one.
 
@@ -68,33 +68,87 @@ Everything can be switched on and off in BlackGlass settings.
 
 ## Setup
 
-### 1. Put LiveContainer + SideStore on your phone with iloader
+Do the parts in order. You only ever do this once.
 
-1. Download **iloader** from its official page: https://github.com/nab138/iloader/releases (or https://iloader.app). Those are the only official places to get it.
-2. Plug your iPhone into your computer, open iloader and sign in with your Apple Account.
-3. Unlock your phone and tap **Trust** if it asks.
-4. Pick **LiveContainer + SideStore** (not plain SideStore) and let it install. iloader also sets up the certificate and pairing file for you, which is the part that usually goes wrong with other tools.
-5. On your phone go to **Settings > General > VPN & Device Management**, tap your Apple Account and trust it.
-6. If iOS asks you to turn on **Developer Mode** (Settings > Privacy & Security), turn it on and let the phone restart.
-7. Open LiveContainer. In its SideStore part, sign in with the **same Apple Account** you used in iloader.
+**The apps, so the names make sense:**
 
-Use the newest iloader. Older versions can't sign LiveContainer properly.
+- **iloader** runs on your computer and puts the first app on your phone.
+- **LiveContainer** is that first app. Spotify and BlackGlass live inside it.
+- **SideStore** is built into LiveContainer. It renews the app every week so it keeps opening.
+- **LocalDevVPN** lets SideStore do that without a computer. It comes from the App Store.
 
-### 2. Put Spotify in LiveContainer
+### Part 1: Get your computer ready
 
-1. Get your Spotify IPA onto the phone (Files app, AirDrop, whatever).
-2. Open LiveContainer, tap **+** at the top right and pick the IPA.
-3. Once it's in, long-press Spotify. If it's marked as a **shared** app, switch it to **private**. Tweaks only load into private apps.
+1. **Windows only:** install [iTunes](https://apple.co/ms). iloader needs it to see your iPhone. On a Mac you need nothing extra. On Linux, install `usbmuxd` if you don't have it.
+2. Download the newest **iloader** from https://iloader.app or its [releases page](https://github.com/nab138/iloader/releases). Those are the only official places.
+3. Install it. Always use the newest version, because older ones can't sign LiveContainer properly.
 
-### 3. Add BlackGlass
+### Part 2: Get your phone ready
 
-1. On your phone, **[download BlackGlass](https://raw.githubusercontent.com/QuiveringMudflap/blackglass/main/builds/BlackGlass-latest.dylib)**. That link is always the newest version. Older versions are in the [`builds`](builds) folder.
-2. In LiveContainer go to the **Tweaks** tab, tap **+** and choose **Create new folder**. Call it `BlackGlass`.
-3. Open that folder, tap **+**, choose **Import tweak** and pick the `.dylib` you downloaded.
-4. Go back to your apps, long-press **Spotify > Settings > Tweak folder** and choose `BlackGlass`.
-5. Open Spotify from LiveContainer.
+1. Install **LocalDevVPN** from the App Store.
+2. Unlock the phone and plug it into the computer.
+3. When it asks, tap **Trust** and enter your passcode.
+
+### Part 3: Install LiveContainer with iloader (computer)
+
+1. Open iloader. Under **Apple ID**, add your account and sign in. If Apple sends you a code, type it in.
+2. Under **iDevice**, pick your iPhone. Not there? Unlock it, replug it and press **Refresh Devices**.
+3. Under **Installers**, choose **LiveContainer + SideStore (Stable)**. Don't pick plain SideStore.
+4. Keep the phone unlocked and plugged in until it says **LiveContainer+SideStore Installed!** The last step, **Place Pairing File**, matters too, so don't unplug early.
+
+If it says **Maximum certificates reached**, iloader has to remove an old certificate to carry on. Other apps you've sideloaded with that Apple Account may stop opening until you reinstall or refresh them.
+
+You're done with the computer now.
+
+### Part 4: Let the app open (phone)
+
+1. Go to **Settings > General > VPN & Device Management**, tap your Apple Account and tap **Trust**.
+2. Go to **Settings > Privacy & Security > Developer Mode**, turn it on and let the phone restart. Confirm when it asks after the restart.
+
+The Developer Mode switch only shows up once a sideloaded app is installed, so don't worry if it wasn't there before.
+
+### Part 5: Set up LiveContainer (phone)
+
+Don't skip this part. Without it, Spotify won't open.
+
+1. Open **LocalDevVPN** and tap **Connect**. Allow it to add a VPN if it asks.
+2. Open **LiveContainer**. On the **Apps** page, tap the **SideStore** button at the top left.
+3. In SideStore, open **Settings** and sign in with the **same Apple Account** you used in iloader.
+4. Go to **My Apps** and tap **Refresh All**. Wait for it to finish.
+5. Quit SideStore and open LiveContainer again.
+6. In LiveContainer's **Settings**, tap **Import Certificate From Built-in SideStore**, then **OK**.
+7. Still in Settings, open **JIT-Less Mode Diagnose** and tap **Test JIT-Less Mode**. You want to see **JIT-Less Mode Test Passed**.
+
+### Part 6: Add Spotify (phone)
+
+1. Get your Spotify IPA into the **Files** app.
+2. In LiveContainer, tap **+** at the top right and pick the IPA.
+3. Hold down on Spotify and open its settings. If you see **Convert to Private App**, tap it. Tweak folders can only be changed on private apps.
+4. Open Spotify once and log in **before** adding BlackGlass, so you know Spotify works by itself.
+
+### Part 7: Add BlackGlass (phone)
+
+1. **[Download BlackGlass](https://raw.githubusercontent.com/QuiveringMudflap/blackglass/main/builds/BlackGlass-latest.dylib)** in Safari. That link is always the newest version. Older ones are in the [`builds`](builds) folder.
+2. In LiveContainer, open the **Tweaks** tab, tap **+** and choose **New folder**. Call it `BlackGlass`.
+3. Open that folder, tap **+**, choose **Import Tweak** and pick the `.dylib` you downloaded.
+4. Go back to **Apps**, hold down on Spotify, open its settings, tap **Tweak Folder** and choose `BlackGlass`.
+5. Close Spotify if it's open, then open it from LiveContainer.
 
 That's it. BlackGlass settings are behind the **sliders button at the right end of the filter row on Home**. You can also hold **three fingers** on the screen anywhere.
+
+**Optional:** hold down on Spotify in LiveContainer and choose **Add to Home Screen** to get a normal icon for it.
+
+### If you get stuck
+
+| Problem | Try this |
+| --- | --- |
+| iloader says **No devices found** | Unlock the phone, tap Trust, try another cable. On Windows, check iTunes is installed. |
+| **Untrusted Developer** when opening LiveContainer | Part 4, step 1. |
+| No Developer Mode switch | Finish Part 3 first, then look again. |
+| **Refresh All** fails | Check LocalDevVPN is connected. If it still fails, plug into the computer, open iloader, go to **Manage Pairing File** and place it for LiveContainer again. |
+| **Certificate not found. Did you log into built-in SideStore?** | In the built-in SideStore's Settings, scroll down and tap **Export Signing Certificate**. Choose a password and save the file. Then in LiveContainer's Settings tap **Import Certificate** and pick that file. |
+| Spotify opens but looks normal | Check the Tweak Folder is set to `BlackGlass`, then close Spotify and open it again. |
+| **Tweak Folder** can't be changed | Convert Spotify to a private app first (Part 6, step 3). |
 
 ---
 
@@ -123,7 +177,13 @@ You never have to download BlackGlass again.
 
 ## Keeping it running
 
-With a free Apple Account, apps last **7 days**. Open LiveContainer every few days and let SideStore refresh it. A refresh also covers Spotify and BlackGlass, since they live inside LiveContainer. A paid developer account lasts a year.
+With a free Apple Account, LiveContainer stops opening after **7 days** unless you refresh it. So every few days:
+
+1. Open **LocalDevVPN** and tap **Connect**.
+2. Open LiveContainer and tap the **SideStore** button at the top left.
+3. Go to **My Apps** and tap **Refresh All**.
+
+That covers Spotify and BlackGlass too, since they live inside LiveContainer. If you forget and it expires, plug into your computer and install it again with iloader, the same way as Part 3. **Don't delete LiveContainer first**, or Spotify and everything else inside goes with it. A paid developer account lasts a year.
 
 ---
 
