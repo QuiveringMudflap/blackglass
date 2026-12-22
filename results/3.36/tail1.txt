@@ -1,0 +1,60 @@
+    t =    23.80s         Find the Target Application 'test.blackglass.StandIn'
+    t =    23.89s         Find the Target Application 'test.blackglass.StandIn'
+    t =    24.00s         Find the Target Application 'test.blackglass.StandIn'
+    t =    25.93s Tear Down
+Test Case '-[StandInUITests.BlackGlassTests test23_bigCoverAndNoGap]' passed (27.026 seconds).
+Test Case '-[StandInUITests.BlackGlassTests test28_friends]' started.
+    t =     0.00s Start Test at 2026-12-22 07:32:37.460
+    t =     0.05s Set Up
+    t =     0.05s Open test.blackglass.StandIn
+    t =     0.05s     Launch test.blackglass.StandIn
+    t =     0.05s         Terminate test.blackglass.StandIn:7789
+2026-12-22 07:32:38.545 xcodebuild[4606:18978] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-22 07:32:38.546 xcodebuild[4606:18978] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     2.10s         Setting up automation session
+    t =     7.24s Tap "What friends are playing" Button
+    t =     7.24s     Find the "What friends are playing" Button
+    t =    15.95s     Check for interrupting elements affecting "What friends are playing" Button
+    t =    16.01s     Synthesize event
+    t =    16.32s Waiting 6.0s for "Sam" StaticText to exist
+    t =    17.38s     Checking `Expect predicate `existsNoRetry == 1` for object "Sam" StaticText`
+    t =    17.38s         Checking existence of `"Sam" StaticText`
+    t =    17.81s Checking existence of `"now" StaticText`
+    t =    17.88s Checking existence of `"2 hr" StaticText`
+    t =    17.95s Tap "Sam" StaticText
+    t =    17.96s     Find the "Sam" StaticText
+    t =    18.03s     Check for interrupting elements affecting "Sam" StaticText
+    t =    18.10s     Synthesize event
+    t =    18.43s Tear Down
+Test Case '-[StandInUITests.BlackGlassTests test28_friends]' passed (18.790 seconds).
+Test Case '-[StandInUITests.BlackGlassTests test41_sigilColour]' started.
+    t =     0.00s Start Test at 2026-12-22 07:32:56.250
+    t =     0.04s Set Up
+    t =     0.04s Open test.blackglass.StandIn
+    t =     0.04s     Launch test.blackglass.StandIn
+    t =     0.04s         Terminate test.blackglass.StandIn:8437
+2026-12-22 07:32:57.340 xcodebuild[4606:18978] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-22 07:32:57.340 xcodebuild[4606:18978] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     2.08s         Setting up automation session
+    t =    12.48s Tap "pill 2" Button
+    t =    12.48s     Find the "pill 2" Button
+    t =    21.72s     Check for interrupting elements affecting "Shortcut.Card.Home" Button
+    t =    21.83s     Synthesize event
+    t =    25.28s Tear Down
+Test Case '-[StandInUITests.BlackGlassTests test41_sigilColour]' passed (25.611 seconds).
+Test Suite 'BlackGlassTests' passed at 2026-12-22 07:33:21.861.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 166.673 (187.460) seconds
+Test Suite 'StandInUITests.xctest' passed at 2026-12-22 07:33:21.861.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 166.673 (187.461) seconds
+Test Suite 'Selected tests' passed at 2026-12-22 07:33:21.862.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 166.673 (187.462) seconds
+2026-12-22 07:33:24.692 xcodebuild[4606:18978] [MT] IDETestOperationsObserverDebug: 220.613 elapsed -- Testing started completed.
+2026-12-22 07:33:24.693 xcodebuild[4606:18978] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-22 07:33:24.693 xcodebuild[4606:18978] [MT] IDETestOperationsObserverDebug: 220.613 sec, +220.613 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/Library/Developer/Xcode/DerivedData/BGTest-czuqilsqzkeqxhgzgaoswvzumbfe/Logs/Test/Test-StandIn-2026.12.22_07-29-41-+0000.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

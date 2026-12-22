@@ -1,0 +1,7 @@
+Test Case '-[StandInUITests.BlackGlassTests test20_flipBySwipe]' passed (95.246 seconds).
+Test Case '-[StandInUITests.BlackGlassTests test23_bigCoverAndNoGap]' passed (27.026 seconds).
+Test Case '-[StandInUITests.BlackGlassTests test28_friends]' passed (18.790 seconds).
+Test Case '-[StandInUITests.BlackGlassTests test41_sigilColour]' passed (25.611 seconds).
+	 Executed 4 tests, with 0 failures (0 unexpected) in 166.673 (187.460) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 166.673 (187.461) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 166.673 (187.462) seconds
