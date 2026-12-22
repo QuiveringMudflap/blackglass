@@ -1,8 +1,12 @@
 {
-  "version": "3.83",
-  "sha256": "8683fd4996097b6689f6a6f53184649556f02b49296981495a606571815a7e6b",
-  "notes": "Heart an artist: there's a heart beside the three dots on their page. Their songs are a bit more likely to play on shuffle, in any playlist.",
+  "version": "3.84",
+  "sha256": "972b3316c54a553338ff8c4818c724c095be2c54f77b2116d530fe3febbc249f",
+  "notes": "Headings and names you can tap no longer grow a button shape while you hold them.",
   "history": [
+    {
+      "version": "3.84",
+      "notes": "Headings and names you can tap no longer grow a button shape while you hold them."
+    },
     {
       "version": "3.83",
       "notes": "Heart an artist: there's a heart beside the three dots on their page. Their songs are a bit more likely to play on shuffle, in any playlist."
@@ -58,10 +62,6 @@
     {
       "version": "3.70",
       "notes": "Play counts now climb in between Spotify's daily updates, at each song's own speed (a guess). Clear glass on the Connect page. The goodness ring slowly turns white from 100 to 500. No more \"You:\" on your own plays."
-    },
-    {
-      "version": "3.69",
-      "notes": "Playlist buttons finally sit next to each other, evenly spaced. The downloading ring takes your accent colour."
     }
   ]
 }
