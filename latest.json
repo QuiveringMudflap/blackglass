@@ -1,8 +1,12 @@
 {
-  "version": "3.44",
-  "sha256": "9183ad32818c46f30074eeabe9c64872b7a5ef776abb70d8e623b0e9a7b5fa0e",
-  "notes": "Background speed slider in Settings > Player, from still to 5x. It starts a bit faster than before. The big playlist cover keeps one size while you scroll, always stays clear of the title, and has its glass edge back instead of the drop shadow.",
+  "version": "3.45",
+  "sha256": "ba438bcfdebda7a0d96ddd06488986b199b22645a329a0ceca0ff6e28409f673",
+  "notes": "Screen reports no longer include your Spotify username.",
   "history": [
+    {
+      "version": "3.45",
+      "notes": "Screen reports no longer include your Spotify username."
+    },
     {
       "version": "3.44",
       "notes": "Background speed slider in Settings > Player, from still to 5x. It starts a bit faster than before. The big playlist cover keeps one size while you scroll, always stays clear of the title, and has its glass edge back instead of the drop shadow."
@@ -58,10 +62,6 @@
     {
       "version": "3.30",
       "notes": "Connect sheet is clear glass. New Lab switch in Settings: Cover Flow when you swipe songs, and rings of light when you touch the player's wallpaper."
-    },
-    {
-      "version": "3.29",
-      "notes": "More space between the song title and the queue and save buttons."
     }
   ]
 }

@@ -122,13 +122,17 @@ The report lists the shapes and sizes of what's on screen. It never includes you
 
 ## Privacy
 
-BlackGlass only ever talks to two places:
+BlackGlass only talks to three places:
 
-- **raw.githubusercontent.com**, to check this repo for updates
+- **GitHub** (raw.githubusercontent.com), to check this repo for updates.
 - **lrclib.net**, only when mini player lyrics are on. It sends the song name and artist to get the lyrics.
+- **Spotify itself** (spotify.com, and its picture servers scdn.co and spotifycdn.com). It loads your playlists so you can add songs to them, what your friends are playing, more songs on artist pages, and covers, including those of the songs coming up next. If you add a song to a playlist, it sends that change.
 
-No accounts, no tracking, no analytics. Everything else stays on your phone.
+To ask Spotify for those, BlackGlass uses the sign-in the Spotify app already has. That sign-in is kept in memory only. It's never saved, never shown, and never sent anywhere but spotify.com.
 
+Crash, stutter and screen reports stay on your phone until you choose to copy or share one. They hold technical details such as code addresses, memory use and the names of screens.
+
+There's no tracking, no analytics and no BlackGlass server. Your listening minutes and skipped songs are stored on your phone only.
 
 ---
 
