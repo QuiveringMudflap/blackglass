@@ -9,8 +9,8 @@ jobs:
   try:
     runs-on: macos-26
     timeout-minutes: 25
-    strategy: {fail-fast: false, matrix: {part: [0, 1, 2, 3, 4]}}
-    env: {PART: "${{ matrix.part }}", PARTS: "5"}
+    strategy: {fail-fast: false, matrix: {part: [0, 1, 2]}}
+    env: {PART: "${{ matrix.part }}", PARTS: "3"}
     steps:
       - uses: actions/checkout@v4
       - name: Anything to do?

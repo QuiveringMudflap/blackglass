@@ -130,7 +130,8 @@ __attribute__((objc_runtime_name("NowPlaying_ViewPageImpl.NPVScrollViewControlle
 // Every frame: is there a cover to be seen, and does it hold a picture? A gap is a flicker.
 - (UIView *)find:(NSString *)c in:(UIView *)v { if ([NSStringFromClass(v.class) isEqual:c]) return v; for (UIView *s in v.subviews) { UIView *h = [self find:c in:s]; if (h) return h; } return nil; }
 - (void)look {
-    if (!self.view.window) { [_eye invalidate]; return; }
+    static BOOL was; if (!self.view.window) { if (was) { was = NO; [_eye invalidate]; } return; } was = YES;
+    UIView *sky = [self find:@"BGSigilSky" in:self.view]; static BOOL told; if (sky.layer.sublayers.count && !told) { told = YES; NSMutableArray *n = [NSMutableArray array]; for (UIView *v in sky.superview.subviews) [n addObject:NSStringFromClass(v.class)]; note([NSString stringWithFormat:@"sky %@ of %@, %@", NSStringFromCGRect(sky.frame), [n componentsJoinedByString:@","], sky.layer.sublayers.firstObject.contents ? @"drawn" : @"empty"]); }
     UIView *own = [self find:@"BGOwnCover" in:self.view], *flip = [self find:@"BGFlipCard" in:self.view];
     BOOL a = own && !own.hidden && own.layer.opacity > 0.9 && ((UIImageView *)own).image, b = flip && !flip.hidden && flip.layer.sublayers.firstObject.contents, real = _row.layer.opacity > 0.5;
     if (own && !a && !b && !real) { _gaps++; note([NSString stringWithFormat:@"gap %d", _gaps]); }

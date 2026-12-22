@@ -17,6 +17,7 @@ final class BlackGlassTests: XCTestCase {
         app.launchArguments = ["-blackglass.strikes", "0", "-blackglass.autoupdate", "NO"] + args
         for (k, v) in env { app.launchEnvironment[k] = v }
         app.launch()
+        until { $0.contains { $0.what == "ready" } }
         XCTAssertTrue(events().contains { $0.what == "ready" }, "app and plugin did not start: \(events().map(\.what))")
         Thread.sleep(forTimeInterval: 1.2)
     }
@@ -28,7 +29,15 @@ final class BlackGlassTests: XCTestCase {
     }
     func saw(_ w: String) -> Bool { until { $0.contains { $0.what == w } } }
     override class func setUp() { // the very first launch on a fresh phone is slow; get it out of the way
-        let a = XCUIApplication(); a.launch(); Thread.sleep(forTimeInterval: 8); a.terminate()
+        // The wallpaper never stops moving, and by default every tap waits for it to.
+        if let c = NSClassFromString("XCUIApplicationProcess") {
+            for n in ["waitForQuiescenceIncludingAnimationsIdle:", "waitForQuiescenceIncludingAnimationsIdle:isPreEvent:"] {
+                guard let m = class_getInstanceMethod(c, NSSelectorFromString(n)) else { continue }
+                if n.hasSuffix("isPreEvent:") { let b: @convention(block) (AnyObject, Bool, Bool) -> Void = { _, _, _ in }; method_setImplementation(m, imp_implementationWithBlock(b)) }
+                else { let b: @convention(block) (AnyObject, Bool) -> Void = { _, _ in }; method_setImplementation(m, imp_implementationWithBlock(b)) }
+            }
+        }
+        let a = XCUIApplication(); a.launch(); Thread.sleep(forTimeInterval: 5); a.terminate()
     }
     var card: XCUICoordinate { app.coordinate(withNormalizedOffset: .zero).withOffset(CGVector(dx: app.frame.width / 2, dy: app.frame.height - 132)) }
     func drag(_ dx: CGFloat, _ dy: CGFloat, _ v: XCUIGestureVelocity = 700, hold: Double = 0) {
@@ -220,7 +229,7 @@ final class BlackGlassTests: XCTestCase {
         start(args: on); Thread.sleep(forTimeInterval: 1.5); shot("sigil-home")
         drag(0, -70); Thread.sleep(forTimeInterval: 0.6); shot("sigil-shortcuts")
         start(args: on); Thread.sleep(forTimeInterval: 1); app.buttons["pill 2"].tap(); Thread.sleep(forTimeInterval: 2.5); shot("sigil-playlist")
-        start(args: on); openPlayer(); Thread.sleep(forTimeInterval: 1); shot("sigil-player")
+        start(args: on); openPlayer(); Thread.sleep(forTimeInterval: 1); shot("sigil-player"); print("error: SKY", events().first { $0.what.hasPrefix("sky") }?.what ?? "none")
         app.buttons["pNext"].tap(); settled(); XCTAssertEqual(events().last!.song, 3); XCTAssertEqual(gaps, 0)
     }
     func test41_sigilColour() {
