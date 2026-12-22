@@ -1,8 +1,12 @@
 {
-  "version": "3.47",
-  "sha256": "06fedece7b94e08fc5affb71d4c0f403fe469f06aeae5c8637aa165dccceb240",
-  "notes": "Crash reports now name what broke. If BlackGlass crashes twice in the same spot soon after opening, it turns the player redesign off by itself, then sits out completely if that isn't enough, until the next update.",
+  "version": "3.48",
+  "sha256": "bcd3fa8487a195c7450a723aeab0e9b9c040824ec859e8b8d57b09d39866cc40",
+  "notes": "Artist pages cleaned up: no more Clips, no dark bands behind cards, the photo melts into the background, lists fade out at the top instead of being cut off, and cards share the same round corners.",
   "history": [
+    {
+      "version": "3.48",
+      "notes": "Artist pages cleaned up: no more Clips, no dark bands behind cards, the photo melts into the background, lists fade out at the top instead of being cut off, and cards share the same round corners."
+    },
     {
       "version": "3.47",
       "notes": "Crash reports now name what broke. If BlackGlass crashes twice in the same spot soon after opening, it turns the player redesign off by itself, then sits out completely if that isn't enough, until the next update."
@@ -58,10 +62,6 @@
     {
       "version": "3.33",
       "notes": "Swiping the mini player left or right now restarts the song. Swipe down skips with a short flick, and you can flick again straight away. Everything opens faster: player, playlists, pages, tabs, menus and Spotify's own animations."
-    },
-    {
-      "version": "3.32",
-      "notes": "The 'turn on push notifications' nag now closes itself too. Pop-ups that came out white with white text get a dark card so you can read them."
     }
   ]
 }
