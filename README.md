@@ -203,9 +203,9 @@ The report lists the shapes and sizes of what's on screen. It never includes you
 
 BlackGlass only talks to three places:
 
-- **GitHub** (raw.githubusercontent.com), to check this repo for updates.
+- **GitHub** (raw.githubusercontent.com), to check this repo for updates and for newer codes for asking Spotify about play counts.
 - **lrclib.net**, only when mini player lyrics are on. It sends the song name and artist to get the lyrics.
-- **Spotify itself** (spotify.com, and its picture servers scdn.co and spotifycdn.com). It loads your playlists so you can add songs to them, what your friends are playing, more songs on artist pages, and covers, including those of the songs coming up next. If you add a song to a playlist, it sends that change.
+- **Spotify itself** (spotify.com, and its picture servers scdn.co and spotifycdn.com). It loads your playlists so you can add songs to them, what your friends are playing, every song on artist pages, how often songs have been played, and covers, including those of the songs coming up next. If you add a song to a playlist, it sends that change.
 
 To ask Spotify for those, BlackGlass uses the sign-in the Spotify app already has. That sign-in is kept in memory only. It's never saved, never shown, and never sent anywhere but spotify.com.
 
