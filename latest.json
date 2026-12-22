@@ -1,8 +1,12 @@
 {
-  "version": "3.42",
-  "sha256": "af554d1e3fc6e7b1ffc756ce6403147502d8d1b6c3b80136d5876bd781d60054",
-  "notes": "Fixes a likely crash in song tracking and cuts the sigil theme's memory use. If Spotify crashes, the next launch offers a report you can copy and paste to Claude. It's also in Settings > Help.",
+  "version": "3.43",
+  "sha256": "2095d8960c2f745376c2894596828674487e18e903bfee8c1e77f5c58fad990a",
+  "notes": "The next songs' covers load ahead of time, so the right one is on the back when you turn the player cover. The old cover no longer blinks back after a skip, the turning cover stays inside its ring, its edge matches the cover it belongs to, and the title fades instead of snapping. New in Settings > Help: record stutters for 30 seconds.",
   "history": [
+    {
+      "version": "3.43",
+      "notes": "The next songs' covers load ahead of time, so the right one is on the back when you turn the player cover. The old cover no longer blinks back after a skip, the turning cover stays inside its ring, its edge matches the cover it belongs to, and the title fades instead of snapping. New in Settings > Help: record stutters for 30 seconds."
+    },
     {
       "version": "3.42",
       "notes": "Fixes a likely crash in song tracking and cuts the sigil theme's memory use. If Spotify crashes, the next launch offers a report you can copy and paste to Claude. It's also in Settings > Help."
@@ -58,10 +62,6 @@
     {
       "version": "3.28",
       "notes": "BlackGlass now checks for updates by itself every few minutes and pops up with what's new."
-    },
-    {
-      "version": "3.27",
-      "notes": "It's New Music Friday is hidden on Home."
     }
   ]
 }
