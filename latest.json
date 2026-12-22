@@ -1,8 +1,12 @@
 {
-  "version": "3.60",
-  "sha256": "760421e270825016d7810d9d677158665722671642719835c97b8dea0abe14f9",
-  "notes": "The heart is simply on or off. Fixed a settings row that got a goodness ring over its words.",
+  "version": "3.61",
+  "sha256": "39e0209cac3be04be3b4ee467737caa78c30601b557546b9c01494a258eafd6e",
+  "notes": "Album covers in Rewind. Your own play count under every song's title, and in the player. The lyrics card's buttons aren't cut off any more. Playlist buttons sit evenly, and pressing the Add and Sort strip no longer dents all of it.",
   "history": [
+    {
+      "version": "3.61",
+      "notes": "Album covers in Rewind. Your own play count under every song's title, and in the player. The lyrics card's buttons aren't cut off any more. Playlist buttons sit evenly, and pressing the Add and Sort strip no longer dents all of it."
+    },
     {
       "version": "3.60",
       "notes": "The heart is simply on or off. Fixed a settings row that got a goodness ring over its words."
@@ -58,10 +62,6 @@
     {
       "version": "3.47",
       "notes": "Crash reports now name what broke. If BlackGlass crashes twice in the same spot soon after opening, it turns the player redesign off by itself, then sits out completely if that isn't enough, until the next update."
-    },
-    {
-      "version": "3.46",
-      "notes": "Fixes several bugs that could crash the app at random or when opening the player. If it still crashes twice in a row soon after opening, BlackGlass now switches parts off by itself so you can keep using it. Swiping the mini player down skips straight away with a small bounce. The crash pop-up stays until you answer it."
     }
   ]
 }
