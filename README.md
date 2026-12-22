@@ -128,3 +128,10 @@ BlackGlass only ever talks to two places:
 - **lrclib.net**, only when mini player lyrics are on. It sends the song name and artist to get the lyrics.
 
 No accounts, no tracking, no analytics. Everything else stays on your phone.
+
+
+---
+
+## Credits
+
+- **[EeveeSpotify](https://github.com/whoeevee/EeveeSpotifyReborn)** by whoeevee. A separate Spotify tweak that BlackGlass runs alongside. BlackGlass is its own project and isn't affiliated with it.
