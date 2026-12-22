@@ -1,8 +1,12 @@
 {
-  "version": "3.77",
-  "sha256": "e2d5afbe75976059c8a4ef29a35e6b0c18d3f40e24962d29f09bed35bdea8e26",
-  "notes": "Smart shuffle works with the phone locked again, without skipping songs halfway or misjudging good ones. No more underlines on the sort buttons.",
+  "version": "3.78",
+  "sha256": "ce15bfd6ecbc6a7b743dda30dda65dcf32fc719caa575ce01ef19b5e6c226a69",
+  "notes": "The player has proper spacing with lyrics: the cover gives up a little room, so the words, the title and the buttons each stand clear of each other.",
   "history": [
+    {
+      "version": "3.78",
+      "notes": "The player has proper spacing with lyrics: the cover gives up a little room, so the words, the title and the buttons each stand clear of each other."
+    },
     {
       "version": "3.77",
       "notes": "Smart shuffle works with the phone locked again, without skipping songs halfway or misjudging good ones. No more underlines on the sort buttons."
@@ -58,10 +62,6 @@
     {
       "version": "3.64",
       "notes": "The start-up logo stays perfectly sharp as you fly in, and you go through one of its gaps with Home already on the other side. No fade."
-    },
-    {
-      "version": "3.63",
-      "notes": "The movie start finds Spotify's loading screen more reliably, and the report says what it saw."
     }
   ]
 }
