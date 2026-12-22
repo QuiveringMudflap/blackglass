@@ -1,8 +1,12 @@
 {
-  "version": "3.36",
-  "sha256": "b7043c4f0aeb1ff5b089ab9c7e2437da8261344c8f696bcfc2219721a86e55d0",
-  "notes": "Playlist covers are much bigger and grow into the background. Skipping in the player flips the cover over. New Cyber sigil theme in Settings. Hold the mini player and swipe up to add the song to a playlist. Friends button on Home, and See more on artist pages. Jam requests make an entrance and the false error closes itself. Fixed the gap in the playlist buttons, the empty bar over a Jam, headphone names over lyrics, and playlist headings vanishing too early.",
+  "version": "3.37",
+  "sha256": "df5178066f419a6a6dea72529db8c136f707e65f1be21228b7bf8178f41d336e",
+  "notes": "Cyber sigil is now its own app: a Home built on a spine with your playlists hanging off it, its own tab bar, mini player and player, covers cut into blades, song rows on slabs. Tap Home twice for Spotify's own Home.",
   "history": [
+    {
+      "version": "3.37",
+      "notes": "Cyber sigil is now its own app: a Home built on a spine with your playlists hanging off it, its own tab bar, mini player and player, covers cut into blades, song rows on slabs. Tap Home twice for Spotify's own Home."
+    },
     {
       "version": "3.36",
       "notes": "Playlist covers are much bigger and grow into the background. Skipping in the player flips the cover over. New Cyber sigil theme in Settings. Hold the mini player and swipe up to add the song to a playlist. Friends button on Home, and See more on artist pages. Jam requests make an entrance and the false error closes itself. Fixed the gap in the playlist buttons, the empty bar over a Jam, headphone names over lyrics, and playlist headings vanishing too early."
