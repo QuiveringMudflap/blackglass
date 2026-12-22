@@ -1,8 +1,12 @@
 {
-  "version": "3.43",
-  "sha256": "2095d8960c2f745376c2894596828674487e18e903bfee8c1e77f5c58fad990a",
-  "notes": "The next songs' covers load ahead of time, so the right one is on the back when you turn the player cover. The old cover no longer blinks back after a skip, the turning cover stays inside its ring, its edge matches the cover it belongs to, and the title fades instead of snapping. New in Settings > Help: record stutters for 30 seconds.",
+  "version": "3.44",
+  "sha256": "9183ad32818c46f30074eeabe9c64872b7a5ef776abb70d8e623b0e9a7b5fa0e",
+  "notes": "Background speed slider in Settings > Player, from still to 5x. It starts a bit faster than before. The big playlist cover keeps one size while you scroll, always stays clear of the title, and has its glass edge back instead of the drop shadow.",
   "history": [
+    {
+      "version": "3.44",
+      "notes": "Background speed slider in Settings > Player, from still to 5x. It starts a bit faster than before. The big playlist cover keeps one size while you scroll, always stays clear of the title, and has its glass edge back instead of the drop shadow."
+    },
     {
       "version": "3.43",
       "notes": "The next songs' covers load ahead of time, so the right one is on the back when you turn the player cover. The old cover no longer blinks back after a skip, the turning cover stays inside its ring, its edge matches the cover it belongs to, and the title fades instead of snapping. New in Settings > Help: record stutters for 30 seconds."
@@ -58,10 +62,6 @@
     {
       "version": "3.29",
       "notes": "More space between the song title and the queue and save buttons."
-    },
-    {
-      "version": "3.28",
-      "notes": "BlackGlass now checks for updates by itself every few minutes and pops up with what's new."
     }
   ]
 }
