@@ -1,8 +1,12 @@
 {
-  "version": "3.56",
-  "sha256": "c59f20262f047cf4d7a5b2ec09b1a5287344c28d4c5cd0bb3b1a527f0b2dfbd5",
-  "notes": "Artists on Home use their square pictures. Drop shadows are gone from names, covers and icons. The goodness row only shows in a song's menu, not in Queue. Songs with a video get a cover that fits above the controls. Friends row on Home stays in view.",
+  "version": "3.57",
+  "sha256": "8a399ddb9d60248caf38ada3f79a4a8c0377fad71a22f129d70b0c0a39af2c17",
+  "notes": "The friends button by Home's filters is gone, since friends are across the top now.",
   "history": [
+    {
+      "version": "3.57",
+      "notes": "The friends button by Home's filters is gone, since friends are across the top now."
+    },
     {
       "version": "3.56",
       "notes": "Artists on Home use their square pictures. Drop shadows are gone from names, covers and icons. The goodness row only shows in a song's menu, not in Queue. Songs with a video get a cover that fits above the controls. Friends row on Home stays in view."
@@ -58,10 +62,6 @@
     {
       "version": "3.43",
       "notes": "The next songs' covers load ahead of time, so the right one is on the back when you turn the player cover. The old cover no longer blinks back after a skip, the turning cover stays inside its ring, its edge matches the cover it belongs to, and the title fades instead of snapping. New in Settings > Help: record stutters for 30 seconds."
-    },
-    {
-      "version": "3.42",
-      "notes": "Fixes a likely crash in song tracking and cuts the sigil theme's memory use. If Spotify crashes, the next launch offers a report you can copy and paste to Claude. It's also in Settings > Help."
     }
   ]
 }
