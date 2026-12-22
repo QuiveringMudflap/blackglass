@@ -1,0 +1,60 @@
+    t =    40.72s         Find the Target Application 'test.blackglass.StandIn'
+    t =    41.01s         Find the Target Application 'test.blackglass.StandIn'
+    t =    41.74s         Find the Target Application 'test.blackglass.StandIn'
+    t =    44.11s Tear Down
+Test Case '-[StandInUITests.BlackGlassTests test21_flipHalfwayAndBack]' passed (45.416 seconds).
+Test Case '-[StandInUITests.BlackGlassTests test24_holdSwipeUpAdds]' started.
+    t =     0.00s Start Test at 2026-12-22 07:33:29.674
+    t =     0.10s Set Up
+    t =     0.10s Open test.blackglass.StandIn
+    t =     0.10s     Launch test.blackglass.StandIn
+    t =     0.10s         Terminate test.blackglass.StandIn:10900
+2026-12-22 07:33:31.194 xcodebuild[6353:23459] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-22 07:33:31.194 xcodebuild[6353:23459] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    34.64s         Setting up automation session
+    t =    58.53s Find the Target Application 'test.blackglass.StandIn'
+    t =    65.65s Find the Target Application 'test.blackglass.StandIn'
+    t =    65.91s Find the Target Application 'test.blackglass.StandIn'
+    t =    66.01s Find the Target Application 'test.blackglass.StandIn'
+    t =    66.21s Press Target Application 'test.blackglass.StandIn'[0.00, 0.00] -> (201.0, 742.0) for 0.7 seconds, then drag to Target Application 'test.blackglass.StandIn'[0.00, 0.00] -> (201.0, 742.0) -> (-90.0, -300.0) with velocity of 350.00 pixels per second, and then hold for 1.2 seconds 
+    t =    66.21s     Find the Target Application 'test.blackglass.StandIn'
+    t =    66.39s     Check for interrupting elements affecting "StandIn" Application
+    t =    66.52s     Synthesize event
+    t =    66.55s         Find the Target Application 'test.blackglass.StandIn'
+    t =    66.61s         Find the Target Application 'test.blackglass.StandIn'
+    t =    66.67s         Find the Target Application 'test.blackglass.StandIn'
+    t =    66.72s         Find the Target Application 'test.blackglass.StandIn'
+    t =    66.75s         Find the Target Application 'test.blackglass.StandIn'
+    t =    70.57s Tear Down
+Test Case '-[StandInUITests.BlackGlassTests test24_holdSwipeUpAdds]' passed (71.166 seconds).
+Test Case '-[StandInUITests.BlackGlassTests test30_jamRequest]' started.
+    t =     0.00s Start Test at 2026-12-22 07:34:40.840
+    t =     0.06s Set Up
+    t =     0.06s Open test.blackglass.StandIn
+    t =     0.06s     Launch test.blackglass.StandIn
+    t =     0.06s         Terminate test.blackglass.StandIn:14081
+2026-12-22 07:34:41.975 xcodebuild[6353:23459] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-22 07:34:41.975 xcodebuild[6353:23459] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    15.58s         Setting up automation session
+    t =    35.31s Tap "Accept" Button
+    t =    35.31s     Find the "Accept" Button
+    t =    35.54s     Check for interrupting elements affecting "Accept" Button
+    t =    35.60s     Synthesize event
+    t =    37.85s Tear Down
+Test Case '-[StandInUITests.BlackGlassTests test30_jamRequest]' passed (38.146 seconds).
+Test Suite 'BlackGlassTests' passed at 2026-12-22 07:35:18.987.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 154.728 (173.544) seconds
+Test Suite 'StandInUITests.xctest' passed at 2026-12-22 07:35:18.987.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 154.728 (173.545) seconds
+Test Suite 'Selected tests' passed at 2026-12-22 07:35:18.987.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 154.728 (173.546) seconds
+2026-12-22 07:35:57.101 xcodebuild[6353:23459] [MT] IDETestOperationsObserverDebug: 304.735 elapsed -- Testing started completed.
+2026-12-22 07:35:57.102 xcodebuild[6353:23459] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-22 07:35:57.102 xcodebuild[6353:23459] [MT] IDETestOperationsObserverDebug: 304.735 sec, +304.735 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/Library/Developer/Xcode/DerivedData/BGTest-dqwyvqpkpoyrokbwjiwxksleegll/Logs/Test/Test-StandIn-2026.12.22_07-30-44-+0000.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

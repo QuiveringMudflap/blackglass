@@ -1,0 +1,6 @@
+Test Case '-[StandInUITests.BlackGlassTests test21_flipHalfwayAndBack]' passed (45.416 seconds).
+Test Case '-[StandInUITests.BlackGlassTests test24_holdSwipeUpAdds]' passed (71.166 seconds).
+Test Case '-[StandInUITests.BlackGlassTests test30_jamRequest]' passed (38.146 seconds).
+	 Executed 3 tests, with 0 failures (0 unexpected) in 154.728 (173.544) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 154.728 (173.545) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 154.728 (173.546) seconds
