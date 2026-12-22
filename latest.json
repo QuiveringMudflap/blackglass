@@ -1,8 +1,12 @@
 {
-  "version": "3.52",
-  "sha256": "77a1d38579f06f400a862384114a8fc07fc4f782f9ed4fa754875d8ed7488039",
-  "notes": "Friends list uses Spotify's current listening feed, so everyone in Spotify's own friends row should show here too. Each friend has the cover of their song on their picture, and a ring while they're listening right now.",
+  "version": "3.53",
+  "sha256": "25f281eadca34c0cfebcdbf893fa5b19985e4a9b09039ecf789932697ed04ef3",
+  "notes": "The three-dots menu shows how many times you've played a song, under its title. Also fixed the grey strip along the top of that menu.",
   "history": [
+    {
+      "version": "3.53",
+      "notes": "The three-dots menu shows how many times you've played a song, under its title. Also fixed the grey strip along the top of that menu."
+    },
     {
       "version": "3.52",
       "notes": "Friends list uses Spotify's current listening feed, so everyone in Spotify's own friends row should show here too. Each friend has the cover of their song on their picture, and a ring while they're listening right now."
@@ -58,10 +62,6 @@
     {
       "version": "3.39",
       "notes": "Cyber sigil fixes: Spotify's Home no longer shows through ours, covers show up instead of black slabs, and the grey strip above the tabs is gone. The Jam bar matches the mini player now, in both themes."
-    },
-    {
-      "version": "3.38",
-      "notes": "The player cover turns the other way now, and has real thickness. Playlist covers are still big, but clean: no more painted edges. Cyber sigil is chaos: thickets, thorns, runes and embers everywhere. Adding to a playlist uses a new route to Spotify, and its panel is solid enough to read. The Home filters no longer slide under the friends button."
     }
   ]
 }
