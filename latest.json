@@ -1,8 +1,12 @@
 {
-  "version": "3.33",
-  "sha256": "6f0669e2ff2d8830296f6dc463beac24a6c40826b006410fda74fc44b3f9fea5",
-  "notes": "Swiping the mini player left or right now restarts the song. Swipe down skips with a short flick, and you can flick again straight away. Everything opens faster: player, playlists, pages, tabs, menus and Spotify's own animations.",
+  "version": "3.34",
+  "sha256": "86eb16b97e29d8a57743b139bc9564ac3457450c6072c089de1ea43d749da469",
+  "notes": "Opening a page that has no cover no longer leaves a big picture sitting on top of the songs. First version tested on a simulated iPhone before going out.",
   "history": [
+    {
+      "version": "3.34",
+      "notes": "Opening a page that has no cover no longer leaves a big picture sitting on top of the songs. First version tested on a simulated iPhone before going out."
+    },
     {
       "version": "3.33",
       "notes": "Swiping the mini player left or right now restarts the song. Swipe down skips with a short flick, and you can flick again straight away. Everything opens faster: player, playlists, pages, tabs, menus and Spotify's own animations."
