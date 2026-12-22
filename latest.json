@@ -1,8 +1,12 @@
 {
-  "version": "3.76",
-  "sha256": "b59ad36b21291608ab9fbd067358b053764ac90c843d8c9b7abbbc036bcca5ab",
-  "notes": "Lyrics under the cover, in time with the song. The still grain is back and the wind is gone. The goodness ring sits clear of the progress bar.",
+  "version": "3.77",
+  "sha256": "e2d5afbe75976059c8a4ef29a35e6b0c18d3f40e24962d29f09bed35bdea8e26",
+  "notes": "Smart shuffle works with the phone locked again, without skipping songs halfway or misjudging good ones. No more underlines on the sort buttons.",
   "history": [
+    {
+      "version": "3.77",
+      "notes": "Smart shuffle works with the phone locked again, without skipping songs halfway or misjudging good ones. No more underlines on the sort buttons."
+    },
     {
       "version": "3.76",
       "notes": "Lyrics under the cover, in time with the song. The still grain is back and the wind is gone. The goodness ring sits clear of the progress bar."
@@ -58,10 +62,6 @@
     {
       "version": "3.63",
       "notes": "The movie start finds Spotify's loading screen more reliably, and the report says what it saw."
-    },
-    {
-      "version": "3.62",
-      "notes": "A movie start: the camera creeps up on the logo while Spotify loads, light runs across it, then you fly through it into Home."
     }
   ]
 }
