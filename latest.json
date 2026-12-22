@@ -1,8 +1,12 @@
 {
-  "version": "3.72",
-  "sha256": "6397db59d9b4bdd23abfb64a9afba509a60c37bdde6e2561672c1cdb952b099a",
-  "notes": "Sort a playlist by goodness, and flip any order, from Spotify's own Sort menu. Play counts move from today. Song count beside the hours. Small shadow behind the clock while you scroll. The filters on Home aren't cut in half any more.",
+  "version": "3.73",
+  "sha256": "b736ee0942398e932d73bc6e7640a7ab47aae0428b1b3a233a021acb9f57c798",
+  "notes": "Play counts animate to their next number, with eight styles to pick from (Settings, Home and playlists, Number animation). Your own plays get lighter the more you've played a song.",
   "history": [
+    {
+      "version": "3.73",
+      "notes": "Play counts animate to their next number, with eight styles to pick from (Settings, Home and playlists, Number animation). Your own plays get lighter the more you've played a song."
+    },
     {
       "version": "3.72",
       "notes": "Sort a playlist by goodness, and flip any order, from Spotify's own Sort menu. Play counts move from today. Song count beside the hours. Small shadow behind the clock while you scroll. The filters on Home aren't cut in half any more."
@@ -58,10 +62,6 @@
     {
       "version": "3.59",
       "notes": "The dent when you press a button has the same corners as the button."
-    },
-    {
-      "version": "3.58",
-      "notes": "Artist pictures on Home are cropped instead of squeezed, and smoother. A song at 50 goodness looks like normal; lower gets darker, higher gets brighter."
     }
   ]
 }
