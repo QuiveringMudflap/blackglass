@@ -1,8 +1,12 @@
 {
-  "version": "3.74",
-  "sha256": "c0da17c681112ea9cfe369737b8a78c8edecc32db0af34aed97cc30f655cb608",
-  "notes": "Menus and other pull-up pages keep one dark frosted background, at every height and while you drag them. The goodness row matches the rows around it. Play counts use Drop, with less movement.",
+  "version": "3.75",
+  "sha256": "0f08eb65a5f7b1d717e8ee66bb50e5d1a68d8c26087ff5abefa0e68398a5c79f",
+  "notes": "Smart shuffle never skips songs while the phone is locked or you're in another app. There's a switch if you want it to (Settings, Player).",
   "history": [
+    {
+      "version": "3.75",
+      "notes": "Smart shuffle never skips songs while the phone is locked or you're in another app. There's a switch if you want it to (Settings, Player)."
+    },
     {
       "version": "3.74",
       "notes": "Menus and other pull-up pages keep one dark frosted background, at every height and while you drag them. The goodness row matches the rows around it. Play counts use Drop, with less movement."
@@ -58,10 +62,6 @@
     {
       "version": "3.61",
       "notes": "Album covers in Rewind. Your own play count under every song's title, and in the player. The lyrics card's buttons aren't cut off any more. Playlist buttons sit evenly, and pressing the Add and Sort strip no longer dents all of it."
-    },
-    {
-      "version": "3.60",
-      "notes": "The heart is simply on or off. Fixed a settings row that got a goodness ring over its words."
     }
   ]
 }
