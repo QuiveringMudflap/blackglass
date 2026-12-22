@@ -1,8 +1,12 @@
 {
-  "version": "3.79",
-  "sha256": "6fe1513bba5f20cd37a02a22b38e9e4d87a63ca7094491abf9ff70361ebc9da2",
-  "notes": "No more dark boxes behind album cards. Songs on album and single pages get their goodness ring and plays.",
+  "version": "3.80",
+  "sha256": "93001277832cc551b4df818f93ddc6ce3c329f7fe88a1455dcdb4710f242d432",
+  "notes": "Tap a song's goodness ring to like it. The goodness slider is gone, only reset is left. Play counts are always the full number.",
   "history": [
+    {
+      "version": "3.80",
+      "notes": "Tap a song's goodness ring to like it. The goodness slider is gone, only reset is left. Play counts are always the full number."
+    },
     {
       "version": "3.79",
       "notes": "No more dark boxes behind album cards. Songs on album and single pages get their goodness ring and plays."
@@ -58,10 +62,6 @@
     {
       "version": "3.66",
       "notes": "The player shows the song's goodness: a ring round the heart, and the number under the artist. Tap the number to change it."
-    },
-    {
-      "version": "3.65",
-      "notes": "A proper camera move at start-up: a breath back, a dive through the very middle of the logo, then slow motion as Home settles. The dark ring round the logo is gone."
     }
   ]
 }
