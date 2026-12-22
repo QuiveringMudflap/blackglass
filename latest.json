@@ -1,8 +1,12 @@
 {
-  "version": "3.48",
-  "sha256": "bcd3fa8487a195c7450a723aeab0e9b9c040824ec859e8b8d57b09d39866cc40",
-  "notes": "Artist pages cleaned up: no more Clips, no dark bands behind cards, the photo melts into the background, lists fade out at the top instead of being cut off, and cards share the same round corners.",
+  "version": "3.49",
+  "sha256": "c7ec99a2c209229ac2d118ecfc049034e9092c57d424e79f90929370db6fd71a",
+  "notes": "Smart shuffle only learns from swiping the mini player down and double-tapping beside the cover. Playlist covers are smaller, no longer flicker between two sizes, and nothing darkens them. The gap between save and share is closed.",
   "history": [
+    {
+      "version": "3.49",
+      "notes": "Smart shuffle only learns from swiping the mini player down and double-tapping beside the cover. Playlist covers are smaller, no longer flicker between two sizes, and nothing darkens them. The gap between save and share is closed."
+    },
     {
       "version": "3.48",
       "notes": "Artist pages cleaned up: no more Clips, no dark bands behind cards, the photo melts into the background, lists fade out at the top instead of being cut off, and cards share the same round corners."
@@ -58,10 +62,6 @@
     {
       "version": "3.34",
       "notes": "Opening a page that has no cover no longer leaves a big picture sitting on top of the songs. First version tested on a simulated iPhone before going out."
-    },
-    {
-      "version": "3.33",
-      "notes": "Swiping the mini player left or right now restarts the song. Swipe down skips with a short flick, and you can flick again straight away. Everything opens faster: player, playlists, pages, tabs, menus and Spotify's own animations."
     }
   ]
 }
