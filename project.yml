@@ -1,0 +1,8 @@
+name: BGTest
+options: {bundleIdPrefix: test.blackglass}
+settings: {CODE_SIGNING_ALLOWED: "NO", IPHONEOS_DEPLOYMENT_TARGET: "17.0", GENERATE_INFOPLIST_FILE: "YES", INFOPLIST_KEY_UILaunchScreen_Generation: "YES", CLANG_ENABLE_OBJC_ARC: "YES", CLANG_ENABLE_MODULES: "YES", SWIFT_VERSION: "5.0"}
+targets:
+  StandIn: {type: application, platform: iOS, sources: [App]}
+  StandInUITests: {type: bundle.ui-testing, platform: iOS, sources: [UITests], dependencies: [{target: StandIn}]}
+schemes:
+  StandIn: {build: {targets: {StandIn: all, StandInUITests: [test]}}, test: {targets: [StandInUITests]}}
