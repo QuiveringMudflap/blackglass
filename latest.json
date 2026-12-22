@@ -1,8 +1,12 @@
 {
-  "version": "3.53",
-  "sha256": "25f281eadca34c0cfebcdbf893fa5b19985e4a9b09039ecf789932697ed04ef3",
-  "notes": "The three-dots menu shows how many times you've played a song, under its title. Also fixed the grey strip along the top of that menu.",
+  "version": "3.54",
+  "sha256": "e37f360ac5de5c8dfc8135728552f0b32a86efc0e04d3c690ea5a346041a53f3",
+  "notes": "Friends across the top of Home, like stories. Tap one for a card with their song: preview, add to queue, add to a playlist, or play. Fixed the crash when tapping a friend.",
   "history": [
+    {
+      "version": "3.54",
+      "notes": "Friends across the top of Home, like stories. Tap one for a card with their song: preview, add to queue, add to a playlist, or play. Fixed the crash when tapping a friend."
+    },
     {
       "version": "3.53",
       "notes": "The three-dots menu shows how many times you've played a song, under its title. Also fixed the grey strip along the top of that menu."
@@ -58,10 +62,6 @@
     {
       "version": "3.40",
       "notes": "Cyber sigil has new fonts: jagged metal lettering for titles, sharp techy lettering for the small stuff. Drop shadows behind everything: words, covers, slabs, icons, thorns and the tab bar."
-    },
-    {
-      "version": "3.39",
-      "notes": "Cyber sigil fixes: Spotify's Home no longer shows through ours, covers show up instead of black slabs, and the grey strip above the tabs is gone. The Jam bar matches the mini player now, in both themes."
     }
   ]
 }
