@@ -1,8 +1,12 @@
 {
-  "version": "3.68",
-  "sha256": "9a1bf69a2540581074d3fc8836b77e50d210a8be89086a81ce2ec1ce78953fd1",
-  "notes": "Your own plays really show now, in playlists and the player. The goodness number moved inside the heart's ring. The empty lyrics card no longer pokes up at the bottom of the player.",
+  "version": "3.69",
+  "sha256": "82295b965137890d9239c0453146b146abbe220528d5f3564ec5aa1d17e10370",
+  "notes": "Playlist buttons finally sit next to each other, evenly spaced. The downloading ring takes your accent colour.",
   "history": [
+    {
+      "version": "3.69",
+      "notes": "Playlist buttons finally sit next to each other, evenly spaced. The downloading ring takes your accent colour."
+    },
     {
       "version": "3.68",
       "notes": "Your own plays really show now, in playlists and the player. The goodness number moved inside the heart's ring. The empty lyrics card no longer pokes up at the bottom of the player."
@@ -58,10 +62,6 @@
     {
       "version": "3.55",
       "notes": "Goodness starts at 50, goes up as you listen with no limit, and dims or brightens each song. A small heart between the times in the player. The Reset goodness row in the song menu shows now, and the menu's top is no longer cut off."
-    },
-    {
-      "version": "3.54",
-      "notes": "Friends across the top of Home, like stories. Tap one for a card with their song: preview, add to queue, add to a playlist, or play. Fixed the crash when tapping a friend."
     }
   ]
 }
