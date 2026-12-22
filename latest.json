@@ -1,8 +1,12 @@
 {
-  "version": "3.40",
-  "sha256": "2cff784068d1cebf3932cd4154b2c9470c8ad0a617b57b827b4cee4b89b10906",
-  "notes": "Cyber sigil has new fonts: jagged metal lettering for titles, sharp techy lettering for the small stuff. Drop shadows behind everything: words, covers, slabs, icons, thorns and the tab bar.",
+  "version": "3.41",
+  "sha256": "69b94159058eb4c8f9550d2b50954a2f3137a047ce24bfeb361c8f97dc5d3a5e",
+  "notes": "Cyber sigil is back to the default font. Shadows stay.",
   "history": [
+    {
+      "version": "3.41",
+      "notes": "Cyber sigil is back to the default font. Shadows stay."
+    },
     {
       "version": "3.40",
       "notes": "Cyber sigil has new fonts: jagged metal lettering for titles, sharp techy lettering for the small stuff. Drop shadows behind everything: words, covers, slabs, icons, thorns and the tab bar."
