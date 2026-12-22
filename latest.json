@@ -1,8 +1,12 @@
 {
-  "version": "3.66",
-  "sha256": "469364ee3b3a82b5d0797f881dbb1407d330ed67c35bc6a79f81cf162adfe79d",
-  "notes": "The player shows the song's goodness: a ring round the heart, and the number under the artist. Tap the number to change it.",
+  "version": "3.67",
+  "sha256": "b02ab32c81b57caef2e853c142e8ee79ce584decbf08ced3884065379a140882",
+  "notes": "Your own plays have their own line under every song in a playlist, including songs you haven't played yet.",
   "history": [
+    {
+      "version": "3.67",
+      "notes": "Your own plays have their own line under every song in a playlist, including songs you haven't played yet."
+    },
     {
       "version": "3.66",
       "notes": "The player shows the song's goodness: a ring round the heart, and the number under the artist. Tap the number to change it."
@@ -58,10 +62,6 @@
     {
       "version": "3.53",
       "notes": "The three-dots menu shows how many times you've played a song, under its title. Also fixed the grey strip along the top of that menu."
-    },
-    {
-      "version": "3.52",
-      "notes": "Friends list uses Spotify's current listening feed, so everyone in Spotify's own friends row should show here too. Each friend has the cover of their song on their picture, and a ring while they're listening right now."
     }
   ]
 }
