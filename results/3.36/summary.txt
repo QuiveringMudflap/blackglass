@@ -1,0 +1,9 @@
+/Users/runner/work/blackglass/blackglass/UITests/Tests.swift:21: error: -[StandInUITests.BlackGlassTests test03_flickDownSkips] : XCTAssertTrue failed - app and plugin did not start: ["loaded"]
+Test Case '-[StandInUITests.BlackGlassTests test03_flickDownSkips]' failed (58.543 seconds).
+Test Case '-[StandInUITests.BlackGlassTests test22_flipByButtonsFast]' passed (53.750 seconds).
+Test Case '-[StandInUITests.BlackGlassTests test25_holdSwipeUpThenTap]' passed (29.289 seconds).
+error: SKY none
+Test Case '-[StandInUITests.BlackGlassTests test40_sigil]' passed (61.623 seconds).
+	 Executed 4 tests, with 1 failure (0 unexpected) in 203.204 (216.667) seconds
+	 Executed 4 tests, with 1 failure (0 unexpected) in 203.204 (216.669) seconds
+	 Executed 4 tests, with 1 failure (0 unexpected) in 203.204 (216.671) seconds

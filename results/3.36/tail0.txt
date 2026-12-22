@@ -1,0 +1,60 @@
+    t =    15.87s Press Target Application 'test.blackglass.StandIn'[0.00, 0.00] -> (201.0, 742.0) for 0.0 seconds, then drag to Target Application 'test.blackglass.StandIn'[0.00, 0.00] -> (201.0, 742.0) -> (0.0, -70.0) with velocity of 700.00 pixels per second, and then hold for 0.0 seconds 
+    t =    15.87s     Find the Target Application 'test.blackglass.StandIn'
+    t =    15.90s     Check for interrupting elements affecting "StandIn" Application
+    t =    15.96s     Synthesize event
+    t =    15.97s         Find the Target Application 'test.blackglass.StandIn'
+    t =    16.00s         Find the Target Application 'test.blackglass.StandIn'
+    t =    16.03s         Find the Target Application 'test.blackglass.StandIn'
+    t =    16.08s         Find the Target Application 'test.blackglass.StandIn'
+    t =    16.15s         Find the Target Application 'test.blackglass.StandIn'
+    t =    17.50s Open test.blackglass.StandIn
+    t =    17.50s     Launch test.blackglass.StandIn
+    t =    17.50s         Terminate test.blackglass.StandIn:12121
+2026-12-22 07:34:07.384 xcodebuild[5246:20512] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-22 07:34:07.384 xcodebuild[5246:20512] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    19.03s         Setting up automation session
+    t =    26.00s Tap "pill 2" Button
+    t =    26.00s     Find the "pill 2" Button
+    t =    31.59s     Check for interrupting elements affecting "Shortcut.Card.Home" Button
+    t =    31.72s     Synthesize event
+    t =    34.88s Open test.blackglass.StandIn
+    t =    34.88s     Launch test.blackglass.StandIn
+    t =    34.88s         Terminate test.blackglass.StandIn:12623
+2026-12-22 07:34:24.740 xcodebuild[5246:20512] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-22 07:34:24.740 xcodebuild[5246:20512] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    36.21s         Setting up automation session
+    t =    48.26s Find the Target Application 'test.blackglass.StandIn'
+    t =    53.99s Find the Target Application 'test.blackglass.StandIn'
+    t =    54.69s Tap Target Application 'test.blackglass.StandIn'[0.00, 0.00] -> (201.0, 742.0)
+    t =    54.69s     Find the Target Application 'test.blackglass.StandIn'
+    t =    54.99s     Check for interrupting elements affecting "StandIn" Application
+    t =    55.06s     Synthesize event
+    t =    55.07s         Find the Target Application 'test.blackglass.StandIn'
+    t =    55.12s         Find the Target Application 'test.blackglass.StandIn'
+    t =    55.16s         Find the Target Application 'test.blackglass.StandIn'
+error: SKY none
+    t =    58.46s Tap "pNext" Button
+    t =    58.46s     Find the "pNext" Button
+    t =    58.89s     Check for interrupting elements affecting "pNext" Button
+    t =    59.02s     Synthesize event
+    t =    60.55s Tear Down
+Test Case '-[StandInUITests.BlackGlassTests test40_sigil]' passed (61.623 seconds).
+Test Suite 'BlackGlassTests' failed at 2026-12-22 07:34:50.408.
+	 Executed 4 tests, with 1 failure (0 unexpected) in 203.204 (216.667) seconds
+Test Suite 'StandInUITests.xctest' failed at 2026-12-22 07:34:50.410.
+	 Executed 4 tests, with 1 failure (0 unexpected) in 203.204 (216.669) seconds
+Test Suite 'Selected tests' failed at 2026-12-22 07:34:50.411.
+	 Executed 4 tests, with 1 failure (0 unexpected) in 203.204 (216.671) seconds
+2026-12-22 07:35:24.417 xcodebuild[5246:20512] [MT] IDETestOperationsObserverDebug: 298.595 elapsed -- Testing started completed.
+2026-12-22 07:35:24.430 xcodebuild[5246:20512] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-22 07:35:24.430 xcodebuild[5246:20512] [MT] IDETestOperationsObserverDebug: 298.595 sec, +298.595 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/Library/Developer/Xcode/DerivedData/BGTest-cyichwalrvikwrewidmxjsxyrtvz/Logs/Test/Test-StandIn-2026.12.22_07-29-58-+0000.xcresult
+
+Failing tests:
+	BlackGlassTests.test03_flickDownSkips()
+
+** TEST EXECUTE FAILED **
+
+Testing started
