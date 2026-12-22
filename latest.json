@@ -1,8 +1,12 @@
 {
-  "version": "3.69",
-  "sha256": "82295b965137890d9239c0453146b146abbe220528d5f3564ec5aa1d17e10370",
-  "notes": "Playlist buttons finally sit next to each other, evenly spaced. The downloading ring takes your accent colour.",
+  "version": "3.70",
+  "sha256": "25cd936aac387424b6eab4da92e5a599da78cfd1edba89f9c8c472f986429ce9",
+  "notes": "Play counts now climb in between Spotify's daily updates, at each song's own speed (a guess). Clear glass on the Connect page. The goodness ring slowly turns white from 100 to 500. No more \"You:\" on your own plays.",
   "history": [
+    {
+      "version": "3.70",
+      "notes": "Play counts now climb in between Spotify's daily updates, at each song's own speed (a guess). Clear glass on the Connect page. The goodness ring slowly turns white from 100 to 500. No more \"You:\" on your own plays."
+    },
     {
       "version": "3.69",
       "notes": "Playlist buttons finally sit next to each other, evenly spaced. The downloading ring takes your accent colour."
@@ -58,10 +62,6 @@
     {
       "version": "3.56",
       "notes": "Artists on Home use their square pictures. Drop shadows are gone from names, covers and icons. The goodness row only shows in a song's menu, not in Queue. Songs with a video get a cover that fits above the controls. Friends row on Home stays in view."
-    },
-    {
-      "version": "3.55",
-      "notes": "Goodness starts at 50, goes up as you listen with no limit, and dims or brightens each song. A small heart between the times in the player. The Reset goodness row in the song menu shows now, and the menu's top is no longer cut off."
     }
   ]
 }
