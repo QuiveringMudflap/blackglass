@@ -1,8 +1,12 @@
 {
-  "version": "3.59",
-  "sha256": "053c479853aa17bb1687892b2d15196c9fe6697c23f281cdab4a7692d31121ce",
-  "notes": "The dent when you press a button has the same corners as the button.",
+  "version": "3.60",
+  "sha256": "760421e270825016d7810d9d677158665722671642719835c97b8dea0abe14f9",
+  "notes": "The heart is simply on or off. Fixed a settings row that got a goodness ring over its words.",
   "history": [
+    {
+      "version": "3.60",
+      "notes": "The heart is simply on or off. Fixed a settings row that got a goodness ring over its words."
+    },
     {
       "version": "3.59",
       "notes": "The dent when you press a button has the same corners as the button."
@@ -58,10 +62,6 @@
     {
       "version": "3.46",
       "notes": "Fixes several bugs that could crash the app at random or when opening the player. If it still crashes twice in a row soon after opening, BlackGlass now switches parts off by itself so you can keep using it. Swiping the mini player down skips straight away with a small bounce. The crash pop-up stays until you answer it."
-    },
-    {
-      "version": "3.45",
-      "notes": "Screen reports no longer include your Spotify username."
     }
   ]
 }
