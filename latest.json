@@ -1,8 +1,12 @@
 {
-  "version": "3.32",
-  "sha256": "9045ad424630444ae65b3b3111917262f7e618a5f0263c15c032dd6375579030",
-  "notes": "The 'turn on push notifications' nag now closes itself too. Pop-ups that came out white with white text get a dark card so you can read them.",
+  "version": "3.33",
+  "sha256": "6f0669e2ff2d8830296f6dc463beac24a6c40826b006410fda74fc44b3f9fea5",
+  "notes": "Swiping the mini player left or right now restarts the song. Swipe down skips with a short flick, and you can flick again straight away. Everything opens faster: player, playlists, pages, tabs, menus and Spotify's own animations.",
   "history": [
+    {
+      "version": "3.33",
+      "notes": "Swiping the mini player left or right now restarts the song. Swipe down skips with a short flick, and you can flick again straight away. Everything opens faster: player, playlists, pages, tabs, menus and Spotify's own animations."
+    },
     {
       "version": "3.32",
       "notes": "The 'turn on push notifications' nag now closes itself too. Pop-ups that came out white with white text get a dark card so you can read them."
