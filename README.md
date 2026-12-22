@@ -1,5 +1,24 @@
 # BlackGlass
 
+```text
+ ________  ___       ________  ________  ___  __
+|\   __  \|\  \     |\   __  \|\   ____\|\  \|\  \
+\ \  \|\ /\ \  \    \ \  \|\  \ \  \___|\ \  \/  /|_
+ \ \   __  \ \  \    \ \   __  \ \  \    \ \   ___  \
+  \ \  \|\  \ \  \____\ \  \ \  \ \  \____\ \  \\ \  \
+   \ \_______\ \_______\ \__\ \__\ \_______\ \__\\ \__\
+    \|_______|\|_______|\|__|\|__|\|_______|\|__| \|__|
+
+ ________  ___       ________  ________   ________
+|\   ____\|\  \     |\   __  \|\   ____\ |\   ____\
+\ \  \___|\ \  \    \ \  \|\  \ \  \___|_\ \  \___|_
+ \ \  \  __\ \  \    \ \   __  \ \_____  \\ \_____  \
+  \ \  \|\  \ \  \____\ \  \ \  \|____|\  \\|____|\  \
+   \ \_______\ \_______\ \__\ \__\____\_\  \ ____\_\  \
+    \|_______|\|_______|\|__|\|__|\_________\\_________\
+                                 \|_________\|_________|
+```
+
 A plugin that gives Spotify on iPhone a full redesign. Liquid glass everywhere, OLED black or themed pages, and a rebuilt player. It runs inside **LiveContainer** and updates itself from this repo, so you set it up once and never touch it again.
 
 Not made by or affiliated with Spotify.
