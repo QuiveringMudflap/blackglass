@@ -62,7 +62,7 @@ Everything can be switched on and off in BlackGlass settings.
 - A computer (Windows, Mac or Linux), **only for the first setup**
 - A USB cable
 - An Apple Account. A free one works.
-- A decrypted **Spotify IPA**. BlackGlass is tested on **Spotify 2.6.3**. This repo doesn't host or link one.
+- A decrypted **Spotify IPA**. BlackGlass is made for **Spotify 9.0.98**, the version inside SpotC++ 2.6.3 (see [Credits](#credits)). This repo doesn't host one.
 
 ---
 
@@ -157,4 +157,7 @@ There's no tracking, no analytics and no BlackGlass server. Your listening minut
 
 ## Credits
 
-- **[EeveeSpotify](https://github.com/whoeevee/EeveeSpotifyReborn)** by whoeevee. A separate Spotify tweak that BlackGlass runs alongside. BlackGlass is its own project and isn't affiliated with it.
+- **[SpotC++](https://github.com/SpotCompiled/SpotC-Plus-Plus)** by SpotCompiled. The Spotify build BlackGlass is developed on: SpotC++ 2.6.3, with Spotify 9.0.98. It bundles EeveeSpotify 6.2.2 and Sposify.
+- **[EeveeSpotify](https://github.com/whoeevee/EeveeSpotifyReborn)** by whoeevee. The tweak inside SpotC++ that BlackGlass runs alongside.
+
+These are separate projects. BlackGlass isn't affiliated with them.
