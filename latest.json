@@ -1,8 +1,12 @@
 {
-  "version": "3.80",
-  "sha256": "93001277832cc551b4df818f93ddc6ce3c329f7fe88a1455dcdb4710f242d432",
-  "notes": "Tap a song's goodness ring to like it. The goodness slider is gone, only reset is left. Play counts are always the full number.",
+  "version": "3.81",
+  "sha256": "39709dd8eab1cb2c809d0809d18e0da272e1962bad6195d5c147df9d48b7cc01",
+  "notes": "The number of songs in a playlist stays put under the title, beside the hours.",
   "history": [
+    {
+      "version": "3.81",
+      "notes": "The number of songs in a playlist stays put under the title, beside the hours."
+    },
     {
       "version": "3.80",
       "notes": "Tap a song's goodness ring to like it. The goodness slider is gone, only reset is left. Play counts are always the full number."
@@ -58,10 +62,6 @@
     {
       "version": "3.67",
       "notes": "Your own plays have their own line under every song in a playlist, including songs you haven't played yet."
-    },
-    {
-      "version": "3.66",
-      "notes": "The player shows the song's goodness: a ring round the heart, and the number under the artist. Tap the number to change it."
     }
   ]
 }
