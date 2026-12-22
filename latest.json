@@ -1,8 +1,12 @@
 {
-  "version": "3.67",
-  "sha256": "b02ab32c81b57caef2e853c142e8ee79ce584decbf08ced3884065379a140882",
-  "notes": "Your own plays have their own line under every song in a playlist, including songs you haven't played yet.",
+  "version": "3.68",
+  "sha256": "9a1bf69a2540581074d3fc8836b77e50d210a8be89086a81ce2ec1ce78953fd1",
+  "notes": "Your own plays really show now, in playlists and the player. The goodness number moved inside the heart's ring. The empty lyrics card no longer pokes up at the bottom of the player.",
   "history": [
+    {
+      "version": "3.68",
+      "notes": "Your own plays really show now, in playlists and the player. The goodness number moved inside the heart's ring. The empty lyrics card no longer pokes up at the bottom of the player."
+    },
     {
       "version": "3.67",
       "notes": "Your own plays have their own line under every song in a playlist, including songs you haven't played yet."
@@ -58,10 +62,6 @@
     {
       "version": "3.54",
       "notes": "Friends across the top of Home, like stories. Tap one for a card with their song: preview, add to queue, add to a playlist, or play. Fixed the crash when tapping a friend."
-    },
-    {
-      "version": "3.53",
-      "notes": "The three-dots menu shows how many times you've played a song, under its title. Also fixed the grey strip along the top of that menu."
     }
   ]
 }
