@@ -9,12 +9,13 @@ final class BlackGlassTests: XCTestCase {
         guard let d = FileManager.default.contents(atPath: log), let a = try? JSONSerialization.jsonObject(with: d) as? [[String: Any]] else { return [] }
         return a.map { Ev(t: $0["t"] as! Double, what: $0["what"] as! String, song: $0["song"] as! Int, restarts: $0["restarts"] as! Int, swiped: $0["swiped"] as! Int, prev: $0["prev"] as! Int) }
     }
-    func start(_ popup: String? = nil) {
+    func start(_ popup: String? = nil, args: [String] = [], env: [String: String] = [:]) {
         continueAfterFailure = true
         try? FileManager.default.removeItem(atPath: log)
         app.launchEnvironment = ["BG_DYLIB": "/tmp/bgout/BlackGlass.dylib", "BG_LOG": log]
         if let p = popup { app.launchEnvironment["BG_POPUP"] = p }
-        app.launchArguments = ["-blackglass.strikes", "0", "-blackglass.autoupdate", "NO"]
+        app.launchArguments = ["-blackglass.strikes", "0", "-blackglass.autoupdate", "NO"] + args
+        for (k, v) in env { app.launchEnvironment[k] = v }
         app.launch()
         XCTAssertTrue(events().contains { $0.what == "ready" }, "app and plugin did not start: \(events().map(\.what))")
         Thread.sleep(forTimeInterval: 1.2)
@@ -116,5 +117,113 @@ final class BlackGlassTests: XCTestCase {
         start("ask"); _ = saw("popupShown"); until { $0.contains { $0.what.hasPrefix("box") } }; Thread.sleep(forTimeInterval: 1); shot("question")
         let w = events().map(\.what)
         XCTAssertFalse(w.contains("popupDismissed"), "a real question must not be closed"); XCTAssertTrue(w.contains("boxDark"), "white text on white")
+    }
+
+    // Player: the cover turns over
+    func openPlayer() { card.tap(); _ = saw("playerOpen"); _ = saw("cover resting"); Thread.sleep(forTimeInterval: 1) }
+    var gaps: Int { events().filter { $0.what.hasPrefix("gap") }.count }
+    var cover: XCUICoordinate { app.coordinate(withNormalizedOffset: .zero).withOffset(CGVector(dx: app.frame.width / 2, dy: 330)) }
+    func settled() { until { e in guard let i = e.lastIndex(where: { $0.what == "cover turning" }) else { return false }; return e[i...].contains { $0.what.hasPrefix("rest") } }; Thread.sleep(forTimeInterval: 0.5) }
+    func test20_flipBySwipe() {
+        start(); openPlayer(); shot("player")
+        cover.press(forDuration: 0.01, thenDragTo: cover.withOffset(CGVector(dx: -150, dy: 0)), withVelocity: 700, thenHoldForDuration: 0)
+        shot("flip-mid"); settled(); shot("flip-done")
+        let e = events()
+        XCTAssertEqual(e.last!.song, 3, "swipe left is the next song: \(e.map(\.what))"); XCTAssertEqual(e.last!.swiped, 0)
+        XCTAssertTrue(e.contains { $0.what == "cover turning" }); XCTAssertEqual(e.last(where: { $0.what.hasPrefix("rest") })?.what, "restRight")
+        XCTAssertEqual(gaps, 0, "the cover vanished")
+    }
+    func test21_flipHalfwayAndBack() {
+        start(); openPlayer()
+        cover.press(forDuration: 0.01, thenDragTo: cover.withOffset(CGVector(dx: -45, dy: 0)), withVelocity: 60, thenHoldForDuration: 0.4)
+        settled(); XCTAssertEqual(events().last!.song, 2, "a small nudge must not skip"); XCTAssertEqual(gaps, 0)
+    }
+    func test22_flipByButtonsFast() {
+        start(); openPlayer()
+        let next = app.buttons["pNext"], back = app.buttons["pBack"]
+        let p = next.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5))
+        for _ in 0..<6 { p.tap() }
+        settled(); shot("after-six")
+        var e = events()
+        XCTAssertEqual(e.last!.song, 8, "six taps, six songs"); XCTAssertEqual(gaps, 0, "flickered")
+        XCTAssertEqual(e.last(where: { $0.what.hasPrefix("rest") })?.what, "restRight", "landed on the wrong cover")
+        back.tap(); settled(); e = events()
+        XCTAssertEqual(e.last!.song, 7); XCTAssertEqual(e.last(where: { $0.what.hasPrefix("rest") })?.what, "restRight")
+        XCTAssertFalse(e.contains { $0.what.contains("rowSeen") && $0.what.hasPrefix("cover turning") }, "Spotify's own covers showed behind")
+    }
+    // Playlist page
+    func test23_bigCoverAndNoGap() {
+        start(); app.buttons["pill 2"].tap(); until { $0.contains { $0.what.hasPrefix("roots") } }; Thread.sleep(forTimeInterval: 0.6); shot("roots")
+        let w = events().map(\.what), r = w.first { $0.hasPrefix("roots") } ?? "", g = w.first { $0.hasPrefix("rowGap") } ?? ""
+        XCTAssertGreaterThan(Double(r.split(separator: " ")[1]) ?? 0, 420, r); XCTAssertTrue(r.hasSuffix("0.01"), r)
+        let n = g.split(separator: " ").compactMap { Double($0) }
+        XCTAssertEqual(n.count, 2); if n.count == 2 { XCTAssertEqual(n[0], n[1], accuracy: 4, "empty slot still there") }
+        let a = app.coordinate(withNormalizedOffset: .zero)
+        a.withOffset(CGVector(dx: 200, dy: 600)).press(forDuration: 0.05, thenDragTo: a.withOffset(CGVector(dx: 200, dy: 380)), withVelocity: 300, thenHoldForDuration: 0.5)
+        _ = until { $0.contains { $0.what.hasPrefix("scrolled") } }; shot("scrolled")
+        let s = events().last { $0.what.hasPrefix("scrolled") }!.what.split(separator: " ")
+        XCTAssertGreaterThan(Double(s[3])!, 0.9, "heading vanished too early: \(s)")
+    }
+    // Mini player
+    func test24_holdSwipeUpAdds() {
+        start(); Thread.sleep(forTimeInterval: 1)
+        card.press(forDuration: 0.7, thenDragTo: card.withOffset(CGVector(dx: -90, dy: -300)), withVelocity: 350, thenHoldForDuration: 1.2); shot("added")
+        XCTAssertTrue(until { $0.contains { $0.what.hasPrefix("addedTo") } }, "\(events().map(\.what))")
+        XCTAssertEqual(events().last!.song, 2)
+    }
+    func test25_holdSwipeUpThenTap() {
+        start(); Thread.sleep(forTimeInterval: 1)
+        card.press(forDuration: 0.7, thenDragTo: card.withOffset(CGVector(dx: 0, dy: -40)), withVelocity: 300, thenHoldForDuration: 0.1)
+        XCTAssertTrue(app.buttons["Add to Playlist 4"].waitForExistence(timeout: 6)); shot("add-panel")
+        XCTAssertFalse(app.buttons["Add to Playlist 3"].exists, "someone else's playlist can't be added to")
+        app.buttons["Add to Playlist 4"].tap()
+        XCTAssertTrue(until { $0.contains { $0.what == "addedTo list4" } }, "\(events().map(\.what))")
+    }
+    func test26_noSignInSaysSo() {
+        start(env: ["BG_NOSIGNIN": "1"])
+        card.press(forDuration: 0.7, thenDragTo: card.withOffset(CGVector(dx: 0, dy: -40)), withVelocity: 300, thenHoldForDuration: 0.1); Thread.sleep(forTimeInterval: 1); shot("no-signin")
+        XCTAssertFalse(events().contains { $0.what.hasPrefix("addedTo") }); XCTAssertTrue(app.staticTexts.containing(NSPredicate(format: "label CONTAINS 'checked in'")).firstMatch.exists)
+    }
+    func test27_jamBar() {
+        start(env: ["BG_JAMBAR": "1"]); until { $0.contains { $0.what.hasPrefix("strayGlass") } }; shot("jambar")
+        XCTAssertEqual(events().first { $0.what.hasPrefix("strayGlass") }?.what, "strayGlass 0 round 1")
+        drag(0, 45, 900); Thread.sleep(forTimeInterval: 1.5); XCTAssertEqual(events().last!.song, 3, "swipes still work with a Jam on")
+    }
+    // Lists
+    func test28_friends() {
+        start(); app.buttons["What friends are playing"].tap()
+        XCTAssertTrue(app.staticTexts["Sam"].waitForExistence(timeout: 6)); shot("friends")
+        XCTAssertTrue(app.staticTexts["now"].exists); XCTAssertTrue(app.staticTexts["2 hr"].exists)
+        app.staticTexts["Sam"].tap(); XCTAssertTrue(saw("playAsked"))
+    }
+    func test29_topSongs() {
+        start(); app.buttons["pill 6"].tap()
+        XCTAssertTrue(app.buttons["See more top songs"].waitForExistence(timeout: 6)); shot("artist"); app.buttons["See more top songs"].tap()
+        XCTAssertTrue(app.staticTexts["1. Hit 7"].waitForExistence(timeout: 6), "best first"); Thread.sleep(forTimeInterval: 0.6); shot("topsongs")
+        XCTAssertFalse(app.staticTexts["Hit 9"].exists, "someone else's song")
+        app.staticTexts["1. Hit 7"].tap(); XCTAssertTrue(saw("playAsked"))
+    }
+    // Jam
+    func test30_jamRequest() {
+        start("jam"); _ = saw("popupShown"); Thread.sleep(forTimeInterval: 0.25); shot("jam-entrance"); Thread.sleep(forTimeInterval: 1.5)
+        XCTAssertFalse(events().contains { $0.what == "popupDismissed" }, "a request must wait for an answer")
+        app.buttons["Accept"].tap()
+        XCTAssertTrue(until { $0.contains { $0.what == "popupGone Something went wrong" } }, "\(events().map(\.what))"); shot("jam-after")
+    }
+    func test31_realErrorsStay() {
+        start("error"); _ = saw("popupShown"); Thread.sleep(forTimeInterval: 3)
+        XCTAssertFalse(events().contains { $0.what.hasPrefix("popupGone") }, "an ordinary error must not be hidden")
+    }
+    // Cyber sigil
+    func test40_sigil() {
+        let on = ["-blackglass.sigil", "YES"]
+        start(args: on); Thread.sleep(forTimeInterval: 1.5); shot("sigil-home")
+        drag(0, -70); Thread.sleep(forTimeInterval: 0.6); shot("sigil-shortcuts")
+        start(args: on); Thread.sleep(forTimeInterval: 1); app.buttons["pill 2"].tap(); Thread.sleep(forTimeInterval: 2.5); shot("sigil-playlist")
+        start(args: on); openPlayer(); Thread.sleep(forTimeInterval: 1); shot("sigil-player")
+        app.buttons["pNext"].tap(); settled(); XCTAssertEqual(events().last!.song, 3); XCTAssertEqual(gaps, 0)
+    }
+    func test41_sigilColour() {
+        start(args: ["-blackglass.sigil", "YES", "-blackglass.accent", "#FF8A3D", "-blackglass.base", "preset:ember"]); Thread.sleep(forTimeInterval: 1.5); shot("sigil-colour"); app.buttons["pill 2"].tap(); Thread.sleep(forTimeInterval: 2.5); shot("sigil-colour-playlist")
     }
 }
