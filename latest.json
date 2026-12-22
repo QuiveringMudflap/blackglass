@@ -1,8 +1,12 @@
 {
-  "version": "3.81",
-  "sha256": "39709dd8eab1cb2c809d0809d18e0da272e1962bad6195d5c147df9d48b7cc01",
-  "notes": "The number of songs in a playlist stays put under the title, beside the hours.",
+  "version": "3.82",
+  "sha256": "6d5dd8e2e92c2fe756eb3ca4a94d8b9b23199806b6b026483f6e305176f648a0",
+  "notes": "The goodness ring sits beside the three dots on every song, with the saved tick to its left. Buttons at the top of a playlist no longer land on top of each other.",
   "history": [
+    {
+      "version": "3.82",
+      "notes": "The goodness ring sits beside the three dots on every song, with the saved tick to its left. Buttons at the top of a playlist no longer land on top of each other."
+    },
     {
       "version": "3.81",
       "notes": "The number of songs in a playlist stays put under the title, beside the hours."
@@ -58,10 +62,6 @@
     {
       "version": "3.68",
       "notes": "Your own plays really show now, in playlists and the player. The goodness number moved inside the heart's ring. The empty lyrics card no longer pokes up at the bottom of the player."
-    },
-    {
-      "version": "3.67",
-      "notes": "Your own plays have their own line under every song in a playlist, including songs you haven't played yet."
     }
   ]
 }
