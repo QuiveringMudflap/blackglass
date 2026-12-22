@@ -1,8 +1,12 @@
 {
-  "version": "3.37",
-  "sha256": "df5178066f419a6a6dea72529db8c136f707e65f1be21228b7bf8178f41d336e",
-  "notes": "Cyber sigil is now its own app: a Home built on a spine with your playlists hanging off it, its own tab bar, mini player and player, covers cut into blades, song rows on slabs. Tap Home twice for Spotify's own Home.",
+  "version": "3.38",
+  "sha256": "537e02fa1c1043ab458176b4a084436edf92be49450b07c6bb64371ce38503ec",
+  "notes": "The player cover turns the other way now, and has real thickness. Playlist covers are still big, but clean: no more painted edges. Cyber sigil is chaos: thickets, thorns, runes and embers everywhere. Adding to a playlist uses a new route to Spotify, and its panel is solid enough to read. The Home filters no longer slide under the friends button.",
   "history": [
+    {
+      "version": "3.38",
+      "notes": "The player cover turns the other way now, and has real thickness. Playlist covers are still big, but clean: no more painted edges. Cyber sigil is chaos: thickets, thorns, runes and embers everywhere. Adding to a playlist uses a new route to Spotify, and its panel is solid enough to read. The Home filters no longer slide under the friends button."
+    },
     {
       "version": "3.37",
       "notes": "Cyber sigil is now its own app: a Home built on a spine with your playlists hanging off it, its own tab bar, mini player and player, covers cut into blades, song rows on slabs. Tap Home twice for Spotify's own Home."
