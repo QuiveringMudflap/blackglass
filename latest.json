@@ -1,8 +1,12 @@
 {
-  "version": "3.54",
-  "sha256": "e37f360ac5de5c8dfc8135728552f0b32a86efc0e04d3c690ea5a346041a53f3",
-  "notes": "Friends across the top of Home, like stories. Tap one for a card with their song: preview, add to queue, add to a playlist, or play. Fixed the crash when tapping a friend.",
+  "version": "3.55",
+  "sha256": "5323cd824945f1e090dc58d0bf10b62a2108351865ee1aa0ed384936687aa461",
+  "notes": "Goodness starts at 50, goes up as you listen with no limit, and dims or brightens each song. A small heart between the times in the player. The Reset goodness row in the song menu shows now, and the menu's top is no longer cut off.",
   "history": [
+    {
+      "version": "3.55",
+      "notes": "Goodness starts at 50, goes up as you listen with no limit, and dims or brightens each song. A small heart between the times in the player. The Reset goodness row in the song menu shows now, and the menu's top is no longer cut off."
+    },
     {
       "version": "3.54",
       "notes": "Friends across the top of Home, like stories. Tap one for a card with their song: preview, add to queue, add to a playlist, or play. Fixed the crash when tapping a friend."
@@ -58,10 +62,6 @@
     {
       "version": "3.41",
       "notes": "Cyber sigil is back to the default font. Shadows stay."
-    },
-    {
-      "version": "3.40",
-      "notes": "Cyber sigil has new fonts: jagged metal lettering for titles, sharp techy lettering for the small stuff. Drop shadows behind everything: words, covers, slabs, icons, thorns and the tab bar."
     }
   ]
 }
