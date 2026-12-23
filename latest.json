@@ -1,8 +1,12 @@
 {
-  "version": "4.26",
-  "sha256": "2788efef61aaeb884297b54d03ea33b4d0d0df69b54cbfd160a792d2bb3fcabe",
-  "notes": "- Queue: more room on the card of the song that is playing, nothing touches any more\n- Playlists: the shadow behind the cover no longer grows when you pull down\n- Fonts: titles stay in the middle with any font\n- Living background: the glow keeps up with your thumb while you scroll\n- Tab bar: the words under the icons really go away on every iPhone\n- Create menu: one piece of glass from the start\n- Change log: one short line for each change",
+  "version": "4.27",
+  "sha256": "0b7c0ee75d5dd4b97d055eca8214a8661c5050072e5ccdb1f716520ea61e2d75",
+  "notes": "- Shuffle stays on after you restart Spotify, for each playlist you turned it on for\n- New tab bar look: Prism, a ring of rainbow light round the tab you're on (Settings > Tab bar)\n- Nicer search bar on playlists: glass, how many songs there are, and a few covers\n- Home: the big pills no longer fall back to Spotify's old buttons\n- Home: their covers load, and show right away next time\n- Home: no more dark dent under the pills\n- Sleep timer: the numbers no longer sit on top of each other",
   "history": [
+    {
+      "version": "4.27",
+      "notes": "\n- Shuffle stays on after you restart Spotify, for each playlist you turned it on for\n- New tab bar look: Prism, a ring of rainbow light round the tab you're on (Settings > Tab bar)\n- Nicer search bar on playlists: glass, how many songs there are, and a few covers\n- Home: the big pills no longer fall back to Spotify's old buttons\n- Home: their covers load, and show right away next time\n- Home: no more dark dent under the pills\n- Sleep timer: the numbers no longer sit on top of each other"
+    },
     {
       "version": "4.26",
       "notes": "\n- Queue: more room on the card of the song that is playing, nothing touches any more\n- Playlists: the shadow behind the cover no longer grows when you pull down\n- Fonts: titles stay in the middle with any font\n- Living background: the glow keeps up with your thumb while you scroll\n- Tab bar: the words under the icons really go away on every iPhone\n- Create menu: one piece of glass from the start\n- Change log: one short line for each change"
@@ -58,10 +62,6 @@
     {
       "version": "4.13",
       "notes": "\n- Make your own tab bar: Settings > Tab bar"
-    },
-    {
-      "version": "4.12",
-      "notes": "\n- Hold any cover and it opens big\n- Bright edge back on the play button"
     }
   ]
 }
