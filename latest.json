@@ -1,8 +1,12 @@
 {
-  "version": "4.11",
-  "sha256": "37941228e2a08797d9f7e328e4d1312f6c47ccc0530c7f0af0f257fb34928a64",
-  "notes": "Smoother fast scrolling, playlist cover stays one size, glass Sort and Share menus, clean Edit playlist, Mix without the question and your order back after, no bar behind headings",
+  "version": "4.12",
+  "sha256": "c72df418fda462df3ddd08ec2aa2e316d2648ef0a1b60cb77af8b337b3f94658",
+  "notes": "Hold any cover in a playlist or the player and it opens big and stays, bright edge back on the play button",
   "history": [
+    {
+      "version": "4.12",
+      "notes": "Hold any cover in a playlist or the player and it opens big and stays, bright edge back on the play button"
+    },
     {
       "version": "4.11",
       "notes": "Smoother fast scrolling, playlist cover stays one size, glass Sort and Share menus, clean Edit playlist, Mix without the question and your order back after, no bar behind headings"
@@ -58,10 +62,6 @@
     {
       "version": "3.98",
       "notes": "Every switch in settings has a play button. Tap it, or the words beside it, and a little animation opens that shows what the switch does. The gestures in Start here have them too."
-    },
-    {
-      "version": "3.97",
-      "notes": "Fixed: opening a settings page could crash the app. A playlist's name and owner stay centred when you scroll, instead of jumping to the left. The tab bar has its glass from the start, without tapping it first."
     }
   ]
 }
