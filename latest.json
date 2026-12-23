@@ -1,8 +1,12 @@
 {
-  "version": "4.13",
-  "sha256": "3d01ef1824cb29455797b6131995595582d0593362ee2e971f99b21d778b5ec8",
-  "notes": "Your own tab bar: pick one to seven buttons that go anywhere, drag them into order, and choose icons, shape, highlight, size and colour, all on one page. Settings > Tab bar. Nothing changes until you change something.",
+  "version": "4.14",
+  "sha256": "06e69bfaf2421f294112e573fafffd563137a501954b2d306c6f4b715c3a360b",
+  "notes": "Closing Spotify yourself no longer shows up as a crash. Real crashes, freezes and running out of memory still do.",
   "history": [
+    {
+      "version": "4.14",
+      "notes": "Closing Spotify yourself no longer shows up as a crash. Real crashes, freezes and running out of memory still do."
+    },
     {
       "version": "4.13",
       "notes": "Your own tab bar: pick one to seven buttons that go anywhere, drag them into order, and choose icons, shape, highlight, size and colour, all on one page. Settings > Tab bar. Nothing changes until you change something."
@@ -58,10 +62,6 @@
     {
       "version": "4.00",
       "notes": "Filters never touch each other any more: each one is its own round drop, and the neighbours make room when you press. Home's are taller and properly round instead of cut off flat. The library's filters and Mix are drops now too."
-    },
-    {
-      "version": "3.99",
-      "notes": "Filters are drops of liquid glass: they swell under your finger, melt into their neighbours and wobble (Library, Home, playlists). Covers fly straight to their place in one movement, and holding a cover no longer swings past its size. Home's filters and shortcuts can be tapped up to each other's edges and the edge of the screen. Taller squares on Search burn all the way down."
     }
   ]
 }
