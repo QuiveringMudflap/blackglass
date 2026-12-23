@@ -1,8 +1,12 @@
 {
-  "version": "4.08",
-  "sha256": "db17255b13e9d288bc7fe080fcf0ab06f1bbc05683991edaf32431672016331e",
-  "notes": "Hold any cover, small ones in lists too, and it comes up big. Let go and it drops back, or slide up while you hold to keep it open. Much lighter shadow behind the cover in the player. Videos on Home get round corners and a thin border. A chosen filter with another one inside it keeps its colour.",
+  "version": "4.09",
+  "sha256": "9f5eac9bbc90aa9391e84a2a6f772afb367939607b6d7bc8b75d29d098de6311",
+  "notes": "Name & details has a new look: a rounded cover, glass boxes to type in, and Make private and Delete playlist as glass tiles side by side. A filter with another one inside it, like Podcasts and Following, is now two separate glass drops that light up on their own.",
   "history": [
+    {
+      "version": "4.09",
+      "notes": "Name & details has a new look: a rounded cover, glass boxes to type in, and Make private and Delete playlist as glass tiles side by side. A filter with another one inside it, like Podcasts and Following, is now two separate glass drops that light up on their own."
+    },
     {
       "version": "4.08",
       "notes": "Hold any cover, small ones in lists too, and it comes up big. Let go and it drops back, or slide up while you hold to keep it open. Much lighter shadow behind the cover in the player. Videos on Home get round corners and a thin border. A chosen filter with another one inside it keeps its colour."
@@ -58,10 +62,6 @@
     {
       "version": "3.95",
       "notes": "Settings are sorted into pages, every switch says what it does, and there's a search box and a one-minute guide to the gestures. Sharing lyrics has its own page, with the right song's words and picks you can see. The Search page finds its squares a new way, so it should finally come alive. The plus in the tab bar stays centred."
-    },
-    {
-      "version": "3.94",
-      "notes": "Smart shuffle always plays songs at 50 or more and only passes over lower ones, three in a row at most, telling you which. Connect's device card and buttons are one piece of glass each, with their green words and icons in your colour."
     }
   ]
 }
