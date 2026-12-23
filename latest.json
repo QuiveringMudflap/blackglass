@@ -1,8 +1,12 @@
 {
-  "version": "3.94",
-  "sha256": "7a382663313ac156ec78d9e0e69aaa7c6eae58ac71fc0cd3cbf4eec7bd387091",
-  "notes": "Smart shuffle always plays songs at 50 or more and only passes over lower ones, three in a row at most, telling you which. Connect's device card and buttons are one piece of glass each, with their green words and icons in your colour.",
+  "version": "3.95",
+  "sha256": "68a7ff95a23178d0aa01fdf0a5c2a28b00fa8590ce640289b7359ab91bbddbb5",
+  "notes": "Settings are sorted into pages, every switch says what it does, and there's a search box and a one-minute guide to the gestures. Sharing lyrics has its own page, with the right song's words and picks you can see. The Search page finds its squares a new way, so it should finally come alive. The plus in the tab bar stays centred.",
   "history": [
+    {
+      "version": "3.95",
+      "notes": "Settings are sorted into pages, every switch says what it does, and there's a search box and a one-minute guide to the gestures. Sharing lyrics has its own page, with the right song's words and picks you can see. The Search page finds its squares a new way, so it should finally come alive. The plus in the tab bar stays centred."
+    },
     {
       "version": "3.94",
       "notes": "Smart shuffle always plays songs at 50 or more and only passes over lower ones, three in a row at most, telling you which. Connect's device card and buttons are one piece of glass each, with their green words and icons in your colour."
@@ -58,10 +62,6 @@
     {
       "version": "3.81",
       "notes": "The number of songs in a playlist stays put under the title, beside the hours."
-    },
-    {
-      "version": "3.80",
-      "notes": "Tap a song's goodness ring to like it. The goodness slider is gone, only reset is left. Play counts are always the full number."
     }
   ]
 }
