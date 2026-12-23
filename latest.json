@@ -1,8 +1,12 @@
 {
-  "version": "4.23",
-  "sha256": "26eabe3693bc242dd11a889dd3cea54908499baf80fdf932c6515063f5facc81",
-  "notes": "Searching your library has a new page: a glass box that says what it's for, a round button to leave, and the keyboard is made ready early so it comes up without the wait. Play, skip, shuffle, save, tabs, buttons and rows now tick under your finger, with Normal, Strong and Off in Settings, under Glass and movement. Playlists that aren't yours have a heart that puts them in your library. Songs with a very short name, like 9, keep their title in the middle instead of under the queue button. The bubble behind the first line of the lyrics is whole again, and the play button there is glass too.",
+  "version": "4.24",
+  "sha256": "325690dec1e14d57a26060d32c71ceff9b81ccf83512ecdbee13475b032ca8ad",
+  "notes": "A new Queue: every cover runs out into its row in its own colours, the song that's playing has a card with a line that shows how far it is, and the heavy shadow behind it is gone. Shuffle, Repeat and Timer are one piece of glass now, without the round dent, and they can't get stuck. The sleep timer is a dial you turn, says when the music stops, and keeps one colour at every height. The turning cover keeps its glass while you hold it, and light runs along its edges as it turns. And fonts: in Settings, under Theme, pick one of 21 or add your own .ttf or .otf file.",
   "history": [
+    {
+      "version": "4.24",
+      "notes": "A new Queue: every cover runs out into its row in its own colours, the song that's playing has a card with a line that shows how far it is, and the heavy shadow behind it is gone. Shuffle, Repeat and Timer are one piece of glass now, without the round dent, and they can't get stuck. The sleep timer is a dial you turn, says when the music stops, and keeps one colour at every height. The turning cover keeps its glass while you hold it, and light runs along its edges as it turns. And fonts: in Settings, under Theme, pick one of 21 or add your own .ttf or .otf file."
+    },
     {
       "version": "4.23",
       "notes": "Searching your library has a new page: a glass box that says what it's for, a round button to leave, and the keyboard is made ready early so it comes up without the wait. Play, skip, shuffle, save, tabs, buttons and rows now tick under your finger, with Normal, Strong and Off in Settings, under Glass and movement. Playlists that aren't yours have a heart that puts them in your library. Songs with a very short name, like 9, keep their title in the middle instead of under the queue button. The bubble behind the first line of the lyrics is whole again, and the play button there is glass too."
@@ -58,10 +62,6 @@
     {
       "version": "4.10",
       "notes": "Holding a cover works now, everywhere. The wallpaper stays still while you turn the cover. Filters on Home keep their glass right under their words while they move. Lyrics are fetched before a song starts, kept on the phone, and asked for again when the connection is bad."
-    },
-    {
-      "version": "4.09",
-      "notes": "Name & details has a new look: a rounded cover, glass boxes to type in, and Make private and Delete playlist as glass tiles side by side. A filter with another one inside it, like Podcasts and Following, is now two separate glass drops that light up on their own."
     }
   ]
 }
