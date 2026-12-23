@@ -1,8 +1,12 @@
 {
-  "version": "4.16",
-  "sha256": "2e4da565e08ec6aa37c654165f30e4fc5774ea88079d1035574f9cec35c733cf",
-  "notes": "Pages open right away: artists you're playing and pages you've been to are there as soon as you tap, and moving between pages takes half as long. The big play button is clear glass now, so you see the background through it.",
+  "version": "4.17",
+  "sha256": "e3b41e92dfaefc35a91327c86e4e586ef51ed383a495b400c2b050f066f49005",
+  "notes": "The player no longer goes completely empty. Covers don't hang over the description on Spotify's own playlists. The Jam page is glass like the rest, and the cards in Add to this playlist end where the songs end.",
   "history": [
+    {
+      "version": "4.17",
+      "notes": "The player no longer goes completely empty. Covers don't hang over the description on Spotify's own playlists. The Jam page is glass like the rest, and the cards in Add to this playlist end where the songs end."
+    },
     {
       "version": "4.16",
       "notes": "Pages open right away: artists you're playing and pages you've been to are there as soon as you tap, and moving between pages takes half as long. The big play button is clear glass now, so you see the background through it."
@@ -58,10 +62,6 @@
     {
       "version": "4.03",
       "notes": "The turning cover's side fades from one song's colour to the next instead of flashing. Your plays run through a whole range of colours, blue for a few to violet for hundreds. Opening the player no longer lands the cover on top of the progress bar. Less work when a page opens, and stutter reports now say how much was BlackGlass."
-    },
-    {
-      "version": "4.02",
-      "notes": "The turning cover has a solid edge: no more gap down the middle when it's halfway round. It also can't get left sideways. Reset goodness in the song menu is one line now."
     }
   ]
 }
