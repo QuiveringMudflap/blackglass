@@ -1,8 +1,12 @@
 {
-  "version": "3.92",
-  "sha256": "d15976ffd4a1dd5dcbab1c72e892f11a69eb94110940169c58bce2748d9f7017",
-  "notes": "The tab bar is icons only. The words can come back in settings.",
+  "version": "3.93",
+  "sha256": "7a0d5f992c66b43baea2b9aa303c96b875436a6d11da52ed52675a801e367c2d",
+  "notes": "Double-tap the mini player to like the song. The friends row on Home has the same space above it as below.",
   "history": [
+    {
+      "version": "3.93",
+      "notes": "Double-tap the mini player to like the song. The friends row on Home has the same space above it as below."
+    },
     {
       "version": "3.92",
       "notes": "The tab bar is icons only. The words can come back in settings."
@@ -58,10 +62,6 @@
     {
       "version": "3.79",
       "notes": "No more dark boxes behind album cards. Songs on album and single pages get their goodness ring and plays."
-    },
-    {
-      "version": "3.78",
-      "notes": "The player has proper spacing with lyrics: the cover gives up a little room, so the words, the title and the buttons each stand clear of each other."
     }
   ]
 }
