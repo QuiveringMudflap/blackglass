@@ -1,8 +1,12 @@
 {
-  "version": "4.10",
-  "sha256": "9ac4b1b8aa933a6b1e79d06300d83c1dd20dd5cff773605664f3596c78ffbe88",
-  "notes": "Holding a cover works now, everywhere. The wallpaper stays still while you turn the cover. Filters on Home keep their glass right under their words while they move. Lyrics are fetched before a song starts, kept on the phone, and asked for again when the connection is bad.",
+  "version": "4.11",
+  "sha256": "37941228e2a08797d9f7e328e4d1312f6c47ccc0530c7f0af0f257fb34928a64",
+  "notes": "Smoother fast scrolling, playlist cover stays one size, glass Sort and Share menus, clean Edit playlist, Mix without the question and your order back after, no bar behind headings",
   "history": [
+    {
+      "version": "4.11",
+      "notes": "Smoother fast scrolling, playlist cover stays one size, glass Sort and Share menus, clean Edit playlist, Mix without the question and your order back after, no bar behind headings"
+    },
     {
       "version": "4.10",
       "notes": "Holding a cover works now, everywhere. The wallpaper stays still while you turn the cover. Filters on Home keep their glass right under their words while they move. Lyrics are fetched before a song starts, kept on the phone, and asked for again when the connection is bad."
@@ -58,10 +62,6 @@
     {
       "version": "3.97",
       "notes": "Fixed: opening a settings page could crash the app. A playlist's name and owner stay centred when you scroll, instead of jumping to the left. The tab bar has its glass from the start, without tapping it first."
-    },
-    {
-      "version": "3.96",
-      "notes": "Add your old Spotify history (Settings > Rewind): pick the zip Spotify sends and goodness, play counts and Rewind all go up. Songs far above 100 now come round at most three extra times, spread out. Fixed: the hole between the Home filters, the stray photo on See all playlists, the flat page behind Connect, the hard edge on title bars, the back arrow."
     }
   ]
 }
