@@ -1,8 +1,12 @@
 {
-  "version": "4.04",
-  "sha256": "794a63c634a623ce99f437ff59c7c2105d3d2f78c70f34adff68e4db39924877",
-  "notes": "Making your own look no longer crashes. Glass doesn't stretch the film grain anymore: the background behind it is smooth, and the grain lies evenly on top. With a living look, all of Home's shortcuts burn now, not just the first.",
+  "version": "4.05",
+  "sha256": "a1105552b82707f376b57f74c9e0e66f0a258b9a0ee3562e19fe49c8fb6dee8c",
+  "notes": "New living theme: Watermelon, pink and green. A dial for how thick the cover is when it turns over (Settings, Big player, Covers). Boxes on pages inside Connect are glass from the first moment. A soft shade under the goodness ring, the dots and the play count in song rows.",
   "history": [
+    {
+      "version": "4.05",
+      "notes": "New living theme: Watermelon, pink and green. A dial for how thick the cover is when it turns over (Settings, Big player, Covers). Boxes on pages inside Connect are glass from the first moment. A soft shade under the goodness ring, the dots and the play count in song rows."
+    },
     {
       "version": "4.04",
       "notes": "Making your own look no longer crashes. Glass doesn't stretch the film grain anymore: the background behind it is smooth, and the grain lies evenly on top. With a living look, all of Home's shortcuts burn now, not just the first."
@@ -58,10 +62,6 @@
     {
       "version": "3.91",
       "notes": "Cards under the player keep their glass. In menus, held buttons aren't cut off at the top and there's no lighter strip along the bottom."
-    },
-    {
-      "version": "3.90",
-      "notes": "Covers zoom straight to where they belong when you open a playlist, album or artist, instead of overshooting and sliding back."
     }
   ]
 }
