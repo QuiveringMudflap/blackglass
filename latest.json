@@ -1,8 +1,12 @@
 {
-  "version": "4.05",
-  "sha256": "a1105552b82707f376b57f74c9e0e66f0a258b9a0ee3562e19fe49c8fb6dee8c",
-  "notes": "New living theme: Watermelon, pink and green. A dial for how thick the cover is when it turns over (Settings, Big player, Covers). Boxes on pages inside Connect are glass from the first moment. A soft shade under the goodness ring, the dots and the play count in song rows.",
+  "version": "4.06",
+  "sha256": "ddd6f84c346144bd4a92ad6619aa8707908b1b94f4834c3624c2cc997637c0a6",
+  "notes": "The living look turns a little darker behind songs, names and covers instead of small shadows, and follows them as you scroll (Settings, Theme, Room for the words). The name of your headphones changes colour along with the theme. Play and pause no longer leave the other one's dent behind.",
   "history": [
+    {
+      "version": "4.06",
+      "notes": "The living look turns a little darker behind songs, names and covers instead of small shadows, and follows them as you scroll (Settings, Theme, Room for the words). The name of your headphones changes colour along with the theme. Play and pause no longer leave the other one's dent behind."
+    },
     {
       "version": "4.05",
       "notes": "New living theme: Watermelon, pink and green. A dial for how thick the cover is when it turns over (Settings, Big player, Covers). Boxes on pages inside Connect are glass from the first moment. A soft shade under the goodness ring, the dots and the play count in song rows."
@@ -58,10 +62,6 @@
     {
       "version": "3.92",
       "notes": "The tab bar is icons only. The words can come back in settings."
-    },
-    {
-      "version": "3.91",
-      "notes": "Cards under the player keep their glass. In menus, held buttons aren't cut off at the top and there's no lighter strip along the bottom."
     }
   ]
 }
