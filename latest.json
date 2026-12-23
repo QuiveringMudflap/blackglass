@@ -1,8 +1,12 @@
 {
-  "version": "3.91",
-  "sha256": "a56f2b4331af5189ef7dd2691e6f95a07468010b40de1befa9e2318f049f266f",
-  "notes": "Cards under the player keep their glass. In menus, held buttons aren't cut off at the top and there's no lighter strip along the bottom.",
+  "version": "3.92",
+  "sha256": "d15976ffd4a1dd5dcbab1c72e892f11a69eb94110940169c58bce2748d9f7017",
+  "notes": "The tab bar is icons only. The words can come back in settings.",
   "history": [
+    {
+      "version": "3.92",
+      "notes": "The tab bar is icons only. The words can come back in settings."
+    },
     {
       "version": "3.91",
       "notes": "Cards under the player keep their glass. In menus, held buttons aren't cut off at the top and there's no lighter strip along the bottom."
@@ -58,10 +62,6 @@
     {
       "version": "3.78",
       "notes": "The player has proper spacing with lyrics: the cover gives up a little room, so the words, the title and the buttons each stand clear of each other."
-    },
-    {
-      "version": "3.77",
-      "notes": "Smart shuffle works with the phone locked again, without skipping songs halfway or misjudging good ones. No more underlines on the sort buttons."
     }
   ]
 }
