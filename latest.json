@@ -1,8 +1,12 @@
 {
-  "version": "4.24",
-  "sha256": "325690dec1e14d57a26060d32c71ceff9b81ccf83512ecdbee13475b032ca8ad",
-  "notes": "A new Queue: every cover runs out into its row in its own colours, the song that's playing has a card with a line that shows how far it is, and the heavy shadow behind it is gone. Shuffle, Repeat and Timer are one piece of glass now, without the round dent, and they can't get stuck. The sleep timer is a dial you turn, says when the music stops, and keeps one colour at every height. The turning cover keeps its glass while you hold it, and light runs along its edges as it turns. And fonts: in Settings, under Theme, pick one of 21 or add your own .ttf or .otf file.",
+  "version": "4.25",
+  "sha256": "1d8065284e55459b6990fed9f83b19fe7097eb880497ad48bed013eee3b03688",
+  "notes": "Home cleaned up: no more Made for you, Jump back in, favourite artists, radio or audiobooks, and you pick what else goes. Bigger shortcuts that fill the first screen, with a spike on every outer side. The Sort menu is real glass. A switch to take away the Mix button. Music videos aren't covered by the cover any more.",
   "history": [
+    {
+      "version": "4.25",
+      "notes": "Home cleaned up: no more Made for you, Jump back in, favourite artists, radio or audiobooks, and you pick what else goes. Bigger shortcuts that fill the first screen, with a spike on every outer side. The Sort menu is real glass. A switch to take away the Mix button. Music videos aren't covered by the cover any more."
+    },
     {
       "version": "4.24",
       "notes": "A new Queue: every cover runs out into its row in its own colours, the song that's playing has a card with a line that shows how far it is, and the heavy shadow behind it is gone. Shuffle, Repeat and Timer are one piece of glass now, without the round dent, and they can't get stuck. The sleep timer is a dial you turn, says when the music stops, and keeps one colour at every height. The turning cover keeps its glass while you hold it, and light runs along its edges as it turns. And fonts: in Settings, under Theme, pick one of 21 or add your own .ttf or .otf file."
@@ -58,10 +62,6 @@
     {
       "version": "4.11",
       "notes": "Smoother fast scrolling, playlist cover stays one size, glass Sort and Share menus, clean Edit playlist, Mix without the question and your order back after, no bar behind headings"
-    },
-    {
-      "version": "4.10",
-      "notes": "Holding a cover works now, everywhere. The wallpaper stays still while you turn the cover. Filters on Home keep their glass right under their words while they move. Lyrics are fetched before a song starts, kept on the phone, and asked for again when the connection is bad."
     }
   ]
 }
