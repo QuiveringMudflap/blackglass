@@ -1,8 +1,12 @@
 {
-  "version": "4.21",
-  "sha256": "dc77b3a4ce0776058239832e008b74903b2221078f145c91f97c526321042717",
-  "notes": "The side of the turning cover takes its colours from the edge it touches, height by height, one step further round the colour wheel so it still stands out.",
+  "version": "4.22",
+  "sha256": "3bbd8f6005e1e908cf9407103719c13617159e879f98d6fd9a284a3896bd6a9e",
+  "notes": "The side of a turning cover now simply carries on from the cover: what's red at the edge stays red on the side, at the same height, and fades into the next cover from there. Picking Music or Following on Home no longer piles the names on top of each other. Each has a piece of glass of its own, the small one slides out from under the big one, and they never touch. What was on Home stays there, faintly, until the new page has loaded.",
   "history": [
+    {
+      "version": "4.22",
+      "notes": "The side of a turning cover now simply carries on from the cover: what's red at the edge stays red on the side, at the same height, and fades into the next cover from there. Picking Music or Following on Home no longer piles the names on top of each other. Each has a piece of glass of its own, the small one slides out from under the big one, and they never touch. What was on Home stays there, faintly, until the new page has loaded."
+    },
     {
       "version": "4.21",
       "notes": "The side of the turning cover takes its colours from the edge it touches, height by height, one step further round the colour wheel so it still stands out."
@@ -58,10 +62,6 @@
     {
       "version": "4.08",
       "notes": "Hold any cover, small ones in lists too, and it comes up big. Let go and it drops back, or slide up while you hold to keep it open. Much lighter shadow behind the cover in the player. Videos on Home get round corners and a thin border. A chosen filter with another one inside it keeps its colour."
-    },
-    {
-      "version": "4.07",
-      "notes": "Fixes a crash when smart shuffle brings a favourite back around. Watermelon is brighter and more pastel. The darker patches behind songs are gone and the small shadows are back, softer under the goodness ring."
     }
   ]
 }
