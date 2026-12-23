@@ -1,8 +1,12 @@
 {
-  "version": "3.96",
-  "sha256": "98bfdf163ea777f4a5dd0fa5ede345e1626c6a9da03651e65b942a8ac8457332",
-  "notes": "Add your old Spotify history (Settings > Rewind): pick the zip Spotify sends and goodness, play counts and Rewind all go up. Songs far above 100 now come round at most three extra times, spread out. Fixed: the hole between the Home filters, the stray photo on See all playlists, the flat page behind Connect, the hard edge on title bars, the back arrow.",
+  "version": "3.97",
+  "sha256": "f3a59d876221db036233877fc415b37024f547f1e9e5dfe31f5c9c3039825960",
+  "notes": "Fixed: opening a settings page could crash the app. A playlist's name and owner stay centred when you scroll, instead of jumping to the left. The tab bar has its glass from the start, without tapping it first.",
   "history": [
+    {
+      "version": "3.97",
+      "notes": "Fixed: opening a settings page could crash the app. A playlist's name and owner stay centred when you scroll, instead of jumping to the left. The tab bar has its glass from the start, without tapping it first."
+    },
     {
       "version": "3.96",
       "notes": "Add your old Spotify history (Settings > Rewind): pick the zip Spotify sends and goodness, play counts and Rewind all go up. Songs far above 100 now come round at most three extra times, spread out. Fixed: the hole between the Home filters, the stray photo on See all playlists, the flat page behind Connect, the hard edge on title bars, the back arrow."
@@ -58,10 +62,6 @@
     {
       "version": "3.83",
       "notes": "Heart an artist: there's a heart beside the three dots on their page. Their songs are a bit more likely to play on shuffle, in any playlist."
-    },
-    {
-      "version": "3.82",
-      "notes": "The goodness ring sits beside the three dots on every song, with the saved tick to its left. Buttons at the top of a playlist no longer land on top of each other."
     }
   ]
 }
