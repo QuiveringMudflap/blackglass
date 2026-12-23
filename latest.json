@@ -1,67 +1,67 @@
 {
-  "version": "4.25",
-  "sha256": "1d8065284e55459b6990fed9f83b19fe7097eb880497ad48bed013eee3b03688",
-  "notes": "Home cleaned up: no more Made for you, Jump back in, favourite artists, radio or audiobooks, and you pick what else goes. Bigger shortcuts that fill the first screen, with a spike on every outer side. The Sort menu is real glass. A switch to take away the Mix button. Music videos aren't covered by the cover any more.",
+  "version": "4.26",
+  "sha256": "2788efef61aaeb884297b54d03ea33b4d0d0df69b54cbfd160a792d2bb3fcabe",
+  "notes": "- Queue: more room on the card of the song that is playing, nothing touches any more\n- Playlists: the shadow behind the cover no longer grows when you pull down\n- Fonts: titles stay in the middle with any font\n- Living background: the glow keeps up with your thumb while you scroll\n- Tab bar: the words under the icons really go away on every iPhone\n- Create menu: one piece of glass from the start\n- Change log: one short line for each change",
   "history": [
     {
+      "version": "4.26",
+      "notes": "\n- Queue: more room on the card of the song that is playing, nothing touches any more\n- Playlists: the shadow behind the cover no longer grows when you pull down\n- Fonts: titles stay in the middle with any font\n- Living background: the glow keeps up with your thumb while you scroll\n- Tab bar: the words under the icons really go away on every iPhone\n- Create menu: one piece of glass from the start\n- Change log: one short line for each change"
+    },
+    {
       "version": "4.25",
-      "notes": "Home cleaned up: no more Made for you, Jump back in, favourite artists, radio or audiobooks, and you pick what else goes. Bigger shortcuts that fill the first screen, with a spike on every outer side. The Sort menu is real glass. A switch to take away the Mix button. Music videos aren't covered by the cover any more."
+      "notes": "\n- Home cleaned up: no Made for you, Jump back in, radio or audiobooks\n- You pick what else Home hides\n- Bigger shortcuts with a spike on every outer side\n- Sort menu in real glass\n- Switch to hide the Mix button\n- Music videos are no longer covered by the cover"
     },
     {
       "version": "4.24",
-      "notes": "A new Queue: every cover runs out into its row in its own colours, the song that's playing has a card with a line that shows how far it is, and the heavy shadow behind it is gone. Shuffle, Repeat and Timer are one piece of glass now, without the round dent, and they can't get stuck. The sleep timer is a dial you turn, says when the music stops, and keeps one colour at every height. The turning cover keeps its glass while you hold it, and light runs along its edges as it turns. And fonts: in Settings, under Theme, pick one of 21 or add your own .ttf or .otf file."
+      "notes": "\n- New Queue: every cover runs out into its row\n- Shuffle, Repeat and Timer are one piece of glass\n- Sleep timer is a dial you turn\n- The turning cover keeps its glass\n- Fonts: pick one of 21 or add your own file"
     },
     {
       "version": "4.23",
-      "notes": "Searching your library has a new page: a glass box that says what it's for, a round button to leave, and the keyboard is made ready early so it comes up without the wait. Play, skip, shuffle, save, tabs, buttons and rows now tick under your finger, with Normal, Strong and Off in Settings, under Glass and movement. Playlists that aren't yours have a heart that puts them in your library. Songs with a very short name, like 9, keep their title in the middle instead of under the queue button. The bubble behind the first line of the lyrics is whole again, and the play button there is glass too."
+      "notes": "\n- New page for searching your library\n- Haptics: Normal, Strong or Off\n- Heart on playlists that are not yours\n- Short song names stay in the middle\n- Lyrics page: play button in glass"
     },
     {
       "version": "4.22",
-      "notes": "The side of a turning cover now simply carries on from the cover: what's red at the edge stays red on the side, at the same height, and fades into the next cover from there. Picking Music or Following on Home no longer piles the names on top of each other. Each has a piece of glass of its own, the small one slides out from under the big one, and they never touch. What was on Home stays there, faintly, until the new page has loaded."
+      "notes": "\n- The side of the turning cover carries on from the cover\n- Music and Following on Home no longer pile up"
     },
     {
       "version": "4.21",
-      "notes": "The side of the turning cover takes its colours from the edge it touches, height by height, one step further round the colour wheel so it still stands out."
+      "notes": "\n- The side of the turning cover takes its colours from the edge it touches"
     },
     {
       "version": "4.20",
-      "notes": "The side of the turning cover is a real fade now: from this song's colours into the next one's, sliding along the edge as it turns. No more grey, no more stripes."
+      "notes": "\n- The side of the turning cover is a real fade now"
     },
     {
       "version": "4.19",
-      "notes": "The top left pill on Home is always the playlist you played last. The others move along one. A Jam's bar no longer touches the mini player, and friends without a photo get their initial."
+      "notes": "\n- Top left on Home is always the playlist you played last\n- A Jam no longer touches the mini player\n- Friends without a photo get their initial"
     },
     {
       "version": "4.18",
-      "notes": "The Sort by menu holds still. Icons, the glass and Goodness now belong to their rows, so nothing slides apart or overlaps when you pull at it."
+      "notes": "\n- Sort menu holds still when you pull at it"
     },
     {
       "version": "4.17",
-      "notes": "The player no longer goes completely empty. Covers don't hang over the description on Spotify's own playlists. The Jam page is glass like the rest, and the cards in Add to this playlist end where the songs end."
+      "notes": "\n- The player no longer goes empty\n- The Jam page is glass\n- Covers stay clear of the description"
     },
     {
       "version": "4.16",
-      "notes": "Pages open right away: artists you're playing and pages you've been to are there as soon as you tap, and moving between pages takes half as long. The big play button is clear glass now, so you see the background through it."
+      "notes": "\n- Pages open right away\n- The big play button is clear glass"
     },
     {
       "version": "4.15",
-      "notes": "Queue: no more blue blocks behind songs, and the whole page is glass now, like Name & details. The song that's playing is lit up."
+      "notes": "\n- Queue in glass, no more blue blocks"
     },
     {
       "version": "4.14",
-      "notes": "Closing Spotify yourself no longer shows up as a crash. Real crashes, freezes and running out of memory still do."
+      "notes": "\n- Closing Spotify yourself no longer counts as a crash"
     },
     {
       "version": "4.13",
-      "notes": "Your own tab bar: pick one to seven buttons that go anywhere, drag them into order, and choose icons, shape, highlight, size and colour, all on one page. Settings > Tab bar. Nothing changes until you change something."
+      "notes": "\n- Make your own tab bar: Settings > Tab bar"
     },
     {
       "version": "4.12",
-      "notes": "Hold any cover in a playlist or the player and it opens big and stays, bright edge back on the play button"
-    },
-    {
-      "version": "4.11",
-      "notes": "Smoother fast scrolling, playlist cover stays one size, glass Sort and Share menus, clean Edit playlist, Mix without the question and your order back after, no bar behind headings"
+      "notes": "\n- Hold any cover and it opens big\n- Bright edge back on the play button"
     }
   ]
 }
