@@ -1,8 +1,12 @@
 {
-  "version": "4.01",
-  "sha256": "9d118e7af40ebc2a2293329e28581a6dca4a4eb8c104895fe6f2378ca2b95b7d",
-  "notes": "Living looks: nine themes that make the whole app move like the Search page, with Home's shortcuts and the player too. Make your own with the new Living mix. The title in Name & details is no longer bent by glass, and its two boxes match.",
+  "version": "4.02",
+  "sha256": "81e31a020ea99a5638d92256bf76bf8891a90bf6c3f3f7900c7e4c885fc37343",
+  "notes": "The turning cover has a solid edge: no more gap down the middle when it's halfway round. It also can't get left sideways. Reset goodness in the song menu is one line now.",
   "history": [
+    {
+      "version": "4.02",
+      "notes": "The turning cover has a solid edge: no more gap down the middle when it's halfway round. It also can't get left sideways. Reset goodness in the song menu is one line now."
+    },
     {
       "version": "4.01",
       "notes": "Living looks: nine themes that make the whole app move like the Search page, with Home's shortcuts and the player too. Make your own with the new Living mix. The title in Name & details is no longer bent by glass, and its two boxes match."
@@ -58,10 +62,6 @@
     {
       "version": "3.88",
       "notes": "Artist pages: no more second play count, stray ring or 0 plays on the songs, and no dark box behind See more."
-    },
-    {
-      "version": "3.87",
-      "notes": "Queue, Connect and the menus are frosted glass that shows what's behind them, without the theme's colour, and their corners fit."
     }
   ]
 }
