@@ -1,8 +1,12 @@
 {
-  "version": "4.15",
-  "sha256": "85f20adb62debf6ae62ba0d312008abc203d728b9f3cb00ee44173573c39df4c",
-  "notes": "Queue: no more blue blocks behind songs, and the whole page is glass now, like Name & details. The song that's playing is lit up.",
+  "version": "4.16",
+  "sha256": "2e4da565e08ec6aa37c654165f30e4fc5774ea88079d1035574f9cec35c733cf",
+  "notes": "Pages open right away: artists you're playing and pages you've been to are there as soon as you tap, and moving between pages takes half as long. The big play button is clear glass now, so you see the background through it.",
   "history": [
+    {
+      "version": "4.16",
+      "notes": "Pages open right away: artists you're playing and pages you've been to are there as soon as you tap, and moving between pages takes half as long. The big play button is clear glass now, so you see the background through it."
+    },
     {
       "version": "4.15",
       "notes": "Queue: no more blue blocks behind songs, and the whole page is glass now, like Name & details. The song that's playing is lit up."
@@ -58,10 +62,6 @@
     {
       "version": "4.02",
       "notes": "The turning cover has a solid edge: no more gap down the middle when it's halfway round. It also can't get left sideways. Reset goodness in the song menu is one line now."
-    },
-    {
-      "version": "4.01",
-      "notes": "Living looks: nine themes that make the whole app move like the Search page, with Home's shortcuts and the player too. Make your own with the new Living mix. The title in Name & details is no longer bent by glass, and its two boxes match."
     }
   ]
 }
