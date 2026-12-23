@@ -1,8 +1,12 @@
 {
-  "version": "4.20",
-  "sha256": "289b9a56429b4099888a2ea8ef165d86f00b2ae3c04daeb6c05b26dca57dd92a",
-  "notes": "The side of the turning cover is a real fade now: from this song's colours into the next one's, sliding along the edge as it turns. No more grey, no more stripes.",
+  "version": "4.21",
+  "sha256": "dc77b3a4ce0776058239832e008b74903b2221078f145c91f97c526321042717",
+  "notes": "The side of the turning cover takes its colours from the edge it touches, height by height, one step further round the colour wheel so it still stands out.",
   "history": [
+    {
+      "version": "4.21",
+      "notes": "The side of the turning cover takes its colours from the edge it touches, height by height, one step further round the colour wheel so it still stands out."
+    },
     {
       "version": "4.20",
       "notes": "The side of the turning cover is a real fade now: from this song's colours into the next one's, sliding along the edge as it turns. No more grey, no more stripes."
@@ -58,10 +62,6 @@
     {
       "version": "4.07",
       "notes": "Fixes a crash when smart shuffle brings a favourite back around. Watermelon is brighter and more pastel. The darker patches behind songs are gone and the small shadows are back, softer under the goodness ring."
-    },
-    {
-      "version": "4.06",
-      "notes": "The living look turns a little darker behind songs, names and covers instead of small shadows, and follows them as you scroll (Settings, Theme, Room for the words). The name of your headphones changes colour along with the theme. Play and pause no longer leave the other one's dent behind."
     }
   ]
 }
