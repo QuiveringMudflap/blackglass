@@ -1,8 +1,12 @@
 {
-  "version": "4.27",
-  "sha256": "0b7c0ee75d5dd4b97d055eca8214a8661c5050072e5ccdb1f716520ea61e2d75",
-  "notes": "- Shuffle stays on after you restart Spotify, for each playlist you turned it on for\n- New tab bar look: Prism, a ring of rainbow light round the tab you're on (Settings > Tab bar)\n- Nicer search bar on playlists: glass, how many songs there are, and a few covers\n- Home: the big pills no longer fall back to Spotify's old buttons\n- Home: their covers load, and show right away next time\n- Home: no more dark dent under the pills\n- Sleep timer: the numbers no longer sit on top of each other",
+  "version": "4.28",
+  "sha256": "ae4b6fe7ee1ed84bab55f6ce8c1a2a090145d3f9618a76ae16c5ad22347fa01f",
+  "notes": "- New theme: Cyberflora, in place of Cyber sigil (Settings > A different app)\n- Home is a glowing plant made of dots, with your playlists pointed out on it\n- The player's cover is the heart of a slowly turning flower\n- Its own tab bar, small player, lists and opening\n- Lyrics under the cover, the new Queue and the sleep timer now work in that theme too\n- Tap Home twice for Spotify's own Home",
   "history": [
+    {
+      "version": "4.28",
+      "notes": "\n- New theme: Cyberflora, in place of Cyber sigil (Settings > A different app)\n- Home is a glowing plant made of dots, with your playlists pointed out on it\n- The player's cover is the heart of a slowly turning flower\n- Its own tab bar, small player, lists and opening\n- Lyrics under the cover, the new Queue and the sleep timer now work in that theme too\n- Tap Home twice for Spotify's own Home"
+    },
     {
       "version": "4.27",
       "notes": "\n- Shuffle stays on after you restart Spotify, for each playlist you turned it on for\n- New tab bar look: Prism, a ring of rainbow light round the tab you're on (Settings > Tab bar)\n- Nicer search bar on playlists: glass, how many songs there are, and a few covers\n- Home: the big pills no longer fall back to Spotify's old buttons\n- Home: their covers load, and show right away next time\n- Home: no more dark dent under the pills\n- Sleep timer: the numbers no longer sit on top of each other"
@@ -58,10 +62,6 @@
     {
       "version": "4.14",
       "notes": "\n- Closing Spotify yourself no longer counts as a crash"
-    },
-    {
-      "version": "4.13",
-      "notes": "\n- Make your own tab bar: Settings > Tab bar"
     }
   ]
 }
