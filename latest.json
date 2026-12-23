@@ -1,8 +1,12 @@
 {
-  "version": "3.93",
-  "sha256": "7a0d5f992c66b43baea2b9aa303c96b875436a6d11da52ed52675a801e367c2d",
-  "notes": "Double-tap the mini player to like the song. The friends row on Home has the same space above it as below.",
+  "version": "3.94",
+  "sha256": "7a382663313ac156ec78d9e0e69aaa7c6eae58ac71fc0cd3cbf4eec7bd387091",
+  "notes": "Smart shuffle always plays songs at 50 or more and only passes over lower ones, three in a row at most, telling you which. Connect's device card and buttons are one piece of glass each, with their green words and icons in your colour.",
   "history": [
+    {
+      "version": "3.94",
+      "notes": "Smart shuffle always plays songs at 50 or more and only passes over lower ones, three in a row at most, telling you which. Connect's device card and buttons are one piece of glass each, with their green words and icons in your colour."
+    },
     {
       "version": "3.93",
       "notes": "Double-tap the mini player to like the song. The friends row on Home has the same space above it as below."
@@ -58,10 +62,6 @@
     {
       "version": "3.80",
       "notes": "Tap a song's goodness ring to like it. The goodness slider is gone, only reset is left. Play counts are always the full number."
-    },
-    {
-      "version": "3.79",
-      "notes": "No more dark boxes behind album cards. Songs on album and single pages get their goodness ring and plays."
     }
   ]
 }
