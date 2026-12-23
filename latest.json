@@ -1,8 +1,12 @@
 {
-  "version": "3.95",
-  "sha256": "68a7ff95a23178d0aa01fdf0a5c2a28b00fa8590ce640289b7359ab91bbddbb5",
-  "notes": "Settings are sorted into pages, every switch says what it does, and there's a search box and a one-minute guide to the gestures. Sharing lyrics has its own page, with the right song's words and picks you can see. The Search page finds its squares a new way, so it should finally come alive. The plus in the tab bar stays centred.",
+  "version": "3.96",
+  "sha256": "98bfdf163ea777f4a5dd0fa5ede345e1626c6a9da03651e65b942a8ac8457332",
+  "notes": "Add your old Spotify history (Settings > Rewind): pick the zip Spotify sends and goodness, play counts and Rewind all go up. Songs far above 100 now come round at most three extra times, spread out. Fixed: the hole between the Home filters, the stray photo on See all playlists, the flat page behind Connect, the hard edge on title bars, the back arrow.",
   "history": [
+    {
+      "version": "3.96",
+      "notes": "Add your old Spotify history (Settings > Rewind): pick the zip Spotify sends and goodness, play counts and Rewind all go up. Songs far above 100 now come round at most three extra times, spread out. Fixed: the hole between the Home filters, the stray photo on See all playlists, the flat page behind Connect, the hard edge on title bars, the back arrow."
+    },
     {
       "version": "3.95",
       "notes": "Settings are sorted into pages, every switch says what it does, and there's a search box and a one-minute guide to the gestures. Sharing lyrics has its own page, with the right song's words and picks you can see. The Search page finds its squares a new way, so it should finally come alive. The plus in the tab bar stays centred."
@@ -58,10 +62,6 @@
     {
       "version": "3.82",
       "notes": "The goodness ring sits beside the three dots on every song, with the saved tick to its left. Buttons at the top of a playlist no longer land on top of each other."
-    },
-    {
-      "version": "3.81",
-      "notes": "The number of songs in a playlist stays put under the title, beside the hours."
     }
   ]
 }
