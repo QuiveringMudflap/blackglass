@@ -1,8 +1,12 @@
 {
-  "version": "3.90",
-  "sha256": "d653d6805fc0919922c5b6248bb4fc1789a39b6d7ae3a0f9334e50cb9b44b0fc",
-  "notes": "Covers zoom straight to where they belong when you open a playlist, album or artist, instead of overshooting and sliding back.",
+  "version": "3.91",
+  "sha256": "a56f2b4331af5189ef7dd2691e6f95a07468010b40de1befa9e2318f049f266f",
+  "notes": "Cards under the player keep their glass. In menus, held buttons aren't cut off at the top and there's no lighter strip along the bottom.",
   "history": [
+    {
+      "version": "3.91",
+      "notes": "Cards under the player keep their glass. In menus, held buttons aren't cut off at the top and there's no lighter strip along the bottom."
+    },
     {
       "version": "3.90",
       "notes": "Covers zoom straight to where they belong when you open a playlist, album or artist, instead of overshooting and sliding back."
@@ -58,10 +62,6 @@
     {
       "version": "3.77",
       "notes": "Smart shuffle works with the phone locked again, without skipping songs halfway or misjudging good ones. No more underlines on the sort buttons."
-    },
-    {
-      "version": "3.76",
-      "notes": "Lyrics under the cover, in time with the song. The still grain is back and the wind is gone. The goodness ring sits clear of the progress bar."
     }
   ]
 }
