@@ -1,8 +1,12 @@
 {
-  "version": "3.87",
-  "sha256": "3cb228243bb9d32028563dd97275f15ce548f12bdc049c34c11fd4ec58772638",
-  "notes": "Queue, Connect and the menus are frosted glass that shows what's behind them, without the theme's colour, and their corners fit.",
+  "version": "3.88",
+  "sha256": "0da1ea8d67ba15cfc08d37a3ba68db67b23b9a630e9269793c757f484b562d33",
+  "notes": "Artist pages: no more second play count, stray ring or 0 plays on the songs, and no dark box behind See more.",
   "history": [
+    {
+      "version": "3.88",
+      "notes": "Artist pages: no more second play count, stray ring or 0 plays on the songs, and no dark box behind See more."
+    },
     {
       "version": "3.87",
       "notes": "Queue, Connect and the menus are frosted glass that shows what's behind them, without the theme's colour, and their corners fit."
@@ -58,10 +62,6 @@
     {
       "version": "3.74",
       "notes": "Menus and other pull-up pages keep one dark frosted background, at every height and while you drag them. The goodness row matches the rows around it. Play counts use Drop, with less movement."
-    },
-    {
-      "version": "3.73",
-      "notes": "Play counts animate to their next number, with eight styles to pick from (Settings, Home and playlists, Number animation). Your own plays get lighter the more you've played a song."
     }
   ]
 }
