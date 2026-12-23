@@ -1,8 +1,12 @@
 {
-  "version": "4.29",
-  "sha256": "3d184d09f65958380d3127dc1c3dfd4e46e2477bba5347990c20f73f66035790",
-  "notes": "- Fonts switch right away now, on every page, including ones you already had open\n- Switching back to Spotify's own font works everywhere too\n- Settings: anything new wears a NEW label, and so does the page it's on\n- The label goes once you've been there, or after four restarts\n- A small dot on the settings button when there's something new",
+  "version": "4.30",
+  "sha256": "dada7d8bf23b597c5e6a7add1e95aaef61a73915d479fe8dc63c83cea42a1c2a",
+  "notes": "- NEW THEME: Fever Dream, in place of Cyberflora (Settings > A different app)\n- Home is one long scroll through 8 worlds, with your playlists inside each one\n- A giant eye at the top that blinks, looks around and follows your finger\n- The player gets a different world for every song: claws holding the cover, a spider, wings, a skeleton with a beating heart and more\n- Every playlist, Search and your Library have their own world behind them\n- Menus look like old computer windows, and the tab bar has a chrome spine\n- Bug fix: fonts change right away (from 4.29, in case you skipped it)",
   "history": [
+    {
+      "version": "4.30",
+      "notes": "\n- NEW THEME: Fever Dream, in place of Cyberflora (Settings > A different app)\n- Home is one long scroll through 8 worlds, with your playlists inside each one\n- A giant eye at the top that blinks, looks around and follows your finger\n- The player gets a different world for every song: claws holding the cover, a spider, wings, a skeleton with a beating heart and more\n- Every playlist, Search and your Library have their own world behind them\n- Menus look like old computer windows, and the tab bar has a chrome spine\n- Bug fix: fonts change right away (from 4.29, in case you skipped it)"
+    },
     {
       "version": "4.29",
       "notes": "\n- Fonts switch right away now, on every page, including ones you already had open\n- Switching back to Spotify's own font works everywhere too\n- Settings: anything new wears a NEW label, and so does the page it's on\n- The label goes once you've been there, or after four restarts\n- A small dot on the settings button when there's something new"
@@ -58,10 +62,6 @@
     {
       "version": "4.16",
       "notes": "\n- Pages open right away\n- The big play button is clear glass"
-    },
-    {
-      "version": "4.15",
-      "notes": "\n- Queue in glass, no more blue blocks"
     }
   ]
 }
