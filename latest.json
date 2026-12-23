@@ -1,8 +1,12 @@
 {
-  "version": "4.14",
-  "sha256": "06e69bfaf2421f294112e573fafffd563137a501954b2d306c6f4b715c3a360b",
-  "notes": "Closing Spotify yourself no longer shows up as a crash. Real crashes, freezes and running out of memory still do.",
+  "version": "4.15",
+  "sha256": "85f20adb62debf6ae62ba0d312008abc203d728b9f3cb00ee44173573c39df4c",
+  "notes": "Queue: no more blue blocks behind songs, and the whole page is glass now, like Name & details. The song that's playing is lit up.",
   "history": [
+    {
+      "version": "4.15",
+      "notes": "Queue: no more blue blocks behind songs, and the whole page is glass now, like Name & details. The song that's playing is lit up."
+    },
     {
       "version": "4.14",
       "notes": "Closing Spotify yourself no longer shows up as a crash. Real crashes, freezes and running out of memory still do."
@@ -58,10 +62,6 @@
     {
       "version": "4.01",
       "notes": "Living looks: nine themes that make the whole app move like the Search page, with Home's shortcuts and the player too. Make your own with the new Living mix. The title in Name & details is no longer bent by glass, and its two boxes match."
-    },
-    {
-      "version": "4.00",
-      "notes": "Filters never touch each other any more: each one is its own round drop, and the neighbours make room when you press. Home's are taller and properly round instead of cut off flat. The library's filters and Mix are drops now too."
     }
   ]
 }
