@@ -1,8 +1,12 @@
 {
-  "version": "4.19",
-  "sha256": "1df67a4120497920407fa52b2d31570d6fa4d074c6e3f54d905a6861019a1779",
-  "notes": "The top left pill on Home is always the playlist you played last. The others move along one. A Jam's bar no longer touches the mini player, and friends without a photo get their initial.",
+  "version": "4.20",
+  "sha256": "289b9a56429b4099888a2ea8ef165d86f00b2ae3c04daeb6c05b26dca57dd92a",
+  "notes": "The side of the turning cover is a real fade now: from this song's colours into the next one's, sliding along the edge as it turns. No more grey, no more stripes.",
   "history": [
+    {
+      "version": "4.20",
+      "notes": "The side of the turning cover is a real fade now: from this song's colours into the next one's, sliding along the edge as it turns. No more grey, no more stripes."
+    },
     {
       "version": "4.19",
       "notes": "The top left pill on Home is always the playlist you played last. The others move along one. A Jam's bar no longer touches the mini player, and friends without a photo get their initial."
@@ -58,10 +62,6 @@
     {
       "version": "4.06",
       "notes": "The living look turns a little darker behind songs, names and covers instead of small shadows, and follows them as you scroll (Settings, Theme, Room for the words). The name of your headphones changes colour along with the theme. Play and pause no longer leave the other one's dent behind."
-    },
-    {
-      "version": "4.05",
-      "notes": "New living theme: Watermelon, pink and green. A dial for how thick the cover is when it turns over (Settings, Big player, Covers). Boxes on pages inside Connect are glass from the first moment. A soft shade under the goodness ring, the dots and the play count in song rows."
     }
   ]
 }
