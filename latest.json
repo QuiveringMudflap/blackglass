@@ -1,8 +1,12 @@
 {
-  "version": "3.97",
-  "sha256": "f3a59d876221db036233877fc415b37024f547f1e9e5dfe31f5c9c3039825960",
-  "notes": "Fixed: opening a settings page could crash the app. A playlist's name and owner stay centred when you scroll, instead of jumping to the left. The tab bar has its glass from the start, without tapping it first.",
+  "version": "3.98",
+  "sha256": "b8f1594f9d3f1495d5cc118a43171f669f72a369eb3707a4d080df7aa77c63f5",
+  "notes": "Every switch in settings has a play button. Tap it, or the words beside it, and a little animation opens that shows what the switch does. The gestures in Start here have them too.",
   "history": [
+    {
+      "version": "3.98",
+      "notes": "Every switch in settings has a play button. Tap it, or the words beside it, and a little animation opens that shows what the switch does. The gestures in Start here have them too."
+    },
     {
       "version": "3.97",
       "notes": "Fixed: opening a settings page could crash the app. A playlist's name and owner stay centred when you scroll, instead of jumping to the left. The tab bar has its glass from the start, without tapping it first."
@@ -58,10 +62,6 @@
     {
       "version": "3.84",
       "notes": "Headings and names you can tap no longer grow a button shape while you hold them."
-    },
-    {
-      "version": "3.83",
-      "notes": "Heart an artist: there's a heart beside the three dots on their page. Their songs are a bit more likely to play on shuffle, in any playlist."
     }
   ]
 }
