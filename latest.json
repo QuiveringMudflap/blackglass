@@ -1,8 +1,12 @@
 {
-  "version": "4.07",
-  "sha256": "8e90f73ee50a48ed8c752d939eb55afb67d28c88c0205f77934527b896e8eed9",
-  "notes": "Fixes a crash when smart shuffle brings a favourite back around. Watermelon is brighter and more pastel. The darker patches behind songs are gone and the small shadows are back, softer under the goodness ring.",
+  "version": "4.08",
+  "sha256": "db17255b13e9d288bc7fe080fcf0ab06f1bbc05683991edaf32431672016331e",
+  "notes": "Hold any cover, small ones in lists too, and it comes up big. Let go and it drops back, or slide up while you hold to keep it open. Much lighter shadow behind the cover in the player. Videos on Home get round corners and a thin border. A chosen filter with another one inside it keeps its colour.",
   "history": [
+    {
+      "version": "4.08",
+      "notes": "Hold any cover, small ones in lists too, and it comes up big. Let go and it drops back, or slide up while you hold to keep it open. Much lighter shadow behind the cover in the player. Videos on Home get round corners and a thin border. A chosen filter with another one inside it keeps its colour."
+    },
     {
       "version": "4.07",
       "notes": "Fixes a crash when smart shuffle brings a favourite back around. Watermelon is brighter and more pastel. The darker patches behind songs are gone and the small shadows are back, softer under the goodness ring."
@@ -58,10 +62,6 @@
     {
       "version": "3.94",
       "notes": "Smart shuffle always plays songs at 50 or more and only passes over lower ones, three in a row at most, telling you which. Connect's device card and buttons are one piece of glass each, with their green words and icons in your colour."
-    },
-    {
-      "version": "3.93",
-      "notes": "Double-tap the mini player to like the song. The friends row on Home has the same space above it as below."
     }
   ]
 }
