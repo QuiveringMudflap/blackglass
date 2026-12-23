@@ -1,8 +1,12 @@
 {
-  "version": "4.09",
-  "sha256": "9f5eac9bbc90aa9391e84a2a6f772afb367939607b6d7bc8b75d29d098de6311",
-  "notes": "Name & details has a new look: a rounded cover, glass boxes to type in, and Make private and Delete playlist as glass tiles side by side. A filter with another one inside it, like Podcasts and Following, is now two separate glass drops that light up on their own.",
+  "version": "4.10",
+  "sha256": "9ac4b1b8aa933a6b1e79d06300d83c1dd20dd5cff773605664f3596c78ffbe88",
+  "notes": "Holding a cover works now, everywhere. The wallpaper stays still while you turn the cover. Filters on Home keep their glass right under their words while they move. Lyrics are fetched before a song starts, kept on the phone, and asked for again when the connection is bad.",
   "history": [
+    {
+      "version": "4.10",
+      "notes": "Holding a cover works now, everywhere. The wallpaper stays still while you turn the cover. Filters on Home keep their glass right under their words while they move. Lyrics are fetched before a song starts, kept on the phone, and asked for again when the connection is bad."
+    },
     {
       "version": "4.09",
       "notes": "Name & details has a new look: a rounded cover, glass boxes to type in, and Make private and Delete playlist as glass tiles side by side. A filter with another one inside it, like Podcasts and Following, is now two separate glass drops that light up on their own."
@@ -58,10 +62,6 @@
     {
       "version": "3.96",
       "notes": "Add your old Spotify history (Settings > Rewind): pick the zip Spotify sends and goodness, play counts and Rewind all go up. Songs far above 100 now come round at most three extra times, spread out. Fixed: the hole between the Home filters, the stray photo on See all playlists, the flat page behind Connect, the hard edge on title bars, the back arrow."
-    },
-    {
-      "version": "3.95",
-      "notes": "Settings are sorted into pages, every switch says what it does, and there's a search box and a one-minute guide to the gestures. Sharing lyrics has its own page, with the right song's words and picks you can see. The Search page finds its squares a new way, so it should finally come alive. The plus in the tab bar stays centred."
     }
   ]
 }
