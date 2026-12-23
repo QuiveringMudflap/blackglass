@@ -1,8 +1,12 @@
 {
-  "version": "4.06",
-  "sha256": "ddd6f84c346144bd4a92ad6619aa8707908b1b94f4834c3624c2cc997637c0a6",
-  "notes": "The living look turns a little darker behind songs, names and covers instead of small shadows, and follows them as you scroll (Settings, Theme, Room for the words). The name of your headphones changes colour along with the theme. Play and pause no longer leave the other one's dent behind.",
+  "version": "4.07",
+  "sha256": "8e90f73ee50a48ed8c752d939eb55afb67d28c88c0205f77934527b896e8eed9",
+  "notes": "Fixes a crash when smart shuffle brings a favourite back around. Watermelon is brighter and more pastel. The darker patches behind songs are gone and the small shadows are back, softer under the goodness ring.",
   "history": [
+    {
+      "version": "4.07",
+      "notes": "Fixes a crash when smart shuffle brings a favourite back around. Watermelon is brighter and more pastel. The darker patches behind songs are gone and the small shadows are back, softer under the goodness ring."
+    },
     {
       "version": "4.06",
       "notes": "The living look turns a little darker behind songs, names and covers instead of small shadows, and follows them as you scroll (Settings, Theme, Room for the words). The name of your headphones changes colour along with the theme. Play and pause no longer leave the other one's dent behind."
@@ -58,10 +62,6 @@
     {
       "version": "3.93",
       "notes": "Double-tap the mini player to like the song. The friends row on Home has the same space above it as below."
-    },
-    {
-      "version": "3.92",
-      "notes": "The tab bar is icons only. The words can come back in settings."
     }
   ]
 }
