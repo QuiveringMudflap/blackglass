@@ -1,8 +1,12 @@
 {
-  "version": "4.00",
-  "sha256": "ff5e4f6b558802bdec44e664bb67fa34a79c280b974015753bec39d4d75ea1c2",
-  "notes": "Filters never touch each other any more: each one is its own round drop, and the neighbours make room when you press. Home's are taller and properly round instead of cut off flat. The library's filters and Mix are drops now too.",
+  "version": "4.01",
+  "sha256": "9d118e7af40ebc2a2293329e28581a6dca4a4eb8c104895fe6f2378ca2b95b7d",
+  "notes": "Living looks: nine themes that make the whole app move like the Search page, with Home's shortcuts and the player too. Make your own with the new Living mix. The title in Name & details is no longer bent by glass, and its two boxes match.",
   "history": [
+    {
+      "version": "4.01",
+      "notes": "Living looks: nine themes that make the whole app move like the Search page, with Home's shortcuts and the player too. Make your own with the new Living mix. The title in Name & details is no longer bent by glass, and its two boxes match."
+    },
     {
       "version": "4.00",
       "notes": "Filters never touch each other any more: each one is its own round drop, and the neighbours make room when you press. Home's are taller and properly round instead of cut off flat. The library's filters and Mix are drops now too."
@@ -58,10 +62,6 @@
     {
       "version": "3.87",
       "notes": "Queue, Connect and the menus are frosted glass that shows what's behind them, without the theme's colour, and their corners fit."
-    },
-    {
-      "version": "3.86",
-      "notes": "A living Search page: the background and every square flow like slow heat and warm up where you touch. Tap an artist's name in a playlist to open their page. The owner's name and the three dots at the top of a playlist stay where they belong."
     }
   ]
 }
