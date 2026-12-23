@@ -1,8 +1,12 @@
 {
-  "version": "4.28",
-  "sha256": "ae4b6fe7ee1ed84bab55f6ce8c1a2a090145d3f9618a76ae16c5ad22347fa01f",
-  "notes": "- New theme: Cyberflora, in place of Cyber sigil (Settings > A different app)\n- Home is a glowing plant made of dots, with your playlists pointed out on it\n- The player's cover is the heart of a slowly turning flower\n- Its own tab bar, small player, lists and opening\n- Lyrics under the cover, the new Queue and the sleep timer now work in that theme too\n- Tap Home twice for Spotify's own Home",
+  "version": "4.29",
+  "sha256": "3d184d09f65958380d3127dc1c3dfd4e46e2477bba5347990c20f73f66035790",
+  "notes": "- Fonts switch right away now, on every page, including ones you already had open\n- Switching back to Spotify's own font works everywhere too\n- Settings: anything new wears a NEW label, and so does the page it's on\n- The label goes once you've been there, or after four restarts\n- A small dot on the settings button when there's something new",
   "history": [
+    {
+      "version": "4.29",
+      "notes": "\n- Fonts switch right away now, on every page, including ones you already had open\n- Switching back to Spotify's own font works everywhere too\n- Settings: anything new wears a NEW label, and so does the page it's on\n- The label goes once you've been there, or after four restarts\n- A small dot on the settings button when there's something new"
+    },
     {
       "version": "4.28",
       "notes": "\n- New theme: Cyberflora, in place of Cyber sigil (Settings > A different app)\n- Home is a glowing plant made of dots, with your playlists pointed out on it\n- The player's cover is the heart of a slowly turning flower\n- Its own tab bar, small player, lists and opening\n- Lyrics under the cover, the new Queue and the sleep timer now work in that theme too\n- Tap Home twice for Spotify's own Home"
@@ -58,10 +62,6 @@
     {
       "version": "4.15",
       "notes": "\n- Queue in glass, no more blue blocks"
-    },
-    {
-      "version": "4.14",
-      "notes": "\n- Closing Spotify yourself no longer counts as a crash"
     }
   ]
 }
