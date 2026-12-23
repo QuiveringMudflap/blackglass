@@ -1,8 +1,12 @@
 {
-  "version": "4.18",
-  "sha256": "4d86f35c622f881c596f85ff02ca9347b0894d08bfab9faa64d435a601e0a73e",
-  "notes": "The Sort by menu holds still. Icons, the glass and Goodness now belong to their rows, so nothing slides apart or overlaps when you pull at it.",
+  "version": "4.19",
+  "sha256": "1df67a4120497920407fa52b2d31570d6fa4d074c6e3f54d905a6861019a1779",
+  "notes": "The top left pill on Home is always the playlist you played last. The others move along one. A Jam's bar no longer touches the mini player, and friends without a photo get their initial.",
   "history": [
+    {
+      "version": "4.19",
+      "notes": "The top left pill on Home is always the playlist you played last. The others move along one. A Jam's bar no longer touches the mini player, and friends without a photo get their initial."
+    },
     {
       "version": "4.18",
       "notes": "The Sort by menu holds still. Icons, the glass and Goodness now belong to their rows, so nothing slides apart or overlaps when you pull at it."
@@ -58,10 +62,6 @@
     {
       "version": "4.05",
       "notes": "New living theme: Watermelon, pink and green. A dial for how thick the cover is when it turns over (Settings, Big player, Covers). Boxes on pages inside Connect are glass from the first moment. A soft shade under the goodness ring, the dots and the play count in song rows."
-    },
-    {
-      "version": "4.04",
-      "notes": "Making your own look no longer crashes. Glass doesn't stretch the film grain anymore: the background behind it is smooth, and the grain lies evenly on top. With a living look, all of Home's shortcuts burn now, not just the first."
     }
   ]
 }
