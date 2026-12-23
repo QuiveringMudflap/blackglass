@@ -1,8 +1,12 @@
 {
-  "version": "4.02",
-  "sha256": "81e31a020ea99a5638d92256bf76bf8891a90bf6c3f3f7900c7e4c885fc37343",
-  "notes": "The turning cover has a solid edge: no more gap down the middle when it's halfway round. It also can't get left sideways. Reset goodness in the song menu is one line now.",
+  "version": "4.03",
+  "sha256": "30f995e403770f941d81b2d9a4b812f148e23b44fb442dabf2da382f2e55d461",
+  "notes": "The turning cover's side fades from one song's colour to the next instead of flashing. Your plays run through a whole range of colours, blue for a few to violet for hundreds. Opening the player no longer lands the cover on top of the progress bar. Less work when a page opens, and stutter reports now say how much was BlackGlass.",
   "history": [
+    {
+      "version": "4.03",
+      "notes": "The turning cover's side fades from one song's colour to the next instead of flashing. Your plays run through a whole range of colours, blue for a few to violet for hundreds. Opening the player no longer lands the cover on top of the progress bar. Less work when a page opens, and stutter reports now say how much was BlackGlass."
+    },
     {
       "version": "4.02",
       "notes": "The turning cover has a solid edge: no more gap down the middle when it's halfway round. It also can't get left sideways. Reset goodness in the song menu is one line now."
@@ -58,10 +62,6 @@
     {
       "version": "3.89",
       "notes": "See more is a button again, not an artist."
-    },
-    {
-      "version": "3.88",
-      "notes": "Artist pages: no more second play count, stray ring or 0 plays on the songs, and no dark box behind See more."
     }
   ]
 }
