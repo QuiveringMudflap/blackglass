@@ -1,8 +1,12 @@
 {
-  "version": "3.89",
-  "sha256": "decc35d169f6f63fe9407ec3b4503500f87759e6f33b9f41c45cac5b7ed8aa14",
-  "notes": "See more is a button again, not an artist.",
+  "version": "3.90",
+  "sha256": "d653d6805fc0919922c5b6248bb4fc1789a39b6d7ae3a0f9334e50cb9b44b0fc",
+  "notes": "Covers zoom straight to where they belong when you open a playlist, album or artist, instead of overshooting and sliding back.",
   "history": [
+    {
+      "version": "3.90",
+      "notes": "Covers zoom straight to where they belong when you open a playlist, album or artist, instead of overshooting and sliding back."
+    },
     {
       "version": "3.89",
       "notes": "See more is a button again, not an artist."
@@ -58,10 +62,6 @@
     {
       "version": "3.76",
       "notes": "Lyrics under the cover, in time with the song. The still grain is back and the wind is gone. The goodness ring sits clear of the progress bar."
-    },
-    {
-      "version": "3.75",
-      "notes": "Smart shuffle never skips songs while the phone is locked or you're in another app. There's a switch if you want it to (Settings, Player)."
     }
   ]
 }
