@@ -1,8 +1,12 @@
 {
-  "version": "3.98",
-  "sha256": "b8f1594f9d3f1495d5cc118a43171f669f72a369eb3707a4d080df7aa77c63f5",
-  "notes": "Every switch in settings has a play button. Tap it, or the words beside it, and a little animation opens that shows what the switch does. The gestures in Start here have them too.",
+  "version": "3.99",
+  "sha256": "7cbad63bf8a3bc627b8d6979a0714ecef2216caf0dee8db3641d5d8450c1a483",
+  "notes": "Filters are drops of liquid glass: they swell under your finger, melt into their neighbours and wobble (Library, Home, playlists). Covers fly straight to their place in one movement, and holding a cover no longer swings past its size. Home's filters and shortcuts can be tapped up to each other's edges and the edge of the screen. Taller squares on Search burn all the way down.",
   "history": [
+    {
+      "version": "3.99",
+      "notes": "Filters are drops of liquid glass: they swell under your finger, melt into their neighbours and wobble (Library, Home, playlists). Covers fly straight to their place in one movement, and holding a cover no longer swings past its size. Home's filters and shortcuts can be tapped up to each other's edges and the edge of the screen. Taller squares on Search burn all the way down."
+    },
     {
       "version": "3.98",
       "notes": "Every switch in settings has a play button. Tap it, or the words beside it, and a little animation opens that shows what the switch does. The gestures in Start here have them too."
@@ -58,10 +62,6 @@
     {
       "version": "3.85",
       "notes": "Artist pages: the small name and back arrow no longer sit on top of the buttons and songs, no more double play counts, and Follow and Show all line up with the page."
-    },
-    {
-      "version": "3.84",
-      "notes": "Headings and names you can tap no longer grow a button shape while you hold them."
     }
   ]
 }
