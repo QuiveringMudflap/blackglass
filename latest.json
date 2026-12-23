@@ -1,8 +1,12 @@
 {
-  "version": "4.03",
-  "sha256": "30f995e403770f941d81b2d9a4b812f148e23b44fb442dabf2da382f2e55d461",
-  "notes": "The turning cover's side fades from one song's colour to the next instead of flashing. Your plays run through a whole range of colours, blue for a few to violet for hundreds. Opening the player no longer lands the cover on top of the progress bar. Less work when a page opens, and stutter reports now say how much was BlackGlass.",
+  "version": "4.04",
+  "sha256": "794a63c634a623ce99f437ff59c7c2105d3d2f78c70f34adff68e4db39924877",
+  "notes": "Making your own look no longer crashes. Glass doesn't stretch the film grain anymore: the background behind it is smooth, and the grain lies evenly on top. With a living look, all of Home's shortcuts burn now, not just the first.",
   "history": [
+    {
+      "version": "4.04",
+      "notes": "Making your own look no longer crashes. Glass doesn't stretch the film grain anymore: the background behind it is smooth, and the grain lies evenly on top. With a living look, all of Home's shortcuts burn now, not just the first."
+    },
     {
       "version": "4.03",
       "notes": "The turning cover's side fades from one song's colour to the next instead of flashing. Your plays run through a whole range of colours, blue for a few to violet for hundreds. Opening the player no longer lands the cover on top of the progress bar. Less work when a page opens, and stutter reports now say how much was BlackGlass."
@@ -58,10 +62,6 @@
     {
       "version": "3.90",
       "notes": "Covers zoom straight to where they belong when you open a playlist, album or artist, instead of overshooting and sliding back."
-    },
-    {
-      "version": "3.89",
-      "notes": "See more is a button again, not an artist."
     }
   ]
 }
