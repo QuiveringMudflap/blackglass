@@ -1,8 +1,12 @@
 {
-  "version": "3.88",
-  "sha256": "0da1ea8d67ba15cfc08d37a3ba68db67b23b9a630e9269793c757f484b562d33",
-  "notes": "Artist pages: no more second play count, stray ring or 0 plays on the songs, and no dark box behind See more.",
+  "version": "3.89",
+  "sha256": "decc35d169f6f63fe9407ec3b4503500f87759e6f33b9f41c45cac5b7ed8aa14",
+  "notes": "See more is a button again, not an artist.",
   "history": [
+    {
+      "version": "3.89",
+      "notes": "See more is a button again, not an artist."
+    },
     {
       "version": "3.88",
       "notes": "Artist pages: no more second play count, stray ring or 0 plays on the songs, and no dark box behind See more."
@@ -58,10 +62,6 @@
     {
       "version": "3.75",
       "notes": "Smart shuffle never skips songs while the phone is locked or you're in another app. There's a switch if you want it to (Settings, Player)."
-    },
-    {
-      "version": "3.74",
-      "notes": "Menus and other pull-up pages keep one dark frosted background, at every height and while you drag them. The goodness row matches the rows around it. Play counts use Drop, with less movement."
     }
   ]
 }
