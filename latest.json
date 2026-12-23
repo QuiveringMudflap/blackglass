@@ -1,8 +1,12 @@
 {
-  "version": "3.99",
-  "sha256": "7cbad63bf8a3bc627b8d6979a0714ecef2216caf0dee8db3641d5d8450c1a483",
-  "notes": "Filters are drops of liquid glass: they swell under your finger, melt into their neighbours and wobble (Library, Home, playlists). Covers fly straight to their place in one movement, and holding a cover no longer swings past its size. Home's filters and shortcuts can be tapped up to each other's edges and the edge of the screen. Taller squares on Search burn all the way down.",
+  "version": "4.00",
+  "sha256": "ff5e4f6b558802bdec44e664bb67fa34a79c280b974015753bec39d4d75ea1c2",
+  "notes": "Filters never touch each other any more: each one is its own round drop, and the neighbours make room when you press. Home's are taller and properly round instead of cut off flat. The library's filters and Mix are drops now too.",
   "history": [
+    {
+      "version": "4.00",
+      "notes": "Filters never touch each other any more: each one is its own round drop, and the neighbours make room when you press. Home's are taller and properly round instead of cut off flat. The library's filters and Mix are drops now too."
+    },
     {
       "version": "3.99",
       "notes": "Filters are drops of liquid glass: they swell under your finger, melt into their neighbours and wobble (Library, Home, playlists). Covers fly straight to their place in one movement, and holding a cover no longer swings past its size. Home's filters and shortcuts can be tapped up to each other's edges and the edge of the screen. Taller squares on Search burn all the way down."
@@ -58,10 +62,6 @@
     {
       "version": "3.86",
       "notes": "A living Search page: the background and every square flow like slow heat and warm up where you touch. Tap an artist's name in a playlist to open their page. The owner's name and the three dots at the top of a playlist stay where they belong."
-    },
-    {
-      "version": "3.85",
-      "notes": "Artist pages: the small name and back arrow no longer sit on top of the buttons and songs, no more double play counts, and Follow and Show all line up with the page."
     }
   ]
 }
