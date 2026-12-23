@@ -1,8 +1,12 @@
 {
-  "version": "4.17",
-  "sha256": "e3b41e92dfaefc35a91327c86e4e586ef51ed383a495b400c2b050f066f49005",
-  "notes": "The player no longer goes completely empty. Covers don't hang over the description on Spotify's own playlists. The Jam page is glass like the rest, and the cards in Add to this playlist end where the songs end.",
+  "version": "4.18",
+  "sha256": "4d86f35c622f881c596f85ff02ca9347b0894d08bfab9faa64d435a601e0a73e",
+  "notes": "The Sort by menu holds still. Icons, the glass and Goodness now belong to their rows, so nothing slides apart or overlaps when you pull at it.",
   "history": [
+    {
+      "version": "4.18",
+      "notes": "The Sort by menu holds still. Icons, the glass and Goodness now belong to their rows, so nothing slides apart or overlaps when you pull at it."
+    },
     {
       "version": "4.17",
       "notes": "The player no longer goes completely empty. Covers don't hang over the description on Spotify's own playlists. The Jam page is glass like the rest, and the cards in Add to this playlist end where the songs end."
@@ -58,10 +62,6 @@
     {
       "version": "4.04",
       "notes": "Making your own look no longer crashes. Glass doesn't stretch the film grain anymore: the background behind it is smooth, and the grain lies evenly on top. With a living look, all of Home's shortcuts burn now, not just the first."
-    },
-    {
-      "version": "4.03",
-      "notes": "The turning cover's side fades from one song's colour to the next instead of flashing. Your plays run through a whole range of colours, blue for a few to violet for hundreds. Opening the player no longer lands the cover on top of the progress bar. Less work when a page opens, and stutter reports now say how much was BlackGlass."
     }
   ]
 }
