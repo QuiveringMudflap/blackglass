@@ -1,8 +1,12 @@
 {
-  "version": "4.22",
-  "sha256": "3bbd8f6005e1e908cf9407103719c13617159e879f98d6fd9a284a3896bd6a9e",
-  "notes": "The side of a turning cover now simply carries on from the cover: what's red at the edge stays red on the side, at the same height, and fades into the next cover from there. Picking Music or Following on Home no longer piles the names on top of each other. Each has a piece of glass of its own, the small one slides out from under the big one, and they never touch. What was on Home stays there, faintly, until the new page has loaded.",
+  "version": "4.23",
+  "sha256": "26eabe3693bc242dd11a889dd3cea54908499baf80fdf932c6515063f5facc81",
+  "notes": "Searching your library has a new page: a glass box that says what it's for, a round button to leave, and the keyboard is made ready early so it comes up without the wait. Play, skip, shuffle, save, tabs, buttons and rows now tick under your finger, with Normal, Strong and Off in Settings, under Glass and movement. Playlists that aren't yours have a heart that puts them in your library. Songs with a very short name, like 9, keep their title in the middle instead of under the queue button. The bubble behind the first line of the lyrics is whole again, and the play button there is glass too.",
   "history": [
+    {
+      "version": "4.23",
+      "notes": "Searching your library has a new page: a glass box that says what it's for, a round button to leave, and the keyboard is made ready early so it comes up without the wait. Play, skip, shuffle, save, tabs, buttons and rows now tick under your finger, with Normal, Strong and Off in Settings, under Glass and movement. Playlists that aren't yours have a heart that puts them in your library. Songs with a very short name, like 9, keep their title in the middle instead of under the queue button. The bubble behind the first line of the lyrics is whole again, and the play button there is glass too."
+    },
     {
       "version": "4.22",
       "notes": "The side of a turning cover now simply carries on from the cover: what's red at the edge stays red on the side, at the same height, and fades into the next cover from there. Picking Music or Following on Home no longer piles the names on top of each other. Each has a piece of glass of its own, the small one slides out from under the big one, and they never touch. What was on Home stays there, faintly, until the new page has loaded."
@@ -58,10 +62,6 @@
     {
       "version": "4.09",
       "notes": "Name & details has a new look: a rounded cover, glass boxes to type in, and Make private and Delete playlist as glass tiles side by side. A filter with another one inside it, like Podcasts and Following, is now two separate glass drops that light up on their own."
-    },
-    {
-      "version": "4.08",
-      "notes": "Hold any cover, small ones in lists too, and it comes up big. Let go and it drops back, or slide up while you hold to keep it open. Much lighter shadow behind the cover in the player. Videos on Home get round corners and a thin border. A chosen filter with another one inside it keeps its colour."
     }
   ]
 }
