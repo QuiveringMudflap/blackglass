@@ -1,8 +1,12 @@
 {
-  "version": "5.7",
-  "sha256": "63368cef3c13a30deff2622efd348db6f869d5156c17df38abd626a6e9008dcc",
-  "notes": "- Player window on Home: opens the player now. The little bars at the bottom right too.\n- Messages at the top of the screen: you can read all of it now, nothing gets cut off.",
+  "version": "5.8",
+  "sha256": "cc6735f2034cc1ed696eab7b03f0783aabcfe4a3dbcc4950da40628a30d344d7",
+  "notes": "- New theme: Night Drive. Settings > Theme > A different app\n- You never leave the car. Every screen is somewhere else in it\n- Radio is search, tape deck is the player, glovebox is your library, mirror is your best playlist\n- Swipe up on Home to lean in to the radio\n- A new song drives you through a tunnel to a new place: city, coast or desert\n- Loud songs go to the city, quiet ones out of it\n- The car's own keys work, and touching the windscreen gives you high beams\n- Fever Dream is still there. One at a time, after a restart",
   "history": [
+    {
+      "version": "5.8",
+      "notes": "\n- New theme: Night Drive. Settings > Theme > A different app\n- You never leave the car. Every screen is somewhere else in it\n- Radio is search, tape deck is the player, glovebox is your library, mirror is your best playlist\n- Swipe up on Home to lean in to the radio\n- A new song drives you through a tunnel to a new place: city, coast or desert\n- Loud songs go to the city, quiet ones out of it\n- The car's own keys work, and touching the windscreen gives you high beams\n- Fever Dream is still there. One at a time, after a restart"
+    },
     {
       "version": "5.7",
       "notes": "\n- Player window on Home: opens the player now. The little bars at the bottom right too.\n- Messages at the top of the screen: you can read all of it now, nothing gets cut off."
@@ -58,10 +62,6 @@
     {
       "version": "4.25",
       "notes": "\n- Home cleaned up: no Made for you, Jump back in, radio or audiobooks\n- You pick what else Home hides\n- Bigger shortcuts with a spike on every outer side\n- Sort menu in real glass\n- Switch to hide the Mix button\n- Music videos are no longer covered by the cover"
-    },
-    {
-      "version": "4.24",
-      "notes": "\n- New Queue: every cover runs out into its row\n- Shuffle, Repeat and Timer are one piece of glass\n- Sleep timer is a dial you turn\n- The turning cover keeps its glass\n- Fonts: pick one of 21 or add your own file"
     }
   ]
 }
