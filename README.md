@@ -46,6 +46,7 @@ Not made by or affiliated with Spotify.
 **Everywhere else**
 - Lyrics in the mini player
 - Pull the mini player down to skip to the next song
+- Swipe the mini player right to go back to the song before
 - Jelly tab bar
 - Playlist covers and headers cleaned up, nothing left floating over your songs when you scroll
 - Tap the artist on a song with collaborators to pick which artist
