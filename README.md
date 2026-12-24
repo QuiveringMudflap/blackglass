@@ -224,4 +224,4 @@ These are separate projects. BlackGlass isn't affiliated with them.
 
 ## Letters and pictures in Fever Dream
 
-Sedgwick Ave Display (Copyright Google Inc.) and Pirata One (Copyright Rodrigo Fuenzalida) are used as they are, under the [SIL Open Font License 1.1](https://openfontlicense.org). The chrome letters, the eye, the metal and the tags were made for this. The people were made with an image generator: none of them exist.
+Sedgwick Ave Display (Copyright Google Inc.) and Pirata One (Copyright Rodrigo Fuenzalida) are used as they are, under the [SIL Open Font License 1.1](https://openfontlicense.org). The chrome letters, the eye, the metal and the tags were made for this. The small writing in the pictures is set in Pinyon Script, Monsieur La Doulaise, Imperial Script, Playfair Display SC, Shippori Mincho, Share Tech Mono and Dela Gothic One, all under the same license. The people were made with an image generator: none of them exist.
