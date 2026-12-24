@@ -1,8 +1,12 @@
 {
-  "version": "5.0",
-  "sha256": "380b01680a109d750ebd1ce1eb0c9b2a4daeeadea91aa32eb659960aa945f25b",
-  "notes": "- Fever Dream rebuilt from scratch (Settings > Theme)\n- The eye is alive: blinks, looks around, gets sleepy when nothing plays\n- Press the eye: it stretches into a mouth with chrome teeth. That's search now\n- Tap his teeth to get out\n- Home is just five things: eye, crowned mirror, library window, player window, small player\n- The mirror opens Just a few of the best\n- Library: she holds your playlists and the list bends round her arm\n- Player: play is her navel, her hands skip, the chain on her belt is the song (drag it)\n- The heart on her arm is like, the lyrics run down the other one\n- Swipe her sideways to skip, down to close\n- Playlists: she dances to the beat behind the glass, songs bend as you scroll\n- New in Settings: pick where she wears the cover (top, shades, halo)\n- Start button: settings, friends, new playlist, plain Home\n- Three dots on the player: Spotify's own one, for everything else",
+  "version": "5.1",
+  "sha256": "0084835715d49d20fcb20c40ef1c412e484e40bd663d17da4dabb9bf6459507d",
+  "notes": "- Fixed the crash right after opening, while Home was still filling in\n- Fixed the same slip when you hold a heading on Home\n- Fixed a crash in the Queue and one when switching fonts back to Spotify's own",
   "history": [
+    {
+      "version": "5.1",
+      "notes": "\n- Fixed the crash right after opening, while Home was still filling in\n- Fixed the same slip when you hold a heading on Home\n- Fixed a crash in the Queue and one when switching fonts back to Spotify's own"
+    },
     {
       "version": "5.0",
       "notes": "\n- Fever Dream rebuilt from scratch (Settings > Theme)\n- The eye is alive: blinks, looks around, gets sleepy when nothing plays\n- Press the eye: it stretches into a mouth with chrome teeth. That's search now\n- Tap his teeth to get out\n- Home is just five things: eye, crowned mirror, library window, player window, small player\n- The mirror opens Just a few of the best\n- Library: she holds your playlists and the list bends round her arm\n- Player: play is her navel, her hands skip, the chain on her belt is the song (drag it)\n- The heart on her arm is like, the lyrics run down the other one\n- Swipe her sideways to skip, down to close\n- Playlists: she dances to the beat behind the glass, songs bend as you scroll\n- New in Settings: pick where she wears the cover (top, shades, halo)\n- Start button: settings, friends, new playlist, plain Home\n- Three dots on the player: Spotify's own one, for everything else"
@@ -58,10 +62,6 @@
     {
       "version": "4.18",
       "notes": "\n- Sort menu holds still when you pull at it"
-    },
-    {
-      "version": "4.17",
-      "notes": "\n- The player no longer goes empty\n- The Jam page is glass\n- Covers stay clear of the description"
     }
   ]
 }
