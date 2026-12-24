@@ -219,6 +219,8 @@ There's no tracking, no analytics and no BlackGlass server. Your listening minut
 
 - **[SpotC++](https://github.com/SpotCompiled/SpotC-Plus-Plus)** by SpotCompiled. The Spotify build BlackGlass is developed on: SpotC++ 2.6.3, with Spotify 9.0.98. It bundles EeveeSpotify 6.2.2 and Sposify.
 - **[EeveeSpotify](https://github.com/whoeevee/EeveeSpotifyReborn)** by whoeevee. The tweak inside SpotC++ that BlackGlass runs alongside.
+- **[Vitrine](https://github.com/My-Name-Is-Jeff/vitrine)**, another Spotify mod. Its notes say how Spotify's own bar opens the player. No code from it is used.
+- **[KIF](https://github.com/kif-framework/KIF)**, a testing library. BlackGlass's backup way of opening the player makes a tap the way KIF does.
 
 These are separate projects. BlackGlass isn't affiliated with them.
 
