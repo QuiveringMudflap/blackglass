@@ -1,8 +1,12 @@
 {
-  "version": "5.4",
-  "sha256": "aa3eded44f24ad477299653e644366d472206fa53da4c558d1a5b13d39895ba5",
-  "notes": "- New girl in Settings, the menus and the mirror on Home. She blinks too\n- All four girls now look like an old phone took their picture: soft, noisy, with a flash\n- Cyber sigils, chrome emblems, tags and little symbols all around them, and tattoos on them\n- The Library girl is in fisheye, and so is the Library text on her top\n- Grain on everything, also on Spotify's own text and covers\n- Settings starts under her chin, so you see her face first",
+  "version": "5.5",
+  "sha256": "60271cac4f0b0a01e00e3f7cf4163e224928cb80ab35c4ae2c56109e7e84eb3e",
+  "notes": "- Apple's share sheet works again. The new grain was lying on top of it and ate your taps\n- Screen report has its own copy button: hold three fingers, Help, Send screen report to Claude\n- She holds up the playlist's real cover instead of an empty card\n- No more frame around Add, Mix, Edit and Sort",
   "history": [
+    {
+      "version": "5.5",
+      "notes": "\n- Apple's share sheet works again. The new grain was lying on top of it and ate your taps\n- Screen report has its own copy button: hold three fingers, Help, Send screen report to Claude\n- She holds up the playlist's real cover instead of an empty card\n- No more frame around Add, Mix, Edit and Sort"
+    },
     {
       "version": "5.4",
       "notes": "\n- New girl in Settings, the menus and the mirror on Home. She blinks too\n- All four girls now look like an old phone took their picture: soft, noisy, with a flash\n- Cyber sigils, chrome emblems, tags and little symbols all around them, and tattoos on them\n- The Library girl is in fisheye, and so is the Library text on her top\n- Grain on everything, also on Spotify's own text and covers\n- Settings starts under her chin, so you see her face first"
@@ -58,10 +62,6 @@
     {
       "version": "4.22",
       "notes": "\n- The side of the turning cover carries on from the cover\n- Music and Following on Home no longer pile up"
-    },
-    {
-      "version": "4.21",
-      "notes": "\n- The side of the turning cover takes its colours from the edge it touches"
     }
   ]
 }
