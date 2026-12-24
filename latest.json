@@ -1,8 +1,12 @@
 {
-  "version": "4.30",
-  "sha256": "dada7d8bf23b597c5e6a7add1e95aaef61a73915d479fe8dc63c83cea42a1c2a",
-  "notes": "- NEW THEME: Fever Dream, in place of Cyberflora (Settings > A different app)\n- Home is one long scroll through 8 worlds, with your playlists inside each one\n- A giant eye at the top that blinks, looks around and follows your finger\n- The player gets a different world for every song: claws holding the cover, a spider, wings, a skeleton with a beating heart and more\n- Every playlist, Search and your Library have their own world behind them\n- Menus look like old computer windows, and the tab bar has a chrome spine\n- Bug fix: fonts change right away (from 4.29, in case you skipped it)",
+  "version": "5.0",
+  "sha256": "380b01680a109d750ebd1ce1eb0c9b2a4daeeadea91aa32eb659960aa945f25b",
+  "notes": "- Fever Dream rebuilt from scratch (Settings > Theme)\n- The eye is alive: blinks, looks around, gets sleepy when nothing plays\n- Press the eye: it stretches into a mouth with chrome teeth. That's search now\n- Tap his teeth to get out\n- Home is just five things: eye, crowned mirror, library window, player window, small player\n- The mirror opens Just a few of the best\n- Library: she holds your playlists and the list bends round her arm\n- Player: play is her navel, her hands skip, the chain on her belt is the song (drag it)\n- The heart on her arm is like, the lyrics run down the other one\n- Swipe her sideways to skip, down to close\n- Playlists: she dances to the beat behind the glass, songs bend as you scroll\n- New in Settings: pick where she wears the cover (top, shades, halo)\n- Start button: settings, friends, new playlist, plain Home\n- Three dots on the player: Spotify's own one, for everything else",
   "history": [
+    {
+      "version": "5.0",
+      "notes": "\n- Fever Dream rebuilt from scratch (Settings > Theme)\n- The eye is alive: blinks, looks around, gets sleepy when nothing plays\n- Press the eye: it stretches into a mouth with chrome teeth. That's search now\n- Tap his teeth to get out\n- Home is just five things: eye, crowned mirror, library window, player window, small player\n- The mirror opens Just a few of the best\n- Library: she holds your playlists and the list bends round her arm\n- Player: play is her navel, her hands skip, the chain on her belt is the song (drag it)\n- The heart on her arm is like, the lyrics run down the other one\n- Swipe her sideways to skip, down to close\n- Playlists: she dances to the beat behind the glass, songs bend as you scroll\n- New in Settings: pick where she wears the cover (top, shades, halo)\n- Start button: settings, friends, new playlist, plain Home\n- Three dots on the player: Spotify's own one, for everything else"
+    },
     {
       "version": "4.30",
       "notes": "\n- NEW THEME: Fever Dream, in place of Cyberflora (Settings > A different app)\n- Home is one long scroll through 8 worlds, with your playlists inside each one\n- A giant eye at the top that blinks, looks around and follows your finger\n- The player gets a different world for every song: claws holding the cover, a spider, wings, a skeleton with a beating heart and more\n- Every playlist, Search and your Library have their own world behind them\n- Menus look like old computer windows, and the tab bar has a chrome spine\n- Bug fix: fonts change right away (from 4.29, in case you skipped it)"
@@ -58,10 +62,6 @@
     {
       "version": "4.17",
       "notes": "\n- The player no longer goes empty\n- The Jam page is glass\n- Covers stay clear of the description"
-    },
-    {
-      "version": "4.16",
-      "notes": "\n- Pages open right away\n- The big play button is clear glass"
     }
   ]
 }
