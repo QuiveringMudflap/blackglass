@@ -190,7 +190,7 @@ That covers Spotify and BlackGlass too, since they live inside LiveContainer. If
 ## If something looks wrong
 
 1. Go to the screen that looks off.
-2. Hold three fingers on it, open **Help** and tap **Save screen report**.
+2. Hold three fingers on it, open **Help** and tap **Send screen report to Claude**. You can also just copy it or send it as a file.
 3. Open an issue on this repo with the report file and a screenshot.
 
 The report lists the shapes and sizes of what's on screen. It never includes your music, account or listening history.
