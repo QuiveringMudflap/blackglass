@@ -1,8 +1,12 @@
 {
-  "version": "5.6",
-  "sha256": "5d83472af70c693b11120bc6adcccb9f2e977da3dd7addb616ea89d2090974fe",
-  "notes": "- Mirror on Home: always \"just a few of the best\" now, never another playlist.\n- The eye: swipe on Home and it opens as far as you swipe. Go back and it undoes. Let go past halfway and it opens the rest. Tapping still works.\n- The mouth: pull down at the top of the list to shut it, same way.\n- Library: she looks normal again. Only the text is fisheye, and it bulges more while you scroll.\n- Library list: shows all your playlists, not just the first 200.\n- Covers: they keep trying until they load, then stay saved on your phone. Playlists without their own picture get one too.",
+  "version": "5.7",
+  "sha256": "63368cef3c13a30deff2622efd348db6f869d5156c17df38abd626a6e9008dcc",
+  "notes": "- Player window on Home: opens the player now. The little bars at the bottom right too.\n- Messages at the top of the screen: you can read all of it now, nothing gets cut off.",
   "history": [
+    {
+      "version": "5.7",
+      "notes": "\n- Player window on Home: opens the player now. The little bars at the bottom right too.\n- Messages at the top of the screen: you can read all of it now, nothing gets cut off."
+    },
     {
       "version": "5.6",
       "notes": "\n- Mirror on Home: always \"just a few of the best\" now, never another playlist.\n- The eye: swipe on Home and it opens as far as you swipe. Go back and it undoes. Let go past halfway and it opens the rest. Tapping still works.\n- The mouth: pull down at the top of the list to shut it, same way.\n- Library: she looks normal again. Only the text is fisheye, and it bulges more while you scroll.\n- Library list: shows all your playlists, not just the first 200.\n- Covers: they keep trying until they load, then stay saved on your phone. Playlists without their own picture get one too."
@@ -58,10 +62,6 @@
     {
       "version": "4.24",
       "notes": "\n- New Queue: every cover runs out into its row\n- Shuffle, Repeat and Timer are one piece of glass\n- Sleep timer is a dial you turn\n- The turning cover keeps its glass\n- Fonts: pick one of 21 or add your own file"
-    },
-    {
-      "version": "4.23",
-      "notes": "\n- New page for searching your library\n- Haptics: Normal, Strong or Off\n- Heart on playlists that are not yours\n- Short song names stay in the middle\n- Lyrics page: play button in glass"
     }
   ]
 }
