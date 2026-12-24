@@ -1,8 +1,12 @@
 {
-  "version": "5.3",
-  "sha256": "1a9f765ba59ac7344b44a1d4fe3600a278deca0958e34cdf591794e4a9199f93",
-  "notes": "- Playlists and albums have their own girl now. She holds the real cover over her head with its name sprayed on it, and she dances to the beat\n- The disc on her choker is the play button\n- The songs go by on dark glass in front of her, so you can still read them\n- The owner, saves and hours under the name are hidden in this theme, that's where her face is",
+  "version": "5.4",
+  "sha256": "aa3eded44f24ad477299653e644366d472206fa53da4c558d1a5b13d39895ba5",
+  "notes": "- New girl in Settings, the menus and the mirror on Home. She blinks too\n- All four girls now look like an old phone took their picture: soft, noisy, with a flash\n- Cyber sigils, chrome emblems, tags and little symbols all around them, and tattoos on them\n- The Library girl is in fisheye, and so is the Library text on her top\n- Grain on everything, also on Spotify's own text and covers\n- Settings starts under her chin, so you see her face first",
   "history": [
+    {
+      "version": "5.4",
+      "notes": "\n- New girl in Settings, the menus and the mirror on Home. She blinks too\n- All four girls now look like an old phone took their picture: soft, noisy, with a flash\n- Cyber sigils, chrome emblems, tags and little symbols all around them, and tattoos on them\n- The Library girl is in fisheye, and so is the Library text on her top\n- Grain on everything, also on Spotify's own text and covers\n- Settings starts under her chin, so you see her face first"
+    },
     {
       "version": "5.3",
       "notes": "\n- Playlists and albums have their own girl now. She holds the real cover over her head with its name sprayed on it, and she dances to the beat\n- The disc on her choker is the play button\n- The songs go by on dark glass in front of her, so you can still read them\n- The owner, saves and hours under the name are hidden in this theme, that's where her face is"
@@ -58,10 +62,6 @@
     {
       "version": "4.21",
       "notes": "\n- The side of the turning cover takes its colours from the edge it touches"
-    },
-    {
-      "version": "4.20",
-      "notes": "\n- The side of the turning cover is a real fade now"
     }
   ]
 }
