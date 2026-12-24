@@ -227,3 +227,7 @@ These are separate projects. BlackGlass isn't affiliated with them.
 ## Letters and pictures in Fever Dream
 
 Sedgwick Ave Display (Copyright Google Inc.) and Pirata One (Copyright Rodrigo Fuenzalida) are used as they are, under the [SIL Open Font License 1.1](https://openfontlicense.org). The chrome letters, the eye, the metal and the tags were made for this. The small writing in the pictures is set in Pinyon Script, Monsieur La Doulaise, Imperial Script, Playfair Display SC, Shippori Mincho, Share Tech Mono and Dela Gothic One, all under the same license. The people were made with an image generator: none of them exist.
+
+## Letters and pictures in Night Drive
+
+DotGothic16 (Copyright 2020 The DotGothic16 Project Authors) and Tilt Neon (Copyright 2019 The Tilt Project Authors) are in it with fewer characters than the originals, under the [SIL Open Font License 1.1](https://openfontlicense.org). Permanent Marker (Copyright 2010 Font Diner, Inc.) is in it as it is, under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). The writing in the pictures is set in those and in Barlow Condensed, Covered By Your Grace, Nothing You Could Do, Dela Gothic One, Reggae One, Neonderthaw, Rubik Wet Paint, Share Tech Mono and VT323, all under the Open Font License, and in Yellowtail, under the Apache License. The car, the street and everything lying around in there were built and lit in Blender for this. Every shop, sign and brand in it is made up.
