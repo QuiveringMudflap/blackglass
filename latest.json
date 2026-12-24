@@ -1,8 +1,12 @@
 {
-  "version": "5.8",
-  "sha256": "cc6735f2034cc1ed696eab7b03f0783aabcfe4a3dbcc4950da40628a30d344d7",
-  "notes": "- New theme: Night Drive. Settings > Theme > A different app\n- You never leave the car. Every screen is somewhere else in it\n- Radio is search, tape deck is the player, glovebox is your library, mirror is your best playlist\n- Swipe up on Home to lean in to the radio\n- A new song drives you through a tunnel to a new place: city, coast or desert\n- Loud songs go to the city, quiet ones out of it\n- The car's own keys work, and touching the windscreen gives you high beams\n- Fever Dream is still there. One at a time, after a restart",
+  "version": "5.9",
+  "sha256": "564b99c21300133bab2597c620c4d7b18e04a8aa1074b49cdb842e3fefdd0592",
+  "notes": "- Swipe the mini player right: back to the song before\n- Swipe it left: the song starts over, like before\n- Night Drive: your playlists are tapes in a wicker basket on the passenger seat\n- Swipe left on Home to look over at it, swipe right to look back\n- Tap a tape: it goes into the deck and plays\n- Hold a tape: opens its songs\n- Tap the tape in the deck: it comes out and the song pauses. Tap again: it goes back in and plays\n- The tape in the deck is always the playlist you're on\n- The green bars at the bottom right open the player\n- Spotify's own library is in the glovebox above the basket",
   "history": [
+    {
+      "version": "5.9",
+      "notes": "\n- Swipe the mini player right: back to the song before\n- Swipe it left: the song starts over, like before\n- Night Drive: your playlists are tapes in a wicker basket on the passenger seat\n- Swipe left on Home to look over at it, swipe right to look back\n- Tap a tape: it goes into the deck and plays\n- Hold a tape: opens its songs\n- Tap the tape in the deck: it comes out and the song pauses. Tap again: it goes back in and plays\n- The tape in the deck is always the playlist you're on\n- The green bars at the bottom right open the player\n- Spotify's own library is in the glovebox above the basket"
+    },
     {
       "version": "5.8",
       "notes": "\n- New theme: Night Drive. Settings > Theme > A different app\n- You never leave the car. Every screen is somewhere else in it\n- Radio is search, tape deck is the player, glovebox is your library, mirror is your best playlist\n- Swipe up on Home to lean in to the radio\n- A new song drives you through a tunnel to a new place: city, coast or desert\n- Loud songs go to the city, quiet ones out of it\n- The car's own keys work, and touching the windscreen gives you high beams\n- Fever Dream is still there. One at a time, after a restart"
@@ -58,10 +62,6 @@
     {
       "version": "4.26",
       "notes": "\n- Queue: more room on the card of the song that is playing, nothing touches any more\n- Playlists: the shadow behind the cover no longer grows when you pull down\n- Fonts: titles stay in the middle with any font\n- Living background: the glow keeps up with your thumb while you scroll\n- Tab bar: the words under the icons really go away on every iPhone\n- Create menu: one piece of glass from the start\n- Change log: one short line for each change"
-    },
-    {
-      "version": "4.25",
-      "notes": "\n- Home cleaned up: no Made for you, Jump back in, radio or audiobooks\n- You pick what else Home hides\n- Bigger shortcuts with a spike on every outer side\n- Sort menu in real glass\n- Switch to hide the Mix button\n- Music videos are no longer covered by the cover"
     }
   ]
 }
