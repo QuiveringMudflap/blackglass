@@ -221,3 +221,7 @@ There's no tracking, no analytics and no BlackGlass server. Your listening minut
 - **[EeveeSpotify](https://github.com/whoeevee/EeveeSpotifyReborn)** by whoeevee. The tweak inside SpotC++ that BlackGlass runs alongside.
 
 These are separate projects. BlackGlass isn't affiliated with them.
+
+## Letters and pictures in Fever Dream
+
+Sedgwick Ave Display (Copyright Google Inc.) and Pirata One (Copyright Rodrigo Fuenzalida) are used as they are, under the [SIL Open Font License 1.1](https://openfontlicense.org). The chrome letters, the eye, the metal and the tags were made for this. The people were made with an image generator: none of them exist.
