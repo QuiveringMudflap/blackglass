@@ -1,8 +1,12 @@
 {
-  "version": "5.2",
-  "sha256": "8c4c6b7777df3af2829013cd540dd4456950f0540527cafb00b7cbe35e37cf4c",
-  "notes": "- The player is your teal girl now. Play is the stone in her belly button, the arrows are in her fingers\n- The song name hangs on her necklace, the lyrics run down her sleeve, the heart is pinned to the other one\n- The library is your punk girl. Your playlists are taped to the flyer she's holding\n- The padlock on her neck opens your whole library\n- They blink, get sleepy when nothing's playing, and she winks when you press the heart",
+  "version": "5.3",
+  "sha256": "1a9f765ba59ac7344b44a1d4fe3600a278deca0958e34cdf591794e4a9199f93",
+  "notes": "- Playlists and albums have their own girl now. She holds the real cover over her head with its name sprayed on it, and she dances to the beat\n- The disc on her choker is the play button\n- The songs go by on dark glass in front of her, so you can still read them\n- The owner, saves and hours under the name are hidden in this theme, that's where her face is",
   "history": [
+    {
+      "version": "5.3",
+      "notes": "\n- Playlists and albums have their own girl now. She holds the real cover over her head with its name sprayed on it, and she dances to the beat\n- The disc on her choker is the play button\n- The songs go by on dark glass in front of her, so you can still read them\n- The owner, saves and hours under the name are hidden in this theme, that's where her face is"
+    },
     {
       "version": "5.2",
       "notes": "\n- The player is your teal girl now. Play is the stone in her belly button, the arrows are in her fingers\n- The song name hangs on her necklace, the lyrics run down her sleeve, the heart is pinned to the other one\n- The library is your punk girl. Your playlists are taped to the flyer she's holding\n- The padlock on her neck opens your whole library\n- They blink, get sleepy when nothing's playing, and she winks when you press the heart"
@@ -58,10 +62,6 @@
     {
       "version": "4.20",
       "notes": "\n- The side of the turning cover is a real fade now"
-    },
-    {
-      "version": "4.19",
-      "notes": "\n- Top left on Home is always the playlist you played last\n- A Jam no longer touches the mini player\n- Friends without a photo get their initial"
     }
   ]
 }
