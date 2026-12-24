@@ -1,8 +1,12 @@
 {
-  "version": "5.5",
-  "sha256": "60271cac4f0b0a01e00e3f7cf4163e224928cb80ab35c4ae2c56109e7e84eb3e",
-  "notes": "- Apple's share sheet works again. The new grain was lying on top of it and ate your taps\n- Screen report has its own copy button: hold three fingers, Help, Send screen report to Claude\n- She holds up the playlist's real cover instead of an empty card\n- No more frame around Add, Mix, Edit and Sort",
+  "version": "5.6",
+  "sha256": "5d83472af70c693b11120bc6adcccb9f2e977da3dd7addb616ea89d2090974fe",
+  "notes": "- Mirror on Home: always \"just a few of the best\" now, never another playlist.\n- The eye: swipe on Home and it opens as far as you swipe. Go back and it undoes. Let go past halfway and it opens the rest. Tapping still works.\n- The mouth: pull down at the top of the list to shut it, same way.\n- Library: she looks normal again. Only the text is fisheye, and it bulges more while you scroll.\n- Library list: shows all your playlists, not just the first 200.\n- Covers: they keep trying until they load, then stay saved on your phone. Playlists without their own picture get one too.",
   "history": [
+    {
+      "version": "5.6",
+      "notes": "\n- Mirror on Home: always \"just a few of the best\" now, never another playlist.\n- The eye: swipe on Home and it opens as far as you swipe. Go back and it undoes. Let go past halfway and it opens the rest. Tapping still works.\n- The mouth: pull down at the top of the list to shut it, same way.\n- Library: she looks normal again. Only the text is fisheye, and it bulges more while you scroll.\n- Library list: shows all your playlists, not just the first 200.\n- Covers: they keep trying until they load, then stay saved on your phone. Playlists without their own picture get one too."
+    },
     {
       "version": "5.5",
       "notes": "\n- Apple's share sheet works again. The new grain was lying on top of it and ate your taps\n- Screen report has its own copy button: hold three fingers, Help, Send screen report to Claude\n- She holds up the playlist's real cover instead of an empty card\n- No more frame around Add, Mix, Edit and Sort"
@@ -58,10 +62,6 @@
     {
       "version": "4.23",
       "notes": "\n- New page for searching your library\n- Haptics: Normal, Strong or Off\n- Heart on playlists that are not yours\n- Short song names stay in the middle\n- Lyrics page: play button in glass"
-    },
-    {
-      "version": "4.22",
-      "notes": "\n- The side of the turning cover carries on from the cover\n- Music and Following on Home no longer pile up"
     }
   ]
 }
