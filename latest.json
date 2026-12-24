@@ -1,8 +1,12 @@
 {
-  "version": "5.9",
-  "sha256": "564b99c21300133bab2597c620c4d7b18e04a8aa1074b49cdb842e3fefdd0592",
-  "notes": "- Swipe the mini player right: back to the song before\n- Swipe it left: the song starts over, like before\n- Night Drive: your playlists are tapes in a wicker basket on the passenger seat\n- Swipe left on Home to look over at it, swipe right to look back\n- Tap a tape: it goes into the deck and plays\n- Hold a tape: opens its songs\n- Tap the tape in the deck: it comes out and the song pauses. Tap again: it goes back in and plays\n- The tape in the deck is always the playlist you're on\n- The green bars at the bottom right open the player\n- Spotify's own library is in the glovebox above the basket",
+  "version": "6.0",
+  "sha256": "f631bded8162c6ceecf2237e842b06fcdbf9ee2d1ea94bebdc11160237cb9072",
+  "notes": "- Night Drive: every button really pushes in now, clicks, and springs back\n- You feel each click and hear it too. The sound has a switch in Settings, and your phone's silent switch mutes it\n- Play stays pushed in while a song plays. The heart tips over and stays down when you like a song\n- The dash moves when you hit a button, and the lights flicker\n- The ignition key turns when you go Home\n- The two knobs turn: the left one is your volume, the right one is where you are in the song\n- Two more switches work: the heated window dries the rain, and the hazards blink\n- A sharpie font of our own, drawn from scratch: tapes, notes, the mirror and the lists",
   "history": [
+    {
+      "version": "6.0",
+      "notes": "\n- Night Drive: every button really pushes in now, clicks, and springs back\n- You feel each click and hear it too. The sound has a switch in Settings, and your phone's silent switch mutes it\n- Play stays pushed in while a song plays. The heart tips over and stays down when you like a song\n- The dash moves when you hit a button, and the lights flicker\n- The ignition key turns when you go Home\n- The two knobs turn: the left one is your volume, the right one is where you are in the song\n- Two more switches work: the heated window dries the rain, and the hazards blink\n- A sharpie font of our own, drawn from scratch: tapes, notes, the mirror and the lists"
+    },
     {
       "version": "5.9",
       "notes": "\n- Swipe the mini player right: back to the song before\n- Swipe it left: the song starts over, like before\n- Night Drive: your playlists are tapes in a wicker basket on the passenger seat\n- Swipe left on Home to look over at it, swipe right to look back\n- Tap a tape: it goes into the deck and plays\n- Hold a tape: opens its songs\n- Tap the tape in the deck: it comes out and the song pauses. Tap again: it goes back in and plays\n- The tape in the deck is always the playlist you're on\n- The green bars at the bottom right open the player\n- Spotify's own library is in the glovebox above the basket"
@@ -58,10 +62,6 @@
     {
       "version": "4.27",
       "notes": "\n- Shuffle stays on after you restart Spotify, for each playlist you turned it on for\n- New tab bar look: Prism, a ring of rainbow light round the tab you're on (Settings > Tab bar)\n- Nicer search bar on playlists: glass, how many songs there are, and a few covers\n- Home: the big pills no longer fall back to Spotify's old buttons\n- Home: their covers load, and show right away next time\n- Home: no more dark dent under the pills\n- Sleep timer: the numbers no longer sit on top of each other"
-    },
-    {
-      "version": "4.26",
-      "notes": "\n- Queue: more room on the card of the song that is playing, nothing touches any more\n- Playlists: the shadow behind the cover no longer grows when you pull down\n- Fonts: titles stay in the middle with any font\n- Living background: the glow keeps up with your thumb while you scroll\n- Tab bar: the words under the icons really go away on every iPhone\n- Create menu: one piece of glass from the start\n- Change log: one short line for each change"
     }
   ]
 }
