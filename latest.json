@@ -1,8 +1,12 @@
 {
-  "version": "6.2",
-  "sha256": "be834cfe5863e73b4182613680548d6af45a8214e6951d9c1b0a12975402b520",
-  "notes": "- Pull the player down and it moves right away. The little freeze is gone, because the app now stays loaded behind the player instead of being put back when you pull\n- The pages you open most are ready before you tap them, even right after starting the app. Each page needs one normal visit first\n- Search and Library load ahead of time too",
+  "version": "6.3",
+  "sha256": "3c91feb62acc1392a509894706a36477a83ea999302eee6f26056afad5044781",
+  "notes": "- The Song living look is always vivid now. Pale, brown, dark and black and white covers get rich colours too\n- Brown covers turn into a sunset instead of mud, and faded greens turn lime\n- If the cover has two strong colours, you see both\n- Buttons and words in that look are just as vivid",
   "history": [
+    {
+      "version": "6.3",
+      "notes": "\n- The Song living look is always vivid now. Pale, brown, dark and black and white covers get rich colours too\n- Brown covers turn into a sunset instead of mud, and faded greens turn lime\n- If the cover has two strong colours, you see both\n- Buttons and words in that look are just as vivid"
+    },
     {
       "version": "6.2",
       "notes": "\n- Pull the player down and it moves right away. The little freeze is gone, because the app now stays loaded behind the player instead of being put back when you pull\n- The pages you open most are ready before you tap them, even right after starting the app. Each page needs one normal visit first\n- Search and Library load ahead of time too"
@@ -58,10 +62,6 @@
     {
       "version": "4.30",
       "notes": "\n- NEW THEME: Fever Dream, in place of Cyberflora (Settings > A different app)\n- Home is one long scroll through 8 worlds, with your playlists inside each one\n- A giant eye at the top that blinks, looks around and follows your finger\n- The player gets a different world for every song: claws holding the cover, a spider, wings, a skeleton with a beating heart and more\n- Every playlist, Search and your Library have their own world behind them\n- Menus look like old computer windows, and the tab bar has a chrome spine\n- Bug fix: fonts change right away (from 4.29, in case you skipped it)"
-    },
-    {
-      "version": "4.29",
-      "notes": "\n- Fonts switch right away now, on every page, including ones you already had open\n- Switching back to Spotify's own font works everywhere too\n- Settings: anything new wears a NEW label, and so does the page it's on\n- The label goes once you've been there, or after four restarts\n- A small dot on the settings button when there's something new"
     }
   ]
 }
