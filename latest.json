@@ -1,8 +1,12 @@
 {
-  "version": "6.1",
-  "sha256": "1aa3d1713e392c6a45d6b57a741b1b5b46f8dc3d95951a487c694eac61aa37ae",
-  "notes": "- The heart in the player is easier to hit. A tap that lands a bit low, even on the progress bar, still counts as the heart and no longer restarts the song\n- You can drag the progress bar on its two sides right away, without the player sliding down",
+  "version": "6.2",
+  "sha256": "be834cfe5863e73b4182613680548d6af45a8214e6951d9c1b0a12975402b520",
+  "notes": "- Pull the player down and it moves right away. The little freeze is gone, because the app now stays loaded behind the player instead of being put back when you pull\n- The pages you open most are ready before you tap them, even right after starting the app. Each page needs one normal visit first\n- Search and Library load ahead of time too",
   "history": [
+    {
+      "version": "6.2",
+      "notes": "\n- Pull the player down and it moves right away. The little freeze is gone, because the app now stays loaded behind the player instead of being put back when you pull\n- The pages you open most are ready before you tap them, even right after starting the app. Each page needs one normal visit first\n- Search and Library load ahead of time too"
+    },
     {
       "version": "6.1",
       "notes": "\n- The heart in the player is easier to hit. A tap that lands a bit low, even on the progress bar, still counts as the heart and no longer restarts the song\n- You can drag the progress bar on its two sides right away, without the player sliding down"
@@ -58,10 +62,6 @@
     {
       "version": "4.29",
       "notes": "\n- Fonts switch right away now, on every page, including ones you already had open\n- Switching back to Spotify's own font works everywhere too\n- Settings: anything new wears a NEW label, and so does the page it's on\n- The label goes once you've been there, or after four restarts\n- A small dot on the settings button when there's something new"
-    },
-    {
-      "version": "4.28",
-      "notes": "\n- New theme: Cyberflora, in place of Cyber sigil (Settings > A different app)\n- Home is a glowing plant made of dots, with your playlists pointed out on it\n- The player's cover is the heart of a slowly turning flower\n- Its own tab bar, small player, lists and opening\n- Lyrics under the cover, the new Queue and the sleep timer now work in that theme too\n- Tap Home twice for Spotify's own Home"
     }
   ]
 }
