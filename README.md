@@ -35,13 +35,14 @@ Not made by or affiliated with Spotify.
 - Lyrics in the mini player
 - Pull the mini player down to skip to the next song
 - Swipe the mini player right to go back to the song before
+- Tap the little cover in it while you're in a playlist, and the list scrolls to the song that's playing
 - Jelly tab bar
 - Playlist covers and headers cleaned up, nothing left floating over your songs when you scroll
 - Tap the artist on a song with collaborators to pick which artist
 - Hide short videos, no screenshot pop-up, quicker taps
 - Stats, in the tab bar: your plays and minutes, top songs, artists, albums and genres, when you listen, streaks and records, and a page for every song, artist and album. For today, this week, any year or any two dates
 - Add the listening history Spotify sends you (Settings > Stats has the steps) and all of that goes back to the day you joined
-- The graph on it moves with your fingers: slide through the years, pinch down to the hours of one day, hold to read. The rest of the page follows
+- The graph on it moves with your fingers, upright or on its side: slide through the years, pinch down to the hours of one day, hold to read. The rest of the page follows
 - Habits and finds: what kind of listener you are, songs you were obsessed with, songs you forgot, comebacks, this day in other years
 - A streak: a flame with your days in a row, next to the filters on Home. The line round it fills while you listen, and long runs earn records for your wall
 - Smart shuffle: every song has a goodness number in a ring. Listening raises it, skipping early lowers it, and shuffle passes over the low ones. Every thousand adds a ring
