@@ -1,8 +1,12 @@
 {
-  "version": "7.2",
-  "sha256": "a78380ebf9a9b98a7ee3ccd847602307f064825c21f90321b8da44e0918b15ca",
-  "notes": "- Music videos in the player are bigger. The border was cutting the sides off\n- The settings and full screen buttons sit clear of the border",
+  "version": "7.3",
+  "sha256": "afed99139c75c9d97a4b0e54b42b1cc49fbc5d1766322b06aa3c2040270505ca",
+  "notes": "- New: Stats, a button in the tab bar. Top songs, artists and albums, plays and minutes, for today, a week, any year or any two dates\n- Tap any song, artist or album in there for its own page: first play, every play, when you listen, how it ranks\n- When you listen as a 24 hour clock, your busiest weekday, streaks, biggest day, songs you repeated way too much, skips and shuffle\n- Genres, if you say yes to looking them up\n- New to you, skipped the most, and everything played lately\n- Share a picture of your stats\n- Adding your whole Spotify history now has clear steps, remembers when you asked, and tells you when to check your email. One card about it shows up once\n- History you add now counts play by play, with the hour and the day, instead of a total per month\n- The stats card in the player has a button for more on that song\n- Rewind is now called the recap. It's at the bottom of Stats",
   "history": [
+    {
+      "version": "7.3",
+      "notes": "\n- New: Stats, a button in the tab bar. Top songs, artists and albums, plays and minutes, for today, a week, any year or any two dates\n- Tap any song, artist or album in there for its own page: first play, every play, when you listen, how it ranks\n- When you listen as a 24 hour clock, your busiest weekday, streaks, biggest day, songs you repeated way too much, skips and shuffle\n- Genres, if you say yes to looking them up\n- New to you, skipped the most, and everything played lately\n- Share a picture of your stats\n- Adding your whole Spotify history now has clear steps, remembers when you asked, and tells you when to check your email. One card about it shows up once\n- History you add now counts play by play, with the hour and the day, instead of a total per month\n- The stats card in the player has a button for more on that song\n- Rewind is now called the recap. It's at the bottom of Stats"
+    },
     {
       "version": "7.2",
       "notes": "\n- Music videos in the player are bigger. The border was cutting the sides off\n- The settings and full screen buttons sit clear of the border"
@@ -58,10 +62,6 @@
     {
       "version": "5.9",
       "notes": "\n- Swipe the mini player right: back to the song before\n- Swipe it left: the song starts over, like before\n- Night Drive: your playlists are tapes in a wicker basket on the passenger seat\n- Swipe left on Home to look over at it, swipe right to look back\n- Tap a tape: it goes into the deck and plays\n- Hold a tape: opens its songs\n- Tap the tape in the deck: it comes out and the song pauses. Tap again: it goes back in and plays\n- The tape in the deck is always the playlist you're on\n- The green bars at the bottom right open the player\n- Spotify's own library is in the glovebox above the basket"
-    },
-    {
-      "version": "5.8",
-      "notes": "\n- New theme: Night Drive. Settings > Theme > A different app\n- You never leave the car. Every screen is somewhere else in it\n- Radio is search, tape deck is the player, glovebox is your library, mirror is your best playlist\n- Swipe up on Home to lean in to the radio\n- A new song drives you through a tunnel to a new place: city, coast or desert\n- Loud songs go to the city, quiet ones out of it\n- The car's own keys work, and touching the windscreen gives you high beams\n- Fever Dream is still there. One at a time, after a restart"
     }
   ]
 }
