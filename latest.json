@@ -1,8 +1,12 @@
 {
-  "version": "8.5",
-  "sha256": "874b2f73ed0ddd6ab74b3cad42846dd1b82cde8a3cadd9cd2f72c699afabaf5c",
-  "notes": "- The streak stays clear of the filters. When Following slides in, the filters now stop at the streak instead of going right through it.\n- No more ghost page behind the big pills. After picking Music or another filter, the page you came from could stay faintly visible behind them for four seconds.\n- The big pills sit in the middle. The space between your friends' names and the pills is now the same as between the pills and the small player.",
+  "version": "8.6",
+  "sha256": "43eeca625219e05218fdeb06a9ee8ce97cc28585bdbddbdac1afd703a74f74cf",
+  "notes": "- Quick open: Home shows right away, the way you left it, while Spotify wakes up behind it. Works from the second start on.\n- Tap early: a pill you tap before Spotify is ready lights up and opens as soon as it can.\n- Song menu in colour: every action has its own colour behind the icon, so you find it without reading.\n- Song menu in groups: share and save, remove, queue, jam and radio, album and artist each sit together on one calm card.\n- Movie start is skipped while Quick open is on. Turn Quick open off in Settings to get it back.",
   "history": [
+    {
+      "version": "8.6",
+      "notes": "\n- Quick open: Home shows right away, the way you left it, while Spotify wakes up behind it. Works from the second start on.\n- Tap early: a pill you tap before Spotify is ready lights up and opens as soon as it can.\n- Song menu in colour: every action has its own colour behind the icon, so you find it without reading.\n- Song menu in groups: share and save, remove, queue, jam and radio, album and artist each sit together on one calm card.\n- Movie start is skipped while Quick open is on. Turn Quick open off in Settings to get it back."
+    },
     {
       "version": "8.5",
       "notes": "\n- The streak stays clear of the filters. When Following slides in, the filters now stop at the streak instead of going right through it.\n- No more ghost page behind the big pills. After picking Music or another filter, the page you came from could stay faintly visible behind them for four seconds.\n- The big pills sit in the middle. The space between your friends' names and the pills is now the same as between the pills and the small player."
@@ -58,10 +62,6 @@
     {
       "version": "7.2",
       "notes": "\n- Music videos in the player are bigger. The border was cutting the sides off\n- The settings and full screen buttons sit clear of the border"
-    },
-    {
-      "version": "7.1",
-      "notes": "\n- Your finger moves the living background now, not just its colour\n- Drag and the colours near your finger get pulled along. The whole background keeps drifting that way for a few seconds\n- Swipe fast and it flows faster for a moment, then calms down\n- Hold still and the colours part and slowly turn around your finger\n- It looks the same behind the glass chips and bars"
     }
   ]
 }

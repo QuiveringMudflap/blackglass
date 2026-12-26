@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "8.6",
+   "d": "2026-12-26",
+   "t": "Your Home pills show the moment Spotify opens, and the song menu has colours and groups instead of twelve identical buttons.",
+   "n": "- Quick open: Home shows right away, the way you left it, while Spotify wakes up behind it. Works from the second start on.\n- Tap early: a pill you tap before Spotify is ready lights up and opens as soon as it can.\n- Song menu in colour: every action has its own colour behind the icon, so you find it without reading.\n- Song menu in groups: share and save, remove, queue, jam and radio, album and artist each sit together on one calm card.\n- Movie start is skipped while Quick open is on. Turn Quick open off in Settings to get it back."
+  },
+  {
    "v": "8.5",
    "d": "2026-12-26",
    "t": "The streak no longer covers a filter on Home, the old page no longer shines through behind the big pills, and the pills sit exactly in the middle.",
