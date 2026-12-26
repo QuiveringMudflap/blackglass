@@ -1,8 +1,12 @@
 {
-  "version": "7.9",
-  "sha256": "ee44c56045f573f2a2cf00251872337b93f0221714b511a0387e29396517883e",
-  "notes": "- The graph in Stats slides smoother\n- Holding a bar to read it no longer changes the time you picked\n- After adding your Spotify history the streak ring comes right back, and a record you earned with it waits till you've read what was added",
+  "version": "8.0",
+  "sha256": "574d8443418cd45d73dd4c907896d99e16a8b8591ed2e25318c452318d808b95",
+  "notes": "- Fixed: filter chips could get stuck tiny, like in your Library\n- Streak sits next to the Home chips now. Your picture is clean again\n- Streak rewards are gone. The wall stays, and everybody gets two days off a month\n- Goodness rings: more colours as the number goes up, and a second ring from 1,000\n- Skip faster, lose more goodness: five levels within 10 seconds. The skip button counts too now\n- Sort by goodness: a song that's in the playlist more than once shows only once\n- Gone: the lonely little queue icon next to the song title\n- Gone: goodness and plays on your own profile in Spotify's settings",
   "history": [
+    {
+      "version": "8.0",
+      "notes": "\n- Fixed: filter chips could get stuck tiny, like in your Library\n- Streak sits next to the Home chips now. Your picture is clean again\n- Streak rewards are gone. The wall stays, and everybody gets two days off a month\n- Goodness rings: more colours as the number goes up, and a second ring from 1,000\n- Skip faster, lose more goodness: five levels within 10 seconds. The skip button counts too now\n- Sort by goodness: a song that's in the playlist more than once shows only once\n- Gone: the lonely little queue icon next to the song title\n- Gone: goodness and plays on your own profile in Spotify's settings"
+    },
     {
       "version": "7.9",
       "notes": "\n- The graph in Stats slides smoother\n- Holding a bar to read it no longer changes the time you picked\n- After adding your Spotify history the streak ring comes right back, and a record you earned with it waits till you've read what was added"
@@ -58,10 +62,6 @@
     {
       "version": "6.6",
       "notes": "\n- The video button in the player stays put now, just left of share. It used to vanish a moment after it came\n- While a video plays it turns into a music note, to go back to the song\n- Songs without a video don't get the button"
-    },
-    {
-      "version": "6.5",
-      "notes": "\n- Music videos in the player get a border: round corners and a thin edge of light, as wide as the cards under them\n- The video is a touch smaller for it, so nothing but the corners is cut off\n- Full screen stays full screen, without the border"
     }
   ]
 }
