@@ -1,8 +1,12 @@
 {
-  "version": "7.5",
-  "sha256": "384253e8f2c95440adb5afb50e051208a327fd7eb848f2f14edccc8bddb9afcd",
-  "notes": "- Home button: goes to Home again, not back to Stats. Search and Library too\n- Your history: every play sits at the hour it was where you were, also when you were travelling\n- Already added your Spotify history? Add it once more to get those hours right. Nothing counts double\n- It also keeps the country, the phone or computer, and how each song started and ended, for new stats that come next\n- Flying west no longer breaks your days in a row",
+  "version": "7.6",
+  "sha256": "7eaa7ae3c799aa4dec955bbef2c0b9a6ef07c7cb6ccfb479dc19a17886fa7871",
+  "notes": "- The big graph in Stats moves now: slide it to go back in time, all the way to your first song\n- Pinch to zoom: years fall apart into months, weeks, days, down to the hours of one day\n- Hold a bar and slide to read every one of them, with who you played the most right then\n- Tap a bar to pick it, tap it again to go inside it\n- The whole page follows: slide to last summer and you get last summer's top songs and artists\n- The arrows on it open it across the whole screen, for a phone on its side, with all your years in a strip to grab\n- The clock and the weekdays can be touched too",
   "history": [
+    {
+      "version": "7.6",
+      "notes": "\n- The big graph in Stats moves now: slide it to go back in time, all the way to your first song\n- Pinch to zoom: years fall apart into months, weeks, days, down to the hours of one day\n- Hold a bar and slide to read every one of them, with who you played the most right then\n- Tap a bar to pick it, tap it again to go inside it\n- The whole page follows: slide to last summer and you get last summer's top songs and artists\n- The arrows on it open it across the whole screen, for a phone on its side, with all your years in a strip to grab\n- The clock and the weekdays can be touched too"
+    },
     {
       "version": "7.5",
       "notes": "\n- Home button: goes to Home again, not back to Stats. Search and Library too\n- Your history: every play sits at the hour it was where you were, also when you were travelling\n- Already added your Spotify history? Add it once more to get those hours right. Nothing counts double\n- It also keeps the country, the phone or computer, and how each song started and ended, for new stats that come next\n- Flying west no longer breaks your days in a row"
@@ -58,10 +62,6 @@
     {
       "version": "6.2",
       "notes": "\n- Pull the player down and it moves right away. The little freeze is gone, because the app now stays loaded behind the player instead of being put back when you pull\n- The pages you open most are ready before you tap them, even right after starting the app. Each page needs one normal visit first\n- Search and Library load ahead of time too"
-    },
-    {
-      "version": "6.1",
-      "notes": "\n- The heart in the player is easier to hit. A tap that lands a bit low, even on the progress bar, still counts as the heart and no longer restarts the song\n- You can drag the progress bar on its two sides right away, without the player sliding down"
     }
   ]
 }
