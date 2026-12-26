@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "8.7",
+   "d": "2026-12-26",
+   "t": "The song menu has real 3D icons now, in three looks you can switch between.",
+   "n": "- New song menu icons: a paper plane, a ghost, a bin, a disco ball, a radio, a record and more, each modelled in 3D.\n- Three looks: candy, glass and chrome. Pick one in Settings at \"Song menu icons\". Flat brings the old ones back.\n- One card again: Go to album and Go to artists no longer have a gap between them.\n- Straight line: the Jam icon stands right under the others.\n- Reset goodness no longer has its top cut off when the menu opens."
+  },
+  {
    "v": "8.6",
    "d": "2026-12-26",
    "t": "Your Home pills show the moment Spotify opens, and the song menu has colours and groups instead of twelve identical buttons.",
