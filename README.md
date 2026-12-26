@@ -19,6 +19,8 @@ Not made by or affiliated with Spotify.
 - Optional: every page takes its colours from the song that's playing
 - Glass squircle pills on Home, glass "new release" banners, grainy gradients on the Search category squares
 - Soft shadows under titles and covers, squircle covers everywhere
+- Your own font for the whole app, or a different one for titles, names and small text
+- Home shortcuts that fill the first screen, plain or with spikes
 
 **Player**
 - Wallpaper made from the cover art, several styles to pick from
@@ -42,7 +44,8 @@ Not made by or affiliated with Spotify.
 - The graph on it moves with your fingers: slide through the years, pinch down to the hours of one day, hold to read. The rest of the page follows
 - Habits and finds: what kind of listener you are, songs you were obsessed with, songs you forgot, comebacks, this day in other years
 - A streak: a flame with your days in a row, next to the filters on Home. The line round it fills while you listen, and long runs earn records for your wall
-- Smart shuffle: every song has a goodness number in a ring. Listening raises it, skipping early lowers it, and shuffle passes over the low ones
+- Smart shuffle: every song has a goodness number in a ring. Listening raises it, skipping early lowers it, and shuffle passes over the low ones. Every thousand adds a ring
+- What changed: every update explained in Settings, with a TLDR button
 
 Everything can be switched on and off in BlackGlass settings.
 
@@ -208,6 +211,8 @@ There's no tracking, no analytics and no BlackGlass server. Your listening minut
 ---
 
 ## Credits
+
+BlackGlass is by **[@quiveringmudflap](https://www.instagram.com/quiveringmudflap/)** on Instagram.
 
 - **[SpotC++](https://github.com/SpotCompiled/SpotC-Plus-Plus)** by SpotCompiled. The Spotify build BlackGlass is developed on: SpotC++ 2.6.3, with Spotify 9.0.98. It bundles EeveeSpotify 6.2.2 and Sposify.
 - **[EeveeSpotify](https://github.com/whoeevee/EeveeSpotifyReborn)** by whoeevee. The tweak inside SpotC++ that BlackGlass runs alongside.
