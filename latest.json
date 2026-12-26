@@ -1,8 +1,12 @@
 {
-  "version": "8.2",
-  "sha256": "971152ac11d51c44e4e05488c5db25c40868fe07fb1952f06bc1d1105d65e28e",
-  "notes": "- Stats: pick a year and there's a new line, Wrapped's way: that year's minutes counted the way Spotify Wrapped does it\n- Why the two were different: Wrapped stops on 15 November and leaves out everything under 30 seconds. The year above it runs to 31 December and has it all\n- Podcasts are in Wrapped's minutes too. Add your Spotify history once more and they're counted in that line",
+  "version": "8.3",
+  "sha256": "d12a112879bf4535585cc03e3a2ee6a0e08801d2d6e0d6711d5f9ad8d6e9b343",
+  "notes": "- What changed page. Settings > Updates > What changed has every update with everything that was in it, and a TLDR button on each one.\n- Songs no longer queue themselves. Smart shuffle was putting songs far over 100 back in the queue. That's now a switch in Settings, off by default.\n- Settings look like before. The bright glass bubbles are gone, and the close button is a plain cross again.\n- Three rings and up. Every thousand goodness adds a ring: two from 1,000, three from 2,000, four from 3,000. The ones inside stay full.\n- Plays on albums. Album pages should show the plays and your own plays on every song again. The goodness ring only shows for songs you've played.\n- Glass on the side of the cover. The glimmer now runs over the edge too when the cover turns, at any thickness.\n- Big shortcuts without spikes. A new switch puts big Home shortcuts in the middle of the first screen and hides the rest until you scroll.\n- The streak no longer lies on top of the Home filters. They stay still while it sits next to them.\n- A different font for each kind of text. Titles, names and small text can each have their own. Off by default, and you can pick all three.\n- A Stats icon for every icon set, a rising line, so it no longer looks like Library.\n- All the player backgrounds. Four of them were missing from the ones that come by on their own.\n- Your covers in the tutorials. They show the albums you play the most.\n- No short videos in Search, not even for a second.\n- The song credits page is no longer cut off at the bottom.\n- Less stutter. A font file was being opened over and over while you scrolled.",
   "history": [
+    {
+      "version": "8.3",
+      "notes": "\n- What changed page. Settings > Updates > What changed has every update with everything that was in it, and a TLDR button on each one.\n- Songs no longer queue themselves. Smart shuffle was putting songs far over 100 back in the queue. That's now a switch in Settings, off by default.\n- Settings look like before. The bright glass bubbles are gone, and the close button is a plain cross again.\n- Three rings and up. Every thousand goodness adds a ring: two from 1,000, three from 2,000, four from 3,000. The ones inside stay full.\n- Plays on albums. Album pages should show the plays and your own plays on every song again. The goodness ring only shows for songs you've played.\n- Glass on the side of the cover. The glimmer now runs over the edge too when the cover turns, at any thickness.\n- Big shortcuts without spikes. A new switch puts big Home shortcuts in the middle of the first screen and hides the rest until you scroll.\n- The streak no longer lies on top of the Home filters. They stay still while it sits next to them.\n- A different font for each kind of text. Titles, names and small text can each have their own. Off by default, and you can pick all three.\n- A Stats icon for every icon set, a rising line, so it no longer looks like Library.\n- All the player backgrounds. Four of them were missing from the ones that come by on their own.\n- Your covers in the tutorials. They show the albums you play the most.\n- No short videos in Search, not even for a second.\n- The song credits page is no longer cut off at the bottom.\n- Less stutter. A font file was being opened over and over while you scrolled."
+    },
     {
       "version": "8.2",
       "notes": "\n- Stats: pick a year and there's a new line, Wrapped's way: that year's minutes counted the way Spotify Wrapped does it\n- Why the two were different: Wrapped stops on 15 November and leaves out everything under 30 seconds. The year above it runs to 31 December and has it all\n- Podcasts are in Wrapped's minutes too. Add your Spotify history once more and they're counted in that line"
@@ -58,10 +62,6 @@
     {
       "version": "6.9",
       "notes": "\n- Video, share and queue are exactly as tall now, with their tops and bottoms on one line\n- Their lines are equally thick too"
-    },
-    {
-      "version": "6.8",
-      "notes": "\n- The video button matches share and queue now: same thin lines, same size, same spacing\n- The music note that takes you back to the song is drawn the same way"
     }
   ]
 }
