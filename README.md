@@ -53,6 +53,9 @@ Not made by or affiliated with Spotify.
 - Hide short videos, no screenshot pop-up, quicker taps
 - Stats, in the tab bar: your plays and minutes, top songs, artists, albums and genres, when you listen, streaks and records, and a page for every song, artist and album. For today, this week, any year or any two dates
 - Add the listening history Spotify sends you (Settings > Stats has the steps) and all of that goes back to the day you joined
+- The graph on it moves with your fingers: slide through the years, pinch down to the hours of one day, hold to read. The rest of the page follows
+- Habits and finds: what kind of listener you are, songs you were obsessed with, songs you forgot, comebacks, this day in other years
+- A streak: a ring round your picture on Home that fills while you listen, and a wall of records you earn with days in a row. Every record plays the songs you loved in that time
 
 Everything can be switched on and off in BlackGlass settings.
 
