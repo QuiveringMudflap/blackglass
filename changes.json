@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "8.4",
+   "d": "2026-12-26",
+   "t": "Tap the little cover to find the playing song in a playlist, the big graph works upright, all goodness rings are one colour, and a few ugly boxes are gone.",
+   "n": "- Find the song in your playlist. While you're in a playlist, tap the little cover in the mini player and the list scrolls to the song that's playing, even with thousands of songs. Tap again or touch the list to stop it. Anywhere else that tap still opens the player.\n- The big graph works upright. No more turning your phone, but you still can. It follows your fingers faster, pinching goes further, and a hard flick moves more than one day.\n- One colour for the goodness rings. The inner rings no longer get a colour of their own.\n- Songs taken off Spotify. Playing one from Stats now tells you it's gone and offers another upload if there is one.\n- The Song Unavailable box should be glass every time. The second time it could stay the plain box.\n- No black box when you hold a message in the side menu.\n- The big play button on playlists has a glass edge again."
+  },
+  {
    "v": "8.3",
    "d": "2026-12-26",
    "t": "Every update's notes with a TLDR button, songs no longer queue themselves, bigger centred Home shortcuts, a font per kind of text, and settings back to how they looked before.",
