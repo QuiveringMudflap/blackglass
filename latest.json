@@ -1,8 +1,12 @@
 {
-  "version": "6.4",
-  "sha256": "c2ff161b8f45f04f3d08efcc4aa92ccf741813a25550fa440a48dd665ad09349",
-  "notes": "- The glow under your finger is smooth behind glass too. Behind the chips it was only redrawn 5 times a second, now it keeps up with the rest\n- That goes for all the glass over the living background, not just the playlist chips",
+  "version": "6.5",
+  "sha256": "b7086fb5d68ebc27b0287d6486de21262ffadeeb30f8a4f446768254d92089e1",
+  "notes": "- Music videos in the player get a border: round corners and a thin edge of light, as wide as the cards under them\n- The video is a touch smaller for it, so nothing but the corners is cut off\n- Full screen stays full screen, without the border",
   "history": [
+    {
+      "version": "6.5",
+      "notes": "\n- Music videos in the player get a border: round corners and a thin edge of light, as wide as the cards under them\n- The video is a touch smaller for it, so nothing but the corners is cut off\n- Full screen stays full screen, without the border"
+    },
     {
       "version": "6.4",
       "notes": "\n- The glow under your finger is smooth behind glass too. Behind the chips it was only redrawn 5 times a second, now it keeps up with the rest\n- That goes for all the glass over the living background, not just the playlist chips"
@@ -58,10 +62,6 @@
     {
       "version": "5.1",
       "notes": "\n- Fixed the crash right after opening, while Home was still filling in\n- Fixed the same slip when you hold a heading on Home\n- Fixed a crash in the Queue and one when switching fonts back to Spotify's own"
-    },
-    {
-      "version": "5.0",
-      "notes": "\n- Fever Dream rebuilt from scratch (Settings > Theme)\n- The eye is alive: blinks, looks around, gets sleepy when nothing plays\n- Press the eye: it stretches into a mouth with chrome teeth. That's search now\n- Tap his teeth to get out\n- Home is just five things: eye, crowned mirror, library window, player window, small player\n- The mirror opens Just a few of the best\n- Library: she holds your playlists and the list bends round her arm\n- Player: play is her navel, her hands skip, the chain on her belt is the song (drag it)\n- The heart on her arm is like, the lyrics run down the other one\n- Swipe her sideways to skip, down to close\n- Playlists: she dances to the beat behind the glass, songs bend as you scroll\n- New in Settings: pick where she wears the cover (top, shades, halo)\n- Start button: settings, friends, new playlist, plain Home\n- Three dots on the player: Spotify's own one, for everything else"
     }
   ]
 }
