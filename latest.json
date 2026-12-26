@@ -1,8 +1,12 @@
 {
-  "version": "6.5",
-  "sha256": "b7086fb5d68ebc27b0287d6486de21262ffadeeb30f8a4f446768254d92089e1",
-  "notes": "- Music videos in the player get a border: round corners and a thin edge of light, as wide as the cards under them\n- The video is a touch smaller for it, so nothing but the corners is cut off\n- Full screen stays full screen, without the border",
+  "version": "6.6",
+  "sha256": "1f7905a2a93d24ce10ac7c5253a4ede8701227231973e777317df866713f0df8",
+  "notes": "- The video button in the player stays put now, just left of share. It used to vanish a moment after it came\n- While a video plays it turns into a music note, to go back to the song\n- Songs without a video don't get the button",
   "history": [
+    {
+      "version": "6.6",
+      "notes": "\n- The video button in the player stays put now, just left of share. It used to vanish a moment after it came\n- While a video plays it turns into a music note, to go back to the song\n- Songs without a video don't get the button"
+    },
     {
       "version": "6.5",
       "notes": "\n- Music videos in the player get a border: round corners and a thin edge of light, as wide as the cards under them\n- The video is a touch smaller for it, so nothing but the corners is cut off\n- Full screen stays full screen, without the border"
@@ -58,10 +62,6 @@
     {
       "version": "5.2",
       "notes": "\n- The player is your teal girl now. Play is the stone in her belly button, the arrows are in her fingers\n- The song name hangs on her necklace, the lyrics run down her sleeve, the heart is pinned to the other one\n- The library is your punk girl. Your playlists are taped to the flyer she's holding\n- The padlock on her neck opens your whole library\n- They blink, get sleepy when nothing's playing, and she winks when you press the heart"
-    },
-    {
-      "version": "5.1",
-      "notes": "\n- Fixed the crash right after opening, while Home was still filling in\n- Fixed the same slip when you hold a heading on Home\n- Fixed a crash in the Queue and one when switching fonts back to Spotify's own"
     }
   ]
 }
