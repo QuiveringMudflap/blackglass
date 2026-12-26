@@ -1,8 +1,12 @@
 {
-  "version": "7.8",
-  "sha256": "f9c20d6fcc4f20a556572e1bdda5d19452c7d54d9fb331c94cd3259064160e50",
-  "notes": "- Your streak: a ring round your picture on Home that fills up while you listen, with your days in a row under it. Tap the number for its page\n- One song a day keeps it alive, and two days off a month are forgiven\n- The wall: 7, 30, 100, 365, 730 and 1,000 days in a row each earn a record. Tap one and it plays the songs you loved in those days\n- More records for other things: 50,000 plays, one song a hundred times in a week, music in five countries\n- Eight rings to unlock, the longer the streak the better the ring\n- More days off the longer you last: three a month from 100 days, four from a year\n- Pop-ups inside the app: when you earn a record, use a day off, or are about to lose it all\n- Settings > Stats has the switches",
+  "version": "7.9",
+  "sha256": "ee44c56045f573f2a2cf00251872337b93f0221714b511a0387e29396517883e",
+  "notes": "- The graph in Stats slides smoother\n- Holding a bar to read it no longer changes the time you picked\n- After adding your Spotify history the streak ring comes right back, and a record you earned with it waits till you've read what was added",
   "history": [
+    {
+      "version": "7.9",
+      "notes": "\n- The graph in Stats slides smoother\n- Holding a bar to read it no longer changes the time you picked\n- After adding your Spotify history the streak ring comes right back, and a record you earned with it waits till you've read what was added"
+    },
     {
       "version": "7.8",
       "notes": "\n- Your streak: a ring round your picture on Home that fills up while you listen, with your days in a row under it. Tap the number for its page\n- One song a day keeps it alive, and two days off a month are forgiven\n- The wall: 7, 30, 100, 365, 730 and 1,000 days in a row each earn a record. Tap one and it plays the songs you loved in those days\n- More records for other things: 50,000 plays, one song a hundred times in a week, music in five countries\n- Eight rings to unlock, the longer the streak the better the ring\n- More days off the longer you last: three a month from 100 days, four from a year\n- Pop-ups inside the app: when you earn a record, use a day off, or are about to lose it all\n- Settings > Stats has the switches"
@@ -58,10 +62,6 @@
     {
       "version": "6.5",
       "notes": "\n- Music videos in the player get a border: round corners and a thin edge of light, as wide as the cards under them\n- The video is a touch smaller for it, so nothing but the corners is cut off\n- Full screen stays full screen, without the border"
-    },
-    {
-      "version": "6.4",
-      "notes": "\n- The glow under your finger is smooth behind glass too. Behind the chips it was only redrawn 5 times a second, now it keeps up with the rest\n- That goes for all the glass over the living background, not just the playlist chips"
     }
   ]
 }
