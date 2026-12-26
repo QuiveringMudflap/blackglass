@@ -51,7 +51,8 @@ Not made by or affiliated with Spotify.
 - Playlist covers and headers cleaned up, nothing left floating over your songs when you scroll
 - Tap the artist on a song with collaborators to pick which artist
 - Hide short videos, no screenshot pop-up, quicker taps
-- Rewind: counts your listening minutes on the phone
+- Stats, in the tab bar: your plays and minutes, top songs, artists, albums and genres, when you listen, streaks and records, and a page for every song, artist and album. For today, this week, any year or any two dates
+- Add the listening history Spotify sends you (Settings > Stats has the steps) and all of that goes back to the day you joined
 
 Everything can be switched on and off in BlackGlass settings.
 
