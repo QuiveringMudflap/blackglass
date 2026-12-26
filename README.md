@@ -55,7 +55,8 @@ Not made by or affiliated with Spotify.
 - Add the listening history Spotify sends you (Settings > Stats has the steps) and all of that goes back to the day you joined
 - The graph on it moves with your fingers: slide through the years, pinch down to the hours of one day, hold to read. The rest of the page follows
 - Habits and finds: what kind of listener you are, songs you were obsessed with, songs you forgot, comebacks, this day in other years
-- A streak: a ring round your picture on Home that fills while you listen, and a wall of records you earn with days in a row. Every record plays the songs you loved in that time
+- A streak: a flame with your days in a row, next to the filters on Home. The line round it fills while you listen, and long runs earn records for your wall
+- Smart shuffle: every song has a goodness number in a ring. Listening raises it, skipping early lowers it, and shuffle passes over the low ones
 
 Everything can be switched on and off in BlackGlass settings.
 
