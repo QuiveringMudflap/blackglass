@@ -1,8 +1,12 @@
 {
-  "version": "7.7",
-  "sha256": "14b4579f0ec8ebbf8b057e30a6f17a98fbfc8d5e62ef84c0b1edd03cd35093ab",
-  "notes": "- Stats has four tabs now: Top, When, Habits and Finds\n- Top: who was your number one, month by month\n- When: every single day as a field of squares (tap one to go there), best day of the month, month and year, when music goes on and off, your longest sitting\n- Habits: what kind of listener you are, how songs come on and how they end, where in the world and on what device\n- Finds: this day in other years, songs you were obsessed with, songs you forgot about (with a button to play them all), songs that came back from the dead, songs that come in pairs, one song wonders, your 1,000th and 50,000th play\n- A button that takes you to a random day from your past\n- Most of this gets good once your Spotify history is in: Stats, all the way down, Add my Spotify history",
+  "version": "7.8",
+  "sha256": "f9c20d6fcc4f20a556572e1bdda5d19452c7d54d9fb331c94cd3259064160e50",
+  "notes": "- Your streak: a ring round your picture on Home that fills up while you listen, with your days in a row under it. Tap the number for its page\n- One song a day keeps it alive, and two days off a month are forgiven\n- The wall: 7, 30, 100, 365, 730 and 1,000 days in a row each earn a record. Tap one and it plays the songs you loved in those days\n- More records for other things: 50,000 plays, one song a hundred times in a week, music in five countries\n- Eight rings to unlock, the longer the streak the better the ring\n- More days off the longer you last: three a month from 100 days, four from a year\n- Pop-ups inside the app: when you earn a record, use a day off, or are about to lose it all\n- Settings > Stats has the switches",
   "history": [
+    {
+      "version": "7.8",
+      "notes": "\n- Your streak: a ring round your picture on Home that fills up while you listen, with your days in a row under it. Tap the number for its page\n- One song a day keeps it alive, and two days off a month are forgiven\n- The wall: 7, 30, 100, 365, 730 and 1,000 days in a row each earn a record. Tap one and it plays the songs you loved in those days\n- More records for other things: 50,000 plays, one song a hundred times in a week, music in five countries\n- Eight rings to unlock, the longer the streak the better the ring\n- More days off the longer you last: three a month from 100 days, four from a year\n- Pop-ups inside the app: when you earn a record, use a day off, or are about to lose it all\n- Settings > Stats has the switches"
+    },
     {
       "version": "7.7",
       "notes": "\n- Stats has four tabs now: Top, When, Habits and Finds\n- Top: who was your number one, month by month\n- When: every single day as a field of squares (tap one to go there), best day of the month, month and year, when music goes on and off, your longest sitting\n- Habits: what kind of listener you are, how songs come on and how they end, where in the world and on what device\n- Finds: this day in other years, songs you were obsessed with, songs you forgot about (with a button to play them all), songs that came back from the dead, songs that come in pairs, one song wonders, your 1,000th and 50,000th play\n- A button that takes you to a random day from your past\n- Most of this gets good once your Spotify history is in: Stats, all the way down, Add my Spotify history"
@@ -58,10 +62,6 @@
     {
       "version": "6.4",
       "notes": "\n- The glow under your finger is smooth behind glass too. Behind the chips it was only redrawn 5 times a second, now it keeps up with the rest\n- That goes for all the glass over the living background, not just the playlist chips"
-    },
-    {
-      "version": "6.3",
-      "notes": "\n- The Song living look is always vivid now. Pale, brown, dark and black and white covers get rich colours too\n- Brown covers turn into a sunset instead of mud, and faded greens turn lime\n- If the cover has two strong colours, you see both\n- Buttons and words in that look are just as vivid"
     }
   ]
 }
