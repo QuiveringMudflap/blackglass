@@ -1,8 +1,12 @@
 {
-  "version": "6.6",
-  "sha256": "1f7905a2a93d24ce10ac7c5253a4ede8701227231973e777317df866713f0df8",
-  "notes": "- The video button in the player stays put now, just left of share. It used to vanish a moment after it came\n- While a video plays it turns into a music note, to go back to the song\n- Songs without a video don't get the button",
+  "version": "6.7",
+  "sha256": "f8b76328fabae89ddaa0f555b7880ed1600a4b1585f5aeadd1cfb0c1fc7e9bb6",
+  "notes": "- Lyrics no longer run into the queue and save buttons. Both buttons sit level with the song's title now",
   "history": [
+    {
+      "version": "6.7",
+      "notes": "\n- Lyrics no longer run into the queue and save buttons. Both buttons sit level with the song's title now"
+    },
     {
       "version": "6.6",
       "notes": "\n- The video button in the player stays put now, just left of share. It used to vanish a moment after it came\n- While a video plays it turns into a music note, to go back to the song\n- Songs without a video don't get the button"
@@ -58,10 +62,6 @@
     {
       "version": "5.3",
       "notes": "\n- Playlists and albums have their own girl now. She holds the real cover over her head with its name sprayed on it, and she dances to the beat\n- The disc on her choker is the play button\n- The songs go by on dark glass in front of her, so you can still read them\n- The owner, saves and hours under the name are hidden in this theme, that's where her face is"
-    },
-    {
-      "version": "5.2",
-      "notes": "\n- The player is your teal girl now. Play is the stone in her belly button, the arrows are in her fingers\n- The song name hangs on her necklace, the lyrics run down her sleeve, the heart is pinned to the other one\n- The library is your punk girl. Your playlists are taped to the flyer she's holding\n- The padlock on her neck opens your whole library\n- They blink, get sleepy when nothing's playing, and she winks when you press the heart"
     }
   ]
 }
