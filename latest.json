@@ -1,8 +1,12 @@
 {
-  "version": "6.8",
-  "sha256": "87b606c449b97cb32fc7e79d3fe425c0eb96b7a043acfaa8229dbe6bd2cc98b1",
-  "notes": "- The video button matches share and queue now: same thin lines, same size, same spacing\n- The music note that takes you back to the song is drawn the same way",
+  "version": "6.9",
+  "sha256": "0558e24021c5ce5a6541e6ea72f1fa5d0713a56d22f8b17c3c35be35e521bcfa",
+  "notes": "- Video, share and queue are exactly as tall now, with their tops and bottoms on one line\n- Their lines are equally thick too",
   "history": [
+    {
+      "version": "6.9",
+      "notes": "\n- Video, share and queue are exactly as tall now, with their tops and bottoms on one line\n- Their lines are equally thick too"
+    },
     {
       "version": "6.8",
       "notes": "\n- The video button matches share and queue now: same thin lines, same size, same spacing\n- The music note that takes you back to the song is drawn the same way"
@@ -58,10 +62,6 @@
     {
       "version": "5.5",
       "notes": "\n- Apple's share sheet works again. The new grain was lying on top of it and ate your taps\n- Screen report has its own copy button: hold three fingers, Help, Send screen report to Claude\n- She holds up the playlist's real cover instead of an empty card\n- No more frame around Add, Mix, Edit and Sort"
-    },
-    {
-      "version": "5.4",
-      "notes": "\n- New girl in Settings, the menus and the mirror on Home. She blinks too\n- All four girls now look like an old phone took their picture: soft, noisy, with a flash\n- Cyber sigils, chrome emblems, tags and little symbols all around them, and tattoos on them\n- The Library girl is in fisheye, and so is the Library text on her top\n- Grain on everything, also on Spotify's own text and covers\n- Settings starts under her chin, so you see her face first"
     }
   ]
 }
