@@ -50,6 +50,8 @@ Not made by or affiliated with Spotify.
 
 Everything can be switched on and off in BlackGlass settings.
 
+**Instagram too:** there's a separate plugin for it in the [instagram](instagram/) folder.
+
 ---
 
 ## What you need
