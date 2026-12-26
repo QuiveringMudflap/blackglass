@@ -1,8 +1,12 @@
 {
-  "version": "6.9",
-  "sha256": "0558e24021c5ce5a6541e6ea72f1fa5d0713a56d22f8b17c3c35be35e521bcfa",
-  "notes": "- Video, share and queue are exactly as tall now, with their tops and bottoms on one line\n- Their lines are equally thick too",
+  "version": "7.0",
+  "sha256": "62db91d19f2c9796779c6570bf403835dd094ec891aad7f2d8fef1e0c80ea993",
+  "notes": "- The left button in the player shows your stats for the song now. The queue still has its button at the bottom right\n- Stats: plays, time spent, first played, goodness, skips, and a bar for every month. Skips are counted from this version on\n- Tab bar: your own button always opens its page. After opening it from another tab it could get stuck, lit up on Home and only scrolling Home\n- Tab bar: the highlight goes straight to the page you tapped and stays there. No more jumping back first\n- Tab bar: the highlight stops at the ends of the bar and no longer shoots past them\n- Tab bar: your button's picture doesn't blink at every song and pause, and isn't see-through any more\n- Tab bar: two quick taps don't open the page twice\n- Tab bar: icons are easier to see over bright covers",
   "history": [
+    {
+      "version": "7.0",
+      "notes": "\n- The left button in the player shows your stats for the song now. The queue still has its button at the bottom right\n- Stats: plays, time spent, first played, goodness, skips, and a bar for every month. Skips are counted from this version on\n- Tab bar: your own button always opens its page. After opening it from another tab it could get stuck, lit up on Home and only scrolling Home\n- Tab bar: the highlight goes straight to the page you tapped and stays there. No more jumping back first\n- Tab bar: the highlight stops at the ends of the bar and no longer shoots past them\n- Tab bar: your button's picture doesn't blink at every song and pause, and isn't see-through any more\n- Tab bar: two quick taps don't open the page twice\n- Tab bar: icons are easier to see over bright covers"
+    },
     {
       "version": "6.9",
       "notes": "\n- Video, share and queue are exactly as tall now, with their tops and bottoms on one line\n- Their lines are equally thick too"
@@ -58,10 +62,6 @@
     {
       "version": "5.6",
       "notes": "\n- Mirror on Home: always \"just a few of the best\" now, never another playlist.\n- The eye: swipe on Home and it opens as far as you swipe. Go back and it undoes. Let go past halfway and it opens the rest. Tapping still works.\n- The mouth: pull down at the top of the list to shut it, same way.\n- Library: she looks normal again. Only the text is fisheye, and it bulges more while you scroll.\n- Library list: shows all your playlists, not just the first 200.\n- Covers: they keep trying until they load, then stay saved on your phone. Playlists without their own picture get one too."
-    },
-    {
-      "version": "5.5",
-      "notes": "\n- Apple's share sheet works again. The new grain was lying on top of it and ate your taps\n- Screen report has its own copy button: hold three fingers, Help, Send screen report to Claude\n- She holds up the playlist's real cover instead of an empty card\n- No more frame around Add, Mix, Edit and Sort"
     }
   ]
 }
