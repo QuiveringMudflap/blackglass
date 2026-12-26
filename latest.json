@@ -1,8 +1,12 @@
 {
-  "version": "7.6",
-  "sha256": "7eaa7ae3c799aa4dec955bbef2c0b9a6ef07c7cb6ccfb479dc19a17886fa7871",
-  "notes": "- The big graph in Stats moves now: slide it to go back in time, all the way to your first song\n- Pinch to zoom: years fall apart into months, weeks, days, down to the hours of one day\n- Hold a bar and slide to read every one of them, with who you played the most right then\n- Tap a bar to pick it, tap it again to go inside it\n- The whole page follows: slide to last summer and you get last summer's top songs and artists\n- The arrows on it open it across the whole screen, for a phone on its side, with all your years in a strip to grab\n- The clock and the weekdays can be touched too",
+  "version": "7.7",
+  "sha256": "14b4579f0ec8ebbf8b057e30a6f17a98fbfc8d5e62ef84c0b1edd03cd35093ab",
+  "notes": "- Stats has four tabs now: Top, When, Habits and Finds\n- Top: who was your number one, month by month\n- When: every single day as a field of squares (tap one to go there), best day of the month, month and year, when music goes on and off, your longest sitting\n- Habits: what kind of listener you are, how songs come on and how they end, where in the world and on what device\n- Finds: this day in other years, songs you were obsessed with, songs you forgot about (with a button to play them all), songs that came back from the dead, songs that come in pairs, one song wonders, your 1,000th and 50,000th play\n- A button that takes you to a random day from your past\n- Most of this gets good once your Spotify history is in: Stats, all the way down, Add my Spotify history",
   "history": [
+    {
+      "version": "7.7",
+      "notes": "\n- Stats has four tabs now: Top, When, Habits and Finds\n- Top: who was your number one, month by month\n- When: every single day as a field of squares (tap one to go there), best day of the month, month and year, when music goes on and off, your longest sitting\n- Habits: what kind of listener you are, how songs come on and how they end, where in the world and on what device\n- Finds: this day in other years, songs you were obsessed with, songs you forgot about (with a button to play them all), songs that came back from the dead, songs that come in pairs, one song wonders, your 1,000th and 50,000th play\n- A button that takes you to a random day from your past\n- Most of this gets good once your Spotify history is in: Stats, all the way down, Add my Spotify history"
+    },
     {
       "version": "7.6",
       "notes": "\n- The big graph in Stats moves now: slide it to go back in time, all the way to your first song\n- Pinch to zoom: years fall apart into months, weeks, days, down to the hours of one day\n- Hold a bar and slide to read every one of them, with who you played the most right then\n- Tap a bar to pick it, tap it again to go inside it\n- The whole page follows: slide to last summer and you get last summer's top songs and artists\n- The arrows on it open it across the whole screen, for a phone on its side, with all your years in a strip to grab\n- The clock and the weekdays can be touched too"
@@ -58,10 +62,6 @@
     {
       "version": "6.3",
       "notes": "\n- The Song living look is always vivid now. Pale, brown, dark and black and white covers get rich colours too\n- Brown covers turn into a sunset instead of mud, and faded greens turn lime\n- If the cover has two strong colours, you see both\n- Buttons and words in that look are just as vivid"
-    },
-    {
-      "version": "6.2",
-      "notes": "\n- Pull the player down and it moves right away. The little freeze is gone, because the app now stays loaded behind the player instead of being put back when you pull\n- The pages you open most are ready before you tap them, even right after starting the app. Each page needs one normal visit first\n- Search and Library load ahead of time too"
     }
   ]
 }
