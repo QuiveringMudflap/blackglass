@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "8.5",
+   "d": "2026-12-26",
+   "t": "The streak no longer covers a filter on Home, the old page no longer shines through behind the big pills, and the pills sit exactly in the middle.",
+   "n": "- The streak stays clear of the filters. When Following slides in, the filters now stop at the streak instead of going right through it.\n- No more ghost page behind the big pills. After picking Music or another filter, the page you came from could stay faintly visible behind them for four seconds.\n- The big pills sit in the middle. The space between your friends' names and the pills is now the same as between the pills and the small player."
+  },
+  {
    "v": "8.4",
    "d": "2026-12-26",
    "t": "Tap the little cover to find the playing song in a playlist, the big graph works upright, all goodness rings are one colour, and a few ugly boxes are gone.",

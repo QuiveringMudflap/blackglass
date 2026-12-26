@@ -1,8 +1,12 @@
 {
-  "version": "8.4",
-  "sha256": "4339843b9143c886d01dd7e42dc6c98e440e05a4dc48c1f3a29786dee2a3122b",
-  "notes": "- Find the song in your playlist. While you're in a playlist, tap the little cover in the mini player and the list scrolls to the song that's playing, even with thousands of songs. Tap again or touch the list to stop it. Anywhere else that tap still opens the player.\n- The big graph works upright. No more turning your phone, but you still can. It follows your fingers faster, pinching goes further, and a hard flick moves more than one day.\n- One colour for the goodness rings. The inner rings no longer get a colour of their own.\n- Songs taken off Spotify. Playing one from Stats now tells you it's gone and offers another upload if there is one.\n- The Song Unavailable box should be glass every time. The second time it could stay the plain box.\n- No black box when you hold a message in the side menu.\n- The big play button on playlists has a glass edge again.",
+  "version": "8.5",
+  "sha256": "874b2f73ed0ddd6ab74b3cad42846dd1b82cde8a3cadd9cd2f72c699afabaf5c",
+  "notes": "- The streak stays clear of the filters. When Following slides in, the filters now stop at the streak instead of going right through it.\n- No more ghost page behind the big pills. After picking Music or another filter, the page you came from could stay faintly visible behind them for four seconds.\n- The big pills sit in the middle. The space between your friends' names and the pills is now the same as between the pills and the small player.",
   "history": [
+    {
+      "version": "8.5",
+      "notes": "\n- The streak stays clear of the filters. When Following slides in, the filters now stop at the streak instead of going right through it.\n- No more ghost page behind the big pills. After picking Music or another filter, the page you came from could stay faintly visible behind them for four seconds.\n- The big pills sit in the middle. The space between your friends' names and the pills is now the same as between the pills and the small player."
+    },
     {
       "version": "8.4",
       "notes": "\n- Find the song in your playlist. While you're in a playlist, tap the little cover in the mini player and the list scrolls to the song that's playing, even with thousands of songs. Tap again or touch the list to stop it. Anywhere else that tap still opens the player.\n- The big graph works upright. No more turning your phone, but you still can. It follows your fingers faster, pinching goes further, and a hard flick moves more than one day.\n- One colour for the goodness rings. The inner rings no longer get a colour of their own.\n- Songs taken off Spotify. Playing one from Stats now tells you it's gone and offers another upload if there is one.\n- The Song Unavailable box should be glass every time. The second time it could stay the plain box.\n- No black box when you hold a message in the side menu.\n- The big play button on playlists has a glass edge again."
@@ -58,10 +62,6 @@
     {
       "version": "7.1",
       "notes": "\n- Your finger moves the living background now, not just its colour\n- Drag and the colours near your finger get pulled along. The whole background keeps drifting that way for a few seconds\n- Swipe fast and it flows faster for a moment, then calms down\n- Hold still and the colours part and slowly turn around your finger\n- It looks the same behind the glass chips and bars"
-    },
-    {
-      "version": "7.0",
-      "notes": "\n- The left button in the player shows your stats for the song now. The queue still has its button at the bottom right\n- Stats: plays, time spent, first played, goodness, skips, and a bar for every month. Skips are counted from this version on\n- Tab bar: your own button always opens its page. After opening it from another tab it could get stuck, lit up on Home and only scrolling Home\n- Tab bar: the highlight goes straight to the page you tapped and stays there. No more jumping back first\n- Tab bar: the highlight stops at the ends of the bar and no longer shoots past them\n- Tab bar: your button's picture doesn't blink at every song and pause, and isn't see-through any more\n- Tab bar: two quick taps don't open the page twice\n- Tab bar: icons are easier to see over bright covers"
     }
   ]
 }
