@@ -1,8 +1,12 @@
 {
-  "version": "7.1",
-  "sha256": "54048756de393f2b297764b1b4a0e38f0c10da27dace96aab1a74341e03b85ea",
-  "notes": "- Your finger moves the living background now, not just its colour\n- Drag and the colours near your finger get pulled along. The whole background keeps drifting that way for a few seconds\n- Swipe fast and it flows faster for a moment, then calms down\n- Hold still and the colours part and slowly turn around your finger\n- It looks the same behind the glass chips and bars",
+  "version": "7.2",
+  "sha256": "a78380ebf9a9b98a7ee3ccd847602307f064825c21f90321b8da44e0918b15ca",
+  "notes": "- Music videos in the player are bigger. The border was cutting the sides off\n- The settings and full screen buttons sit clear of the border",
   "history": [
+    {
+      "version": "7.2",
+      "notes": "\n- Music videos in the player are bigger. The border was cutting the sides off\n- The settings and full screen buttons sit clear of the border"
+    },
     {
       "version": "7.1",
       "notes": "\n- Your finger moves the living background now, not just its colour\n- Drag and the colours near your finger get pulled along. The whole background keeps drifting that way for a few seconds\n- Swipe fast and it flows faster for a moment, then calms down\n- Hold still and the colours part and slowly turn around your finger\n- It looks the same behind the glass chips and bars"
@@ -58,10 +62,6 @@
     {
       "version": "5.8",
       "notes": "\n- New theme: Night Drive. Settings > Theme > A different app\n- You never leave the car. Every screen is somewhere else in it\n- Radio is search, tape deck is the player, glovebox is your library, mirror is your best playlist\n- Swipe up on Home to lean in to the radio\n- A new song drives you through a tunnel to a new place: city, coast or desert\n- Loud songs go to the city, quiet ones out of it\n- The car's own keys work, and touching the windscreen gives you high beams\n- Fever Dream is still there. One at a time, after a restart"
-    },
-    {
-      "version": "5.7",
-      "notes": "\n- Player window on Home: opens the player now. The little bars at the bottom right too.\n- Messages at the top of the screen: you can read all of it now, nothing gets cut off."
     }
   ]
 }
