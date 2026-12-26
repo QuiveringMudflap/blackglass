@@ -1,0 +1,1012 @@
+{
+ "all": [
+  {
+   "v": "8.2",
+   "d": "2026-12-26",
+   "t": "Stats shows Wrapped's number too",
+   "n": "- Stats: pick a year and there's a new line, Wrapped's way: that year's minutes counted the way Spotify Wrapped does it\n- Why the two were different: Wrapped stops on 15 November and leaves out everything under 30 seconds. The year above it runs to 31 December and has it all\n- Podcasts are in Wrapped's minutes too. Add your Spotify history once more and they're counted in that line"
+  },
+  {
+   "v": "8.1",
+   "d": "2026-12-26",
+   "t": "Menus and pop-ups are glass",
+   "n": "- Menus are glass tiles now, like in Name & details: Create, the three dots, and the menu behind your picture\n- Name & details is one clean sheet, no more frame in a frame\n- Pop-ups are liquid glass, with a crying face when a song is unavailable\n- Settings are glass tiles too, and the list blurs away under the title\n- Fever Dream and Night Drive are in the archive. If you had one on, you're back on the normal look\n- The plugin is a quarter of the size now, so updates come in faster"
+  },
+  {
+   "v": "8.0",
+   "d": "2026-12-26",
+   "t": "Streak beside the chips, more ring colours, faster skips cost more",
+   "n": "- Fixed: filter chips could get stuck tiny, like in your Library\n- Streak sits next to the Home chips now. Your picture is clean again\n- Streak rewards are gone. The wall stays, and everybody gets two days off a month\n- Goodness rings: more colours as the number goes up, and a second ring from 1,000\n- Skip faster, lose more goodness: five levels within 10 seconds. The skip button counts too now\n- Sort by goodness: a song that's in the playlist more than once shows only once\n- Gone: the lonely little queue icon next to the song title\n- Gone: goodness and plays on your own profile in Spotify's settings"
+  },
+  {
+   "v": "7.9",
+   "d": "2026-12-26",
+   "t": "Smoother Stats graph",
+   "n": "- The graph in Stats slides smoother\n- Holding a bar to read it no longer changes the time you picked\n- After adding your Spotify history the streak ring comes right back, and a record you earned with it waits till you've read what was added"
+  },
+  {
+   "v": "7.8",
+   "d": "2026-12-26",
+   "t": "Streaks, and a wall of records",
+   "n": "- Your streak: a ring round your picture on Home that fills up while you listen, with your days in a row under it. Tap the number for its page\n- One song a day keeps it alive, and two days off a month are forgiven\n- The wall: 7, 30, 100, 365, 730 and 1,000 days in a row each earn a record. Tap one and it plays the songs you loved in those days\n- More records for other things: 50,000 plays, one song a hundred times in a week, music in five countries\n- Eight rings to unlock, the longer the streak the better the ring\n- More days off the longer you last: three a month from 100 days, four from a year\n- Pop-ups inside the app: when you earn a record, use a day off, or are about to lose it all\n- Settings > Stats has the switches"
+  },
+  {
+   "v": "7.7",
+   "d": "2026-12-26",
+   "t": "Stats has four tabs now",
+   "n": "- Stats has four tabs now: Top, When, Habits and Finds\n- Top: who was your number one, month by month\n- When: every single day as a field of squares (tap one to go there), best day of the month, month and year, when music goes on and off, your longest sitting\n- Habits: what kind of listener you are, how songs come on and how they end, where in the world and on what device\n- Finds: this day in other years, songs you were obsessed with, songs you forgot about (with a button to play them all), songs that came back from the dead, songs that come in pairs, one song wonders, your 1,000th and 50,000th play\n- A button that takes you to a random day from your past\n- Most of this gets good once your Spotify history is in: Stats, all the way down, Add my Spotify history"
+  },
+  {
+   "v": "7.6",
+   "d": "2026-12-26",
+   "t": "The Stats graph moves with your fingers",
+   "n": "- The big graph in Stats moves now: slide it to go back in time, all the way to your first song\n- Pinch to zoom: years fall apart into months, weeks, days, down to the hours of one day\n- Hold a bar and slide to read every one of them, with who you played the most right then\n- Tap a bar to pick it, tap it again to go inside it\n- The whole page follows: slide to last summer and you get last summer's top songs and artists\n- The arrows on it open it across the whole screen, for a phone on its side, with all your years in a strip to grab\n- The clock and the weekdays can be touched too"
+  },
+  {
+   "v": "7.5",
+   "d": "2026-12-26",
+   "t": "Home button goes to Home, times are right in your history",
+   "n": "- Home button: goes to Home again, not back to Stats. Search and Library too\n- Your history: every play sits at the hour it was where you were, also when you were travelling\n- Already added your Spotify history? Add it once more to get those hours right. Nothing counts double\n- It also keeps the country, the phone or computer, and how each song started and ended, for new stats that come next\n- Flying west no longer breaks your days in a row"
+  },
+  {
+   "v": "7.4",
+   "d": "2026-12-26",
+   "t": "Video button sits right",
+   "n": "- The music video button in the player sits a pixel lower and is sharper\n- The share icon is the same height as the two beside it now. The last fix for that never took"
+  },
+  {
+   "v": "7.3",
+   "d": "2026-12-26",
+   "t": "New: Stats",
+   "n": "- New: Stats, a button in the tab bar. Top songs, artists and albums, plays and minutes, for today, a week, any year or any two dates\n- Tap any song, artist or album in there for its own page: first play, every play, when you listen, how it ranks\n- When you listen as a 24 hour clock, your busiest weekday, streaks, biggest day, songs you repeated way too much, skips and shuffle\n- Genres, if you say yes to looking them up\n- New to you, skipped the most, and everything played lately\n- Share a picture of your stats\n- Adding your whole Spotify history now has clear steps, remembers when you asked, and tells you when to check your email. One card about it shows up once\n- History you add now counts play by play, with the hour and the day, instead of a total per month\n- The stats card in the player has a button for more on that song\n- Rewind is now called the recap. It's at the bottom of Stats"
+  },
+  {
+   "v": "7.2",
+   "d": "2026-12-26",
+   "t": "Bigger music videos",
+   "n": "- Music videos in the player are bigger. The border was cutting the sides off\n- The settings and full screen buttons sit clear of the border"
+  },
+  {
+   "v": "7.1",
+   "d": "2026-12-26",
+   "t": "Your finger moves the living background",
+   "n": "- Your finger moves the living background now, not just its colour\n- Drag and the colours near your finger get pulled along. The whole background keeps drifting that way for a few seconds\n- Swipe fast and it flows faster for a moment, then calms down\n- Hold still and the colours part and slowly turn around your finger\n- It looks the same behind the glass chips and bars"
+  },
+  {
+   "v": "7.0",
+   "d": "2026-12-26",
+   "t": "Stats button in the player, tab bar fixed",
+   "n": "- The left button in the player shows your stats for the song now. The queue still has its button at the bottom right\n- Stats: plays, time spent, first played, goodness, skips, and a bar for every month. Skips are counted from this version on\n- Tab bar: your own button always opens its page. After opening it from another tab it could get stuck, lit up on Home and only scrolling Home\n- Tab bar: the highlight goes straight to the page you tapped and stays there. No more jumping back first\n- Tab bar: the highlight stops at the ends of the bar and no longer shoots past them\n- Tab bar: your button's picture doesn't blink at every song and pause, and isn't see-through any more\n- Tab bar: two quick taps don't open the page twice\n- Tab bar: icons are easier to see over bright covers"
+  },
+  {
+   "v": "6.9",
+   "d": "2026-12-26",
+   "t": "Player buttons line up",
+   "n": "- Video, share and queue are exactly as tall now, with their tops and bottoms on one line\n- Their lines are equally thick too"
+  },
+  {
+   "v": "6.8",
+   "d": "2026-12-26",
+   "t": "Video button matches the others",
+   "n": "- The video button matches share and queue now: same thin lines, same size, same spacing\n- The music note that takes you back to the song is drawn the same way"
+  },
+  {
+   "v": "6.7",
+   "d": "2026-12-26",
+   "t": "Lyrics don't run into buttons",
+   "n": "- Lyrics no longer run into the queue and save buttons. Both buttons sit level with the song's title now"
+  },
+  {
+   "v": "6.6",
+   "d": "2026-12-26",
+   "t": "Video button stays put",
+   "n": "- The video button in the player stays put now, just left of share. It used to vanish a moment after it came\n- While a video plays it turns into a music note, to go back to the song\n- Songs without a video don't get the button"
+  },
+  {
+   "v": "6.5",
+   "d": "2026-12-26",
+   "t": "Music videos get a border",
+   "n": "- Music videos in the player get a border: round corners and a thin edge of light, as wide as the cards under them\n- The video is a touch smaller for it, so nothing but the corners is cut off\n- Full screen stays full screen, without the border"
+  },
+  {
+   "v": "6.4",
+   "d": "2026-12-25",
+   "t": "Glow is smooth behind glass",
+   "n": "- The glow under your finger is smooth behind glass too. Behind the chips it was only redrawn 5 times a second, now it keeps up with the rest\n- That goes for all the glass over the living background, not just the playlist chips"
+  },
+  {
+   "v": "6.3",
+   "d": "2026-12-25",
+   "t": "The Song look is always vivid",
+   "n": "- The Song living look is always vivid now. Pale, brown, dark and black and white covers get rich colours too\n- Brown covers turn into a sunset instead of mud, and faded greens turn lime\n- If the cover has two strong colours, you see both\n- Buttons and words in that look are just as vivid"
+  },
+  {
+   "v": "6.2",
+   "d": "2026-12-25",
+   "t": "Player moves right away, pages load before you tap",
+   "n": "- Pull the player down and it moves right away. The little freeze is gone, because the app now stays loaded behind the player instead of being put back when you pull\n- The pages you open most are ready before you tap them, even right after starting the app. Each page needs one normal visit first\n- Search and Library load ahead of time too"
+  },
+  {
+   "v": "6.1",
+   "d": "2026-12-25",
+   "t": "Heart and progress bar are easier to hit",
+   "n": "- The heart in the player is easier to hit. A tap that lands a bit low, even on the progress bar, still counts as the heart and no longer restarts the song\n- You can drag the progress bar on its two sides right away, without the player sliding down"
+  },
+  {
+   "v": "6.0",
+   "d": "2026-12-24",
+   "t": "Night Drive buttons click, handwriting font",
+   "n": "- Night Drive: every button really pushes in now, clicks, and springs back\n- You feel each click and hear it too. The sound has a switch in Settings, and your phone's silent switch mutes it\n- Play stays pushed in while a song plays. The heart tips over and stays down when you like a song\n- The dash moves when you hit a button, and the lights flicker\n- The ignition key turns when you go Home\n- The two knobs turn: the left one is your volume, the right one is where you are in the song\n- Two more switches work: the heated window dries the rain, and the hazards blink\n- A sharpie font of our own, drawn from scratch: tapes, notes, the mirror and the lists"
+  },
+  {
+   "v": "5.9",
+   "d": "2026-12-24",
+   "t": "Swipe the mini player right for the last song. Night Drive tapes",
+   "n": "- Swipe the mini player right: back to the song before\n- Swipe it left: the song starts over, like before\n- Night Drive: your playlists are tapes in a wicker basket on the passenger seat\n- Swipe left on Home to look over at it, swipe right to look back\n- Tap a tape: it goes into the deck and plays\n- Hold a tape: opens its songs\n- Tap the tape in the deck: it comes out and the song pauses. Tap again: it goes back in and plays\n- The tape in the deck is always the playlist you're on\n- The green bars at the bottom right open the player\n- Spotify's own library is in the glovebox above the basket"
+  },
+  {
+   "v": "5.8",
+   "d": "2026-12-24",
+   "t": "New theme: Night Drive",
+   "n": "- New theme: Night Drive. Settings > Theme > A different app\n- You never leave the car. Every screen is somewhere else in it\n- Radio is search, tape deck is the player, glovebox is your library, mirror is your best playlist\n- Swipe up on Home to lean in to the radio\n- A new song drives you through a tunnel to a new place: city, coast or desert\n- Loud songs go to the city, quiet ones out of it\n- The car's own keys work, and touching the windscreen gives you high beams\n- Fever Dream is still there. One at a time, after a restart"
+  },
+  {
+   "v": "5.7",
+   "d": "2026-12-24",
+   "t": "Player window opens the player, long messages fit",
+   "n": "- Player window on Home: opens the player now. The little bars at the bottom right too.\n- Messages at the top of the screen: you can read all of it now, nothing gets cut off."
+  },
+  {
+   "v": "5.6",
+   "d": "2026-12-24",
+   "t": "The mirror and the eye on Home fixed",
+   "n": "- Mirror on Home: always \"just a few of the best\" now, never another playlist.\n- The eye: swipe on Home and it opens as far as you swipe. Go back and it undoes. Let go past halfway and it opens the rest. Tapping still works.\n- The mouth: pull down at the top of the list to shut it, same way.\n- Library: she looks normal again. Only the text is fisheye, and it bulges more while you scroll.\n- Library list: shows all your playlists, not just the first 200.\n- Covers: they keep trying until they load, then stay saved on your phone. Playlists without their own picture get one too."
+  },
+  {
+   "v": "5.5",
+   "d": "2026-12-24",
+   "t": "Share sheet works again",
+   "n": "- Apple's share sheet works again. The new grain was lying on top of it and ate your taps\n- Screen report has its own copy button: hold three fingers, Help, Send screen report to Claude\n- She holds up the playlist's real cover instead of an empty card\n- No more frame around Add, Mix, Edit and Sort"
+  },
+  {
+   "v": "5.4",
+   "d": "2026-12-24",
+   "t": "New characters and symbols in Fever Dream",
+   "n": "- New girl in Settings, the menus and the mirror on Home. She blinks too\n- All four girls now look like an old phone took their picture: soft, noisy, with a flash\n- Cyber sigils, chrome emblems, tags and little symbols all around them, and tattoos on them\n- The Library girl is in fisheye, and so is the Library text on her top\n- Grain on everything, also on Spotify's own text and covers\n- Settings starts under her chin, so you see her face first"
+  },
+  {
+   "v": "5.3",
+   "d": "2026-12-24",
+   "t": "New playlists in Fever Dream",
+   "n": "- Playlists and albums have their own girl now. She holds the real cover over her head with its name sprayed on it, and she dances to the beat\n- The disc on her choker is the play button\n- The songs go by on dark glass in front of her, so you can still read them\n- The owner, saves and hours under the name are hidden in this theme, that's where her face is"
+  },
+  {
+   "v": "5.2",
+   "d": "2026-12-24",
+   "t": "New player in Fever Dream",
+   "n": "- The player is your teal girl now. Play is the stone in her belly button, the arrows are in her fingers\n- The song name hangs on her necklace, the lyrics run down her sleeve, the heart is pinned to the other one\n- The library is your punk girl. Your playlists are taped to the flyer she's holding\n- The padlock on her neck opens your whole library\n- They blink, get sleepy when nothing's playing, and she winks when you press the heart"
+  },
+  {
+   "v": "5.1",
+   "d": "2026-12-24",
+   "t": "Crash fixes",
+   "n": "- Fixed the crash right after opening, while Home was still filling in\n- Fixed the same slip when you hold a heading on Home\n- Fixed a crash in the Queue and one when switching fonts back to Spotify's own"
+  },
+  {
+   "v": "5.0",
+   "d": "2026-12-24",
+   "t": "Fever Dream rebuilt from scratch",
+   "n": "- Fever Dream rebuilt from scratch (Settings > Theme)\n- The eye is alive: blinks, looks around, gets sleepy when nothing plays\n- Press the eye: it stretches into a mouth with chrome teeth. That's search now\n- Tap his teeth to get out\n- Home is just five things: eye, crowned mirror, library window, player window, small player\n- The mirror opens Just a few of the best\n- Library: she holds your playlists and the list bends round her arm\n- Player: play is her navel, her hands skip, the chain on her belt is the song (drag it)\n- The heart on her arm is like, the lyrics run down the other one\n- Swipe her sideways to skip, down to close\n- Playlists: she dances to the beat behind the glass, songs bend as you scroll\n- New in Settings: pick where she wears the cover (top, shades, halo)\n- Start button: settings, friends, new playlist, plain Home\n- Three dots on the player: Spotify's own one, for everything else"
+  },
+  {
+   "v": "4.30",
+   "d": "2026-12-23",
+   "t": "New theme: Fever Dream",
+   "n": "- NEW THEME: Fever Dream, in place of Cyberflora (Settings > A different app)\n- Home is one long scroll through 8 worlds, with your playlists inside each one\n- A giant eye at the top that blinks, looks around and follows your finger\n- The player gets a different world for every song: claws holding the cover, a spider, wings, a skeleton with a beating heart and more\n- Every playlist, Search and your Library have their own world behind them\n- Menus look like old computer windows, and the tab bar has a chrome spine\n- Bug fix: fonts change right away (from 4.29, in case you skipped it)"
+  },
+  {
+   "v": "4.29",
+   "d": "2026-12-23",
+   "t": "Fonts switch right away, NEW labels in Settings",
+   "n": "- Fonts switch right away now, on every page, including ones you already had open\n- Switching back to Spotify's own font works everywhere too\n- Settings: anything new wears a NEW label, and so does the page it's on\n- The label goes once you've been there, or after four restarts\n- A small dot on the settings button when there's something new"
+  },
+  {
+   "v": "4.28",
+   "d": "2026-12-23",
+   "t": "New theme: Cyberflora",
+   "n": "- New theme: Cyberflora, in place of Cyber sigil (Settings > A different app)\n- Home is a glowing plant made of dots, with your playlists pointed out on it\n- The player's cover is the heart of a slowly turning flower\n- Its own tab bar, small player, lists and opening\n- Lyrics under the cover, the new Queue and the sleep timer now work in that theme too\n- Tap Home twice for Spotify's own Home"
+  },
+  {
+   "v": "4.27",
+   "d": "2026-12-23",
+   "t": "Shuffle stays on after a restart, Prism tabs",
+   "n": "- Shuffle stays on after you restart Spotify, for each playlist you turned it on for\n- New tab bar look: Prism, a ring of rainbow light round the tab you're on (Settings > Tab bar)\n- Nicer search bar on playlists: glass, how many songs there are, and a few covers\n- Home: the big pills no longer fall back to Spotify's old buttons\n- Home: their covers load, and show right away next time\n- Home: no more dark dent under the pills\n- Sleep timer: the numbers no longer sit on top of each other"
+  },
+  {
+   "v": "4.26",
+   "d": "2026-12-23",
+   "t": "Queue, titles and dad's tab bar fixed",
+   "n": "- Queue: more room on the card of the song that is playing, nothing touches any more\n- Playlists: the shadow behind the cover no longer grows when you pull down\n- Fonts: titles stay in the middle with any font\n- Living background: the glow keeps up with your thumb while you scroll\n- Tab bar: the words under the icons really go away on every iPhone\n- Create menu: one piece of glass from the start\n- Change log: one short line for each change"
+  },
+  {
+   "v": "4.25",
+   "d": "2026-12-23",
+   "t": "Home cleaned up, big shortcuts",
+   "n": "Home cleaned up: no more Made for you, Jump back in, favourite artists, radio or audiobooks, and you pick what else goes. Bigger shortcuts that fill the first screen, with a spike on every outer side. The Sort menu is real glass. A switch to take away the Mix button. Music videos aren't covered by the cover any more."
+  },
+  {
+   "v": "4.24",
+   "d": "2026-12-23",
+   "t": "New Queue, custom fonts",
+   "n": "A new Queue: every cover runs out into its row in its own colours, the song that's playing has a card with a line that shows how far it is, and the heavy shadow behind it is gone. Shuffle, Repeat and Timer are one piece of glass now, without the round dent, and they can't get stuck. The sleep timer is a dial you turn, says when the music stops, and keeps one colour at every height. The turning cover keeps its glass while you hold it, and light runs along its edges as it turns. And fonts: in Settings, under Theme, pick one of 21 or add your own .ttf or .otf file."
+  },
+  {
+   "v": "4.23",
+   "d": "2026-12-23",
+   "t": "New library search, haptics you can set",
+   "n": "Searching your library has a new page: a glass box that says what it's for, a round button to leave, and the keyboard is made ready early so it comes up without the wait. Play, skip, shuffle, save, tabs, buttons and rows now tick under your finger, with Normal, Strong and Off in Settings, under Glass and movement. Playlists that aren't yours have a heart that puts them in your library. Songs with a very short name, like 9, keep their title in the middle instead of under the queue button. The bubble behind the first line of the lyrics is whole again, and the play button there is glass too."
+  },
+  {
+   "v": "4.22",
+   "d": "2026-12-23",
+   "t": "The cover's side carries on from the cover",
+   "n": "The side of a turning cover now simply carries on from the cover: what's red at the edge stays red on the side, at the same height, and fades into the next cover from there. Picking Music or Following on Home no longer piles the names on top of each other. Each has a piece of glass of its own, the small one slides out from under the big one, and they never touch. What was on Home stays there, faintly, until the new page has loaded."
+  },
+  {
+   "v": "4.21",
+   "d": "2026-12-23",
+   "t": "Better colours on the cover's side",
+   "n": "The side of the turning cover takes its colours from the edge it touches, height by height, one step further round the colour wheel so it still stands out."
+  },
+  {
+   "v": "4.20",
+   "d": "2026-12-23",
+   "t": "The cover's side fades from one song to the next",
+   "n": "The side of the turning cover is a real fade now: from this song's colours into the next one's, sliding along the edge as it turns. No more grey, no more stripes."
+  },
+  {
+   "v": "4.19",
+   "d": "2026-12-23",
+   "t": "Your last playlist is always top left on Home",
+   "n": "The top left pill on Home is always the playlist you played last. The others move along one. A Jam's bar no longer touches the mini player, and friends without a photo get their initial."
+  },
+  {
+   "v": "4.18",
+   "d": "2026-12-23",
+   "t": "The Sort menu holds still",
+   "n": "The Sort by menu holds still. Icons, the glass and Goodness now belong to their rows, so nothing slides apart or overlaps when you pull at it."
+  },
+  {
+   "v": "4.17",
+   "d": "2026-12-23",
+   "t": "The player never goes empty, Jam page is glass",
+   "n": "The player no longer goes completely empty. Covers don't hang over the description on Spotify's own playlists. The Jam page is glass like the rest, and the cards in Add to this playlist end where the songs end."
+  },
+  {
+   "v": "4.16",
+   "d": "2026-12-23",
+   "t": "Pages open right away",
+   "n": "Pages open right away: artists you're playing and pages you've been to are there as soon as you tap, and moving between pages takes half as long. The big play button is clear glass now, so you see the background through it."
+  },
+  {
+   "v": "4.15",
+   "d": "2026-12-23",
+   "t": "The Queue is glass",
+   "n": "Queue: no more blue blocks behind songs, and the whole page is glass now, like Name & details. The song that's playing is lit up."
+  },
+  {
+   "v": "4.14",
+   "d": "2026-12-23",
+   "t": "Closing Spotify isn't called a crash anymore",
+   "n": "Closing Spotify yourself no longer shows up as a crash. Real crashes, freezes and running out of memory still do."
+  },
+  {
+   "v": "4.13",
+   "d": "2026-12-23",
+   "t": "Make your own tab bar",
+   "n": "Your own tab bar: pick one to seven buttons that go anywhere, drag them into order, and choose icons, shape, highlight, size and colour, all on one page. Settings > Tab bar. Nothing changes until you change something."
+  },
+  {
+   "v": "4.12",
+   "d": "2026-12-23",
+   "t": "Covers stay open when you hold them",
+   "n": "Hold any cover in a playlist or the player and it opens big and stays, bright edge back on the play button"
+  },
+  {
+   "v": "4.11",
+   "d": "2026-12-23",
+   "t": "Smoother scrolling, glass Sort and Share",
+   "n": "Smoother fast scrolling, playlist cover stays one size, glass Sort and Share menus, clean Edit playlist, Mix without the question and your order back after, no bar behind headings"
+  },
+  {
+   "v": "4.10",
+   "d": "2026-12-23",
+   "t": "Holding covers works everywhere, lyrics load early",
+   "n": "Holding a cover works now, everywhere. The wallpaper stays still while you turn the cover. Filters on Home keep their glass right under their words while they move. Lyrics are fetched before a song starts, kept on the phone, and asked for again when the connection is bad."
+  },
+  {
+   "v": "4.09",
+   "d": "2026-12-23",
+   "t": "Name & details redesigned",
+   "n": "Name & details has a new look: a rounded cover, glass boxes to type in, and Make private and Delete playlist as glass tiles side by side. A filter with another one inside it, like Podcasts and Following, is now two separate glass drops that light up on their own."
+  },
+  {
+   "v": "4.08",
+   "d": "2026-12-23",
+   "t": "Hold any cover to see it big",
+   "n": "Hold any cover, small ones in lists too, and it comes up big. Let go and it drops back, or slide up while you hold to keep it open. Much lighter shadow behind the cover in the player. Videos on Home get round corners and a thin border. A chosen filter with another one inside it keeps its colour."
+  },
+  {
+   "v": "4.07",
+   "d": "2026-12-23",
+   "t": "Smart shuffle crash fixed, small shadows are back",
+   "n": "Fixes a crash when smart shuffle brings a favourite back around. Watermelon is brighter and more pastel. The darker patches behind songs are gone and the small shadows are back, softer under the goodness ring."
+  },
+  {
+   "v": "4.06",
+   "d": "2026-12-23",
+   "t": "Darker behind words, AirPods name in your colour",
+   "n": "The living look turns a little darker behind songs, names and covers instead of small shadows, and follows them as you scroll (Settings, Theme, Room for the words). The name of your headphones changes colour along with the theme. Play and pause no longer leave the other one's dent behind."
+  },
+  {
+   "v": "4.05",
+   "d": "2026-12-23",
+   "t": "Watermelon theme, and a dial for cover thickness",
+   "n": "New living theme: Watermelon, pink and green. A dial for how thick the cover is when it turns over (Settings, Big player, Covers). Boxes on pages inside Connect are glass from the first moment. A soft shade under the goodness ring, the dots and the play count in song rows."
+  },
+  {
+   "v": "4.04",
+   "d": "2026-12-23",
+   "t": "Making your own look works, no more stretched grain",
+   "n": "Making your own look no longer crashes. Glass doesn't stretch the film grain anymore: the background behind it is smooth, and the grain lies evenly on top. With a living look, all of Home's shortcuts burn now, not just the first."
+  },
+  {
+   "v": "4.03",
+   "d": "2026-12-23",
+   "t": "The cover's side fades between songs, your plays have colours",
+   "n": "The turning cover's side fades from one song's colour to the next instead of flashing. Your plays run through a whole range of colours, blue for a few to violet for hundreds. Opening the player no longer lands the cover on top of the progress bar. Less work when a page opens, and stutter reports now say how much was BlackGlass."
+  },
+  {
+   "v": "4.02",
+   "d": "2026-12-23",
+   "t": "The turning cover has a solid edge",
+   "n": "The turning cover has a solid edge: no more gap down the middle when it's halfway round. It also can't get left sideways. Reset goodness in the song menu is one line now."
+  },
+  {
+   "v": "4.01",
+   "d": "2026-12-23",
+   "t": "Nine living looks that move",
+   "n": "Living looks: nine themes that make the whole app move like the Search page, with Home's shortcuts and the player too. Make your own with the new Living mix. The title in Name & details is no longer bent by glass, and its two boxes match."
+  },
+  {
+   "v": "4.00",
+   "d": "2026-12-23",
+   "t": "Filters never touch each other",
+   "n": "Filters never touch each other any more: each one is its own round drop, and the neighbours make room when you press. Home's are taller and properly round instead of cut off flat. The library's filters and Mix are drops now too."
+  },
+  {
+   "v": "3.99",
+   "d": "2026-12-23",
+   "t": "Filters are drops of liquid glass",
+   "n": "Filters are drops of liquid glass: they swell under your finger, melt into their neighbours and wobble (Library, Home, playlists). Covers fly straight to their place in one movement, and holding a cover no longer swings past its size. Home's filters and shortcuts can be tapped up to each other's edges and the edge of the screen. Taller squares on Search burn all the way down."
+  },
+  {
+   "v": "3.98",
+   "d": "2026-12-23",
+   "t": "Every switch has a little animation that shows what it does",
+   "n": "Every switch in settings has a play button. Tap it, or the words beside it, and a little animation opens that shows what the switch does. The gestures in Start here have them too."
+  },
+  {
+   "v": "3.97",
+   "d": "2026-12-23",
+   "t": "Settings crash fixed, titles stay centred",
+   "n": "Fixed: opening a settings page could crash the app. A playlist's name and owner stay centred when you scroll, instead of jumping to the left. The tab bar has its glass from the start, without tapping it first."
+  },
+  {
+   "v": "3.96",
+   "d": "2026-12-23",
+   "t": "You can add your old Spotify history",
+   "n": "Add your old Spotify history (Settings > Rewind): pick the zip Spotify sends and goodness, play counts and Rewind all go up. Songs far above 100 now come round at most three extra times, spread out. Fixed: the hole between the Home filters, the stray photo on See all playlists, the flat page behind Connect, the hard edge on title bars, the back arrow."
+  },
+  {
+   "v": "3.95",
+   "d": "2026-12-23",
+   "t": "Settings got pages, search and a guide. Sharing lyrics got its own page",
+   "n": "Settings are sorted into pages, every switch says what it does, and there's a search box and a one-minute guide to the gestures. Sharing lyrics has its own page, with the right song's words and picks you can see. The Search page finds its squares a new way, so it should finally come alive. The plus in the tab bar stays centred."
+  },
+  {
+   "v": "3.94",
+   "d": "2026-12-23",
+   "t": "Smart shuffle always plays songs at 50 or more and only passes over lower ones, three in a row at most, telling you which",
+   "n": "Smart shuffle always plays songs at 50 or more and only passes over lower ones, three in a row at most, telling you which. Connect's device card and buttons are one piece of glass each, with their green words and icons in your colour."
+  },
+  {
+   "v": "3.93",
+   "d": "2026-12-23",
+   "t": "Double-tap the mini player to like the song. The friends row on Home has the same space above it as below",
+   "n": "Double-tap the mini player to like the song. The friends row on Home has the same space above it as below."
+  },
+  {
+   "v": "3.92",
+   "d": "2026-12-23",
+   "t": "The tab bar is icons only. The words can come back in settings",
+   "n": "The tab bar is icons only. The words can come back in settings."
+  },
+  {
+   "v": "3.91",
+   "d": "2026-12-23",
+   "t": "Cards under the player keep their glass",
+   "n": "Cards under the player keep their glass. In menus, held buttons aren't cut off at the top and there's no lighter strip along the bottom."
+  },
+  {
+   "v": "3.90",
+   "d": "2026-12-23",
+   "t": "Covers zoom straight to where they belong when you open a playlist, album or artist, instead of overshooting and sliding back",
+   "n": "Covers zoom straight to where they belong when you open a playlist, album or artist, instead of overshooting and sliding back."
+  },
+  {
+   "v": "3.89",
+   "d": "2026-12-23",
+   "t": "See more is a button again, not an artist",
+   "n": "See more is a button again, not an artist."
+  },
+  {
+   "v": "3.88",
+   "d": "2026-12-23",
+   "t": "Artist pages: no more second play count, stray ring or 0 plays on the songs, and no dark box behind See more",
+   "n": "Artist pages: no more second play count, stray ring or 0 plays on the songs, and no dark box behind See more."
+  },
+  {
+   "v": "3.87",
+   "d": "2026-12-22",
+   "t": "Queue, Connect and the menus are frosted glass that shows what's behind them, without the theme's colour, and their corners fit",
+   "n": "Queue, Connect and the menus are frosted glass that shows what's behind them, without the theme's colour, and their corners fit."
+  },
+  {
+   "v": "3.86",
+   "d": "2026-12-22",
+   "t": "A living Search page: the background and every square flow like slow heat and warm up where you touch",
+   "n": "A living Search page: the background and every square flow like slow heat and warm up where you touch. Tap an artist's name in a playlist to open their page. The owner's name and the three dots at the top of a playlist stay where they belong."
+  },
+  {
+   "v": "3.85",
+   "d": "2026-12-22",
+   "t": "Artist pages: the small name and back arrow no longer sit on top of the buttons and songs, no more double …",
+   "n": "Artist pages: the small name and back arrow no longer sit on top of the buttons and songs, no more double play counts, and Follow and Show all line up with the page."
+  },
+  {
+   "v": "3.84",
+   "d": "2026-12-22",
+   "t": "Headings and names you can tap no longer grow a button shape while you hold them",
+   "n": "Headings and names you can tap no longer grow a button shape while you hold them."
+  },
+  {
+   "v": "3.83",
+   "d": "2026-12-22",
+   "t": "Heart an artist: there's a heart beside the three dots on their page",
+   "n": "Heart an artist: there's a heart beside the three dots on their page. Their songs are a bit more likely to play on shuffle, in any playlist."
+  },
+  {
+   "v": "3.82",
+   "d": "2026-12-22",
+   "t": "The goodness ring sits beside the three dots on every song, with the saved tick to its left",
+   "n": "The goodness ring sits beside the three dots on every song, with the saved tick to its left. Buttons at the top of a playlist no longer land on top of each other."
+  },
+  {
+   "v": "3.81",
+   "d": "2026-12-22",
+   "t": "The number of songs in a playlist stays put under the title, beside the hours",
+   "n": "The number of songs in a playlist stays put under the title, beside the hours."
+  },
+  {
+   "v": "3.80",
+   "d": "2026-12-22",
+   "t": "Tap a song's goodness ring to like it",
+   "n": "Tap a song's goodness ring to like it. The goodness slider is gone, only reset is left. Play counts are always the full number."
+  },
+  {
+   "v": "3.79",
+   "d": "2026-12-22",
+   "t": "No more dark boxes behind album cards. Songs on album and single pages get their goodness ring and plays",
+   "n": "No more dark boxes behind album cards. Songs on album and single pages get their goodness ring and plays."
+  },
+  {
+   "v": "3.78",
+   "d": "2026-12-22",
+   "t": "The player has proper spacing with lyrics: the cover gives up a little room, so the words, the title and the …",
+   "n": "The player has proper spacing with lyrics: the cover gives up a little room, so the words, the title and the buttons each stand clear of each other."
+  },
+  {
+   "v": "3.77",
+   "d": "2026-12-22",
+   "t": "Smart shuffle works with the phone locked again, without skipping songs halfway or misjudging good ones",
+   "n": "Smart shuffle works with the phone locked again, without skipping songs halfway or misjudging good ones. No more underlines on the sort buttons."
+  },
+  {
+   "v": "3.76",
+   "d": "2026-12-22",
+   "t": "Lyrics under the cover, in time with the song",
+   "n": "Lyrics under the cover, in time with the song. The still grain is back and the wind is gone. The goodness ring sits clear of the progress bar."
+  },
+  {
+   "v": "3.75",
+   "d": "2026-12-22",
+   "t": "Smart shuffle never skips songs while the phone is locked or you're in another app",
+   "n": "Smart shuffle never skips songs while the phone is locked or you're in another app. There's a switch if you want it to (Settings, Player)."
+  },
+  {
+   "v": "3.74",
+   "d": "2026-12-22",
+   "t": "Menus and other pull-up pages keep one dark frosted background, at every height and while you drag them",
+   "n": "Menus and other pull-up pages keep one dark frosted background, at every height and while you drag them. The goodness row matches the rows around it. Play counts use Drop, with less movement."
+  },
+  {
+   "v": "3.73",
+   "d": "2026-12-22",
+   "t": "Play counts animate to their next number, with eight styles to pick from (Settings, Home and playlists, Number animation)",
+   "n": "Play counts animate to their next number, with eight styles to pick from (Settings, Home and playlists, Number animation). Your own plays get lighter the more you've played a song."
+  },
+  {
+   "v": "3.72",
+   "d": "2026-12-22",
+   "t": "Sort a playlist by goodness, and flip any order, from Spotify's own Sort menu",
+   "n": "Sort a playlist by goodness, and flip any order, from Spotify's own Sort menu. Play counts move from today. Song count beside the hours. Small shadow behind the clock while you scroll. The filters on Home aren't cut in half any more."
+  },
+  {
+   "v": "3.71",
+   "d": "2026-12-22",
+   "t": "Slow wind in the player's grain (Settings, Player, Wind in the grain puts it back)",
+   "n": "Slow wind in the player's grain (Settings, Player, Wind in the grain puts it back). Goodness past 100 brings a song round again: 200 is twice as often. Player background no longer turns flat when you scroll. People page fixed. Hole beside Music closed."
+  },
+  {
+   "v": "3.70",
+   "d": "2026-12-22",
+   "t": "Play counts now climb in between Spotify's daily updates, at each song's own speed (a guess)",
+   "n": "Play counts now climb in between Spotify's daily updates, at each song's own speed (a guess). Clear glass on the Connect page. The goodness ring slowly turns white from 100 to 500. No more \"You:\" on your own plays."
+  },
+  {
+   "v": "3.69",
+   "d": "2026-12-22",
+   "t": "Playlist buttons finally sit next to each other, evenly spaced. The downloading ring takes your accent colour",
+   "n": "Playlist buttons finally sit next to each other, evenly spaced. The downloading ring takes your accent colour."
+  },
+  {
+   "v": "3.68",
+   "d": "2026-12-22",
+   "t": "Your own plays really show now, in playlists and the player",
+   "n": "Your own plays really show now, in playlists and the player. The goodness number moved inside the heart's ring. The empty lyrics card no longer pokes up at the bottom of the player."
+  },
+  {
+   "v": "3.67",
+   "d": "2026-12-22",
+   "t": "Your own plays have their own line under every song in a playlist, including songs you haven't played yet",
+   "n": "Your own plays have their own line under every song in a playlist, including songs you haven't played yet."
+  },
+  {
+   "v": "3.66",
+   "d": "2026-12-22",
+   "t": "The player shows the song's goodness: a ring round the heart, and the number under the artist",
+   "n": "The player shows the song's goodness: a ring round the heart, and the number under the artist. Tap the number to change it."
+  },
+  {
+   "v": "3.65",
+   "d": "2026-12-22",
+   "t": "A proper camera move at start-up: a breath back, a dive through the very middle of the logo, then slow motion as Home settles",
+   "n": "A proper camera move at start-up: a breath back, a dive through the very middle of the logo, then slow motion as Home settles. The dark ring round the logo is gone."
+  },
+  {
+   "v": "3.64",
+   "d": "2026-12-22",
+   "t": "The start-up logo stays perfectly sharp as you fly in, and you go through one of its gaps with Home already on the other side",
+   "n": "The start-up logo stays perfectly sharp as you fly in, and you go through one of its gaps with Home already on the other side. No fade."
+  },
+  {
+   "v": "3.63",
+   "d": "2026-12-22",
+   "t": "The movie start finds Spotify's loading screen more reliably, and the report says what it saw",
+   "n": "The movie start finds Spotify's loading screen more reliably, and the report says what it saw."
+  },
+  {
+   "v": "3.62",
+   "d": "2026-12-22",
+   "t": "A movie start: the camera creeps up on the logo while Spotify loads, light runs across it, then you fly through it into Home",
+   "n": "A movie start: the camera creeps up on the logo while Spotify loads, light runs across it, then you fly through it into Home."
+  },
+  {
+   "v": "3.61",
+   "d": "2026-12-22",
+   "t": "Album covers in Rewind",
+   "n": "Album covers in Rewind. Your own play count under every song's title, and in the player. The lyrics card's buttons aren't cut off any more. Playlist buttons sit evenly, and pressing the Add and Sort strip no longer dents all of it."
+  },
+  {
+   "v": "3.60",
+   "d": "2026-12-22",
+   "t": "The heart is simply on or off. Fixed a settings row that got a goodness ring over its words",
+   "n": "The heart is simply on or off. Fixed a settings row that got a goodness ring over its words."
+  },
+  {
+   "v": "3.59",
+   "d": "2026-12-22",
+   "t": "The dent when you press a button has the same corners as the button",
+   "n": "The dent when you press a button has the same corners as the button."
+  },
+  {
+   "v": "3.58",
+   "d": "2026-12-22",
+   "t": "Artist pictures on Home are cropped instead of squeezed, and smoother",
+   "n": "Artist pictures on Home are cropped instead of squeezed, and smoother. A song at 50 goodness looks like normal; lower gets darker, higher gets brighter."
+  },
+  {
+   "v": "3.57",
+   "d": "2026-12-22",
+   "t": "The friends button by Home's filters is gone, since friends are across the top now",
+   "n": "The friends button by Home's filters is gone, since friends are across the top now."
+  },
+  {
+   "v": "3.56",
+   "d": "2026-12-22",
+   "t": "Artists on Home use their square pictures",
+   "n": "Artists on Home use their square pictures. Drop shadows are gone from names, covers and icons. The goodness row only shows in a song's menu, not in Queue. Songs with a video get a cover that fits above the controls. Friends row on Home stays in view."
+  },
+  {
+   "v": "3.55",
+   "d": "2026-12-22",
+   "t": "Goodness starts at 50, goes up as you listen with no limit, and dims or brightens each song",
+   "n": "Goodness starts at 50, goes up as you listen with no limit, and dims or brightens each song. A small heart between the times in the player. The Reset goodness row in the song menu shows now, and the menu's top is no longer cut off."
+  },
+  {
+   "v": "3.54",
+   "d": "2026-12-22",
+   "t": "Friends across the top of Home, like stories",
+   "n": "Friends across the top of Home, like stories. Tap one for a card with their song: preview, add to queue, add to a playlist, or play. Fixed the crash when tapping a friend."
+  },
+  {
+   "v": "3.53",
+   "d": "2026-12-22",
+   "t": "The three-dots menu shows how many times you've played a song, under its title",
+   "n": "The three-dots menu shows how many times you've played a song, under its title. Also fixed the grey strip along the top of that menu."
+  },
+  {
+   "v": "3.52",
+   "d": "2026-12-22",
+   "t": "Friends list uses Spotify's current listening feed, so everyone in Spotify's own friends row should show here too",
+   "n": "Friends list uses Spotify's current listening feed, so everyone in Spotify's own friends row should show here too. Each friend has the cover of their song on their picture, and a ring while they're listening right now."
+  },
+  {
+   "v": "3.51",
+   "d": "2026-12-22",
+   "t": "Every song in a playlist has a goodness gauge from 0 to 100%: how often shuffle plays it",
+   "n": "Every song in a playlist has a goodness gauge from 0 to 100%: how often shuffle plays it. Tap it to rate the song yourself. The three-dots menu has Reset goodness and Rate. Songs now scroll right off the top of the phone instead of fading out."
+  },
+  {
+   "v": "3.50",
+   "d": "2026-12-22",
+   "t": "Play counts on song rows everywhere, like on desktop",
+   "n": "Play counts on song rows everywhere, like on desktop. Show all next to Popular lists every song by an artist, most played first, with its plays. The Follow button sits where it should with matching glass, and the artist photo fades out fully instead of ending in a line."
+  },
+  {
+   "v": "3.49",
+   "d": "2026-12-22",
+   "t": "Smart shuffle only learns from swiping the mini player down and double-tapping beside the cover",
+   "n": "Smart shuffle only learns from swiping the mini player down and double-tapping beside the cover. Playlist covers are smaller, no longer flicker between two sizes, and nothing darkens them. The gap between save and share is closed."
+  },
+  {
+   "v": "3.48",
+   "d": "2026-12-22",
+   "t": "Artist pages cleaned up: no more Clips, no dark bands behind cards, the photo melts into the background …",
+   "n": "Artist pages cleaned up: no more Clips, no dark bands behind cards, the photo melts into the background, lists fade out at the top instead of being cut off, and cards share the same round corners."
+  },
+  {
+   "v": "3.47",
+   "d": "2026-12-22",
+   "t": "Crash reports now name what broke",
+   "n": "Crash reports now name what broke. If BlackGlass crashes twice in the same spot soon after opening, it turns the player redesign off by itself, then sits out completely if that isn't enough, until the next update."
+  },
+  {
+   "v": "3.46",
+   "d": "2026-12-22",
+   "t": "Fixes several bugs that could crash the app at random or when opening the player",
+   "n": "Fixes several bugs that could crash the app at random or when opening the player. If it still crashes twice in a row soon after opening, BlackGlass now switches parts off by itself so you can keep using it. Swiping the mini player down skips straight away with a small bounce. The crash pop-up stays until you answer it."
+  },
+  {
+   "v": "3.45",
+   "d": "2026-12-22",
+   "t": "Screen reports no longer include your Spotify username",
+   "n": "Screen reports no longer include your Spotify username."
+  },
+  {
+   "v": "3.44",
+   "d": "2026-12-22",
+   "t": "Background speed slider in Settings > Player, from still to 5x",
+   "n": "Background speed slider in Settings > Player, from still to 5x. It starts a bit faster than before. The big playlist cover keeps one size while you scroll, always stays clear of the title, and has its glass edge back instead of the drop shadow."
+  },
+  {
+   "v": "3.43",
+   "d": "2026-12-22",
+   "t": "The next songs' covers load ahead of time, so the right one is on the back when you turn the player cover",
+   "n": "The next songs' covers load ahead of time, so the right one is on the back when you turn the player cover. The old cover no longer blinks back after a skip, the turning cover stays inside its ring, its edge matches the cover it belongs to, and the title fades instead of snapping. New in Settings > Help: record stutters for 30 seconds."
+  },
+  {
+   "v": "3.42",
+   "d": "2026-12-22",
+   "t": "Fixes a likely crash in song tracking and cuts the sigil theme's memory use",
+   "n": "Fixes a likely crash in song tracking and cuts the sigil theme's memory use. If Spotify crashes, the next launch offers a report you can copy and paste to Claude. It's also in Settings > Help."
+  },
+  {
+   "v": "3.41",
+   "d": "2026-12-22",
+   "t": "Cyber sigil is back to the default font. Shadows stay",
+   "n": "Cyber sigil is back to the default font. Shadows stay."
+  },
+  {
+   "v": "3.40",
+   "d": "2026-12-22",
+   "t": "Cyber sigil has new fonts: jagged metal lettering for titles, sharp techy lettering for the small stuff",
+   "n": "Cyber sigil has new fonts: jagged metal lettering for titles, sharp techy lettering for the small stuff. Drop shadows behind everything: words, covers, slabs, icons, thorns and the tab bar."
+  },
+  {
+   "v": "3.39",
+   "d": "2026-12-22",
+   "t": "Cyber sigil fixes: Spotify's Home no longer shows through ours, covers show up instead of black slabs, and …",
+   "n": "Cyber sigil fixes: Spotify's Home no longer shows through ours, covers show up instead of black slabs, and the grey strip above the tabs is gone. The Jam bar matches the mini player now, in both themes."
+  },
+  {
+   "v": "3.38",
+   "d": "2026-12-22",
+   "t": "The player cover turns the other way now, and has real thickness",
+   "n": "The player cover turns the other way now, and has real thickness. Playlist covers are still big, but clean: no more painted edges. Cyber sigil is chaos: thickets, thorns, runes and embers everywhere. Adding to a playlist uses a new route to Spotify, and its panel is solid enough to read. The Home filters no longer slide under the friends button."
+  },
+  {
+   "v": "3.37",
+   "d": "2026-12-22",
+   "t": "Cyber sigil is now its own app: a Home built on a spine with your playlists hanging off it, its own tab bar …",
+   "n": "Cyber sigil is now its own app: a Home built on a spine with your playlists hanging off it, its own tab bar, mini player and player, covers cut into blades, song rows on slabs. Tap Home twice for Spotify's own Home."
+  },
+  {
+   "v": "3.36",
+   "d": "2026-12-22",
+   "t": "Playlist covers are much bigger and grow into the background",
+   "n": "Playlist covers are much bigger and grow into the background. Skipping in the player flips the cover over. New Cyber sigil theme in Settings. Hold the mini player and swipe up to add the song to a playlist. Friends button on Home, and See more on artist pages. Jam requests make an entrance and the false error closes itself. Fixed the gap in the playlist buttons, the empty bar over a Jam, headphone names over lyrics, and playlist headings vanishing too early."
+  },
+  {
+   "v": "3.34",
+   "d": "2026-12-22",
+   "t": "Opening a page that has no cover no longer leaves a big picture sitting on top of the songs",
+   "n": "Opening a page that has no cover no longer leaves a big picture sitting on top of the songs. First version tested on a simulated iPhone before going out."
+  },
+  {
+   "v": "3.33",
+   "d": "2026-12-22",
+   "t": "Swiping the mini player left or right now restarts the song",
+   "n": "Swiping the mini player left or right now restarts the song. Swipe down skips with a short flick, and you can flick again straight away. Everything opens faster: player, playlists, pages, tabs, menus and Spotify's own animations."
+  },
+  {
+   "v": "3.32",
+   "d": "2026-12-19",
+   "t": "The 'turn on push notifications' nag now closes itself too",
+   "n": "The 'turn on push notifications' nag now closes itself too. Pop-ups that came out white with white text get a dark card so you can read them."
+  },
+  {
+   "v": "3.31",
+   "d": "2026-12-18",
+   "t": "Spotify's pop-up offers (like the Audiobooks+ one) now close themselves the moment they show up",
+   "n": "Spotify's pop-up offers (like the Audiobooks+ one) now close themselves the moment they show up. Toggle in Settings: Close Spotify's pop-up offers."
+  },
+  {
+   "v": "3.30",
+   "d": "2026-12-18",
+   "t": "Connect sheet is clear glass",
+   "n": "Connect sheet is clear glass. New Lab switch in Settings: Cover Flow when you swipe songs, and rings of light when you touch the player's wallpaper."
+  },
+  {
+   "v": "3.29",
+   "d": "2026-12-18",
+   "t": "More space between the song title and the queue and save buttons",
+   "n": "More space between the song title and the queue and save buttons."
+  },
+  {
+   "v": "3.28",
+   "d": "2026-12-18",
+   "t": "BlackGlass now checks for updates by itself every few minutes and pops up with what's new",
+   "n": "BlackGlass now checks for updates by itself every few minutes and pops up with what's new."
+  },
+  {
+   "v": "3.27",
+   "d": "2026-12-18",
+   "t": "It's New Music Friday is hidden on Home",
+   "n": "It's New Music Friday is hidden on Home."
+  },
+  {
+   "v": "3.26",
+   "d": "2026-12-18",
+   "t": "No more dark box above the title when you tap it; the title itself takes the tap",
+   "n": "No more dark box above the title when you tap it; the title itself takes the tap."
+  },
+  {
+   "v": "3.25",
+   "d": "2026-12-18",
+   "t": "Smart shuffle skips as many in a row as it needs to",
+   "n": "Smart shuffle skips as many in a row as it needs to."
+  },
+  {
+   "v": "3.24",
+   "d": "2026-12-18",
+   "t": "Queue keeps its glass when pulled all the way up",
+   "n": "Queue keeps its glass when pulled all the way up. Double-tap either side of the cover to skip. Swiping the cover works every time. Bigger play button. Title and artist taps land on the text."
+  },
+  {
+   "v": "3.23",
+   "d": "2026-12-18",
+   "t": "Smart shuffle remembers songs you skip straight away and skips them for you",
+   "n": "Smart shuffle remembers songs you skip straight away and skips them for you. Swipe the mini player up to jump to your Home shortcuts."
+  },
+  {
+   "v": "3.22",
+   "d": "2026-12-18",
+   "t": "Buttons inside glass pills press in the pill's own shape",
+   "n": "Buttons inside glass pills press in the pill's own shape."
+  },
+  {
+   "v": "3.21",
+   "d": "2026-12-18",
+   "t": "Search squares each get their own pattern in their own colour",
+   "n": "Search squares each get their own pattern in their own colour."
+  },
+  {
+   "v": "3.20",
+   "d": "2026-12-18",
+   "t": "Share and the dots on playlists slide over next to download",
+   "n": "Share and the dots on playlists slide over next to download."
+  },
+  {
+   "v": "3.19",
+   "d": "2026-12-18",
+   "t": "The wallpaper no longer bounces to the music",
+   "n": "The wallpaper no longer bounces to the music."
+  },
+  {
+   "v": "3.18",
+   "d": "2026-12-18",
+   "t": "The small cover next to the title is gone for good",
+   "n": "The small cover next to the title is gone for good."
+  },
+  {
+   "v": "3.17",
+   "d": "2026-12-18",
+   "t": "Grain sits on top of pages now, so glass doesn't stretch it. Search squares get one more way to be found",
+   "n": "Grain sits on top of pages now, so glass doesn't stretch it. Search squares get one more way to be found."
+  },
+  {
+   "v": "3.16",
+   "d": "2026-12-18",
+   "t": "No more lyrics peeking out under the cover or the extra small cover",
+   "n": "No more lyrics peeking out under the cover or the extra small cover. Scrolling down the player keeps the ring instead of the old bar. Switch to video is now a button next to share."
+  },
+  {
+   "v": "3.15",
+   "d": "2026-12-18",
+   "t": "Wallpaper stays when you scroll down the player",
+   "n": "Wallpaper stays when you scroll down the player. Queue button left of the title, matching the save button. Video songs lose the extra small cover. Playlist preview never flashes."
+  },
+  {
+   "v": "3.14",
+   "d": "2026-12-18",
+   "t": "Pausing a song with a video no longer shrinks and scrambles the whole player",
+   "n": "Pausing a song with a video no longer shrinks and scrambles the whole player."
+  },
+  {
+   "v": "3.13",
+   "d": "2026-12-18",
+   "t": "Wallpaper page has a proper background. Hold a wallpaper to leave it out of Surprise me",
+   "n": "Wallpaper page has a proper background. Hold a wallpaper to leave it out of Surprise me."
+  },
+  {
+   "v": "3.12",
+   "d": "2026-12-18",
+   "t": "Skip and back are glass-shaped icons with no boxes. The short-video row on Home is gone",
+   "n": "Skip and back are glass-shaped icons with no boxes. The short-video row on Home is gone."
+  },
+  {
+   "v": "3.11",
+   "d": "2026-12-18",
+   "t": "Hides Classic Queer Albums cards and shelves",
+   "n": "Hides Classic Queer Albums cards and shelves."
+  },
+  {
+   "v": "3.10",
+   "d": "2026-12-18",
+   "t": "If a newer version comes out while one is waiting for a restart, it grabs the newer one instead of getting stuck",
+   "n": "If a newer version comes out while one is waiting for a restart, it grabs the newer one instead of getting stuck."
+  },
+  {
+   "v": "3.9",
+   "d": "2026-12-18",
+   "t": "No more blank strip at the top of Home when you scroll",
+   "n": "No more blank strip at the top of Home when you scroll."
+  },
+  {
+   "v": "3.8",
+   "d": "2026-12-18",
+   "t": "Home pills shrink their picture before it loads, so no flat sides",
+   "n": "Home pills shrink their picture before it loads, so no flat sides. Search squares found more ways. Video songs hide the small thumbnail. Pull the mini player down and the next song rises behind it. Jelly tab bar. Music pulse listens in more places."
+  },
+  {
+   "v": "3.7",
+   "d": "2026-12-18",
+   "t": "Lock-in is gone",
+   "n": "Lock-in is gone. Hold the player cover or a playlist/album cover to see it big: pinch or double-tap to zoom, drag down to close, save button."
+  },
+  {
+   "v": "3.6",
+   "d": "2026-12-17",
+   "t": "Playlist cover and name stay while you scroll; the header only fades once your songs reach the top",
+   "n": "Playlist cover and name stay while you scroll; the header only fades once your songs reach the top."
+  },
+  {
+   "v": "3.5",
+   "d": "2026-12-17",
+   "t": "Close arrow and playlist name in the player are gone for real, times move up into that space",
+   "n": "Close arrow and playlist name in the player are gone for real, times move up into that space. Songs with videos get the big cover and squircle bar. Black look tile is actually black."
+  },
+  {
+   "v": "3.4",
+   "d": "2026-12-17",
+   "t": "Playlist header (name, saves, buttons, play button) fully fades out when you scroll, so nothing sits over your songs",
+   "n": "Playlist header (name, saves, buttons, play button) fully fades out when you scroll, so nothing sits over your songs."
+  },
+  {
+   "v": "3.3",
+   "d": "2026-12-17",
+   "t": "Pills all squircles, skip/back glass is just the icon shape, preview stays gone, small shadows in the player …",
+   "n": "Pills all squircles, skip/back glass is just the icon shape, preview stays gone, small shadows in the player, background only moves with your finger, video songs keep the big cover and ring. New: background moves to the music, liquid tab bar, hold the cover for lock-in, pull the mini player down to skip, optional song-coloured pages."
+  },
+  {
+   "v": "3.2",
+   "d": "2026-12-17",
+   "t": "Pages clear the top when you scroll",
+   "n": "Pages clear the top when you scroll. Grainy gradients on the Search squares. Ring keeps its shape between songs. The lyric line in the player stays in its own box."
+  },
+  {
+   "v": "3.1",
+   "d": "2026-12-17",
+   "t": "Steady title on playlists",
+   "n": "Steady title on playlists. Buttons slide left where the preview was. Softer cover shadows. Skip and back icons made of glass. Ring back on songs with videos. 3D background always on, follows how you tilt the phone, and drifts more."
+  },
+  {
+   "v": "3.0",
+   "d": "2026-12-17",
+   "t": "Pills all the same shape",
+   "n": "Pills all the same shape. Softer word shadows, no smudge under headings. Clean top bar on playlists. Glass Queue. No preview button. Cover never over the title, bigger titles. No videos in the player. Ring and background follow your swipe. Glass skip buttons. Squircle covers everywhere."
+  },
+  {
+   "v": "2.9",
+   "d": "2026-12-17",
+   "t": "The card no longer covers the play button, and stays hidden until you scroll",
+   "n": "The card no longer covers the play button, and stays hidden until you scroll. Squircle cover and ring with matching corners. Glass play button. Centred playlist titles. Softer presses. See-through cards on themes, and no more thin line."
+  },
+  {
+   "v": "2.8",
+   "d": "2026-12-17",
+   "t": "Sharp covers when a pill zooms open",
+   "n": "Sharp covers when a pill zooms open. Bigger playlist covers. Darker mini player. Your background stays put when you scroll, with a clean top bar instead of the blur. Slight shadows on names and covers."
+  },
+  {
+   "v": "2.7",
+   "d": "2026-12-17",
+   "t": "Buttons now sink into the background with a real shadow instead of the droplet",
+   "n": "Buttons now sink into the background with a real shadow instead of the droplet. Pills on Home have no outline. The cards under the player start off screen. Shuffle, repeat and Connect follow your theme colour."
+  },
+  {
+   "v": "2.6",
+   "d": "2026-12-17",
+   "t": "Songs with a looping video no longer leave a black bar when you scroll, in the player or behind the lyrics card",
+   "n": "Songs with a looping video no longer leave a black bar when you scroll, in the player or behind the lyrics card. The bar at the top of the player is lighter and softer."
+  },
+  {
+   "v": "2.5",
+   "d": "2026-12-17",
+   "t": "Glass Queue, Connect and player cards",
+   "n": "Glass Queue, Connect and player cards. Pills zoom into the playlist by its cover. Grain wallpapers that follow your finger. Cover shadow, no more cut-off cover. Themes with your own gradients, including Oskar in black and red."
+  }
+ ]
+}
