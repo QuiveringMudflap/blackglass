@@ -1,8 +1,12 @@
 {
-  "version": "7.0",
-  "sha256": "62db91d19f2c9796779c6570bf403835dd094ec891aad7f2d8fef1e0c80ea993",
-  "notes": "- The left button in the player shows your stats for the song now. The queue still has its button at the bottom right\n- Stats: plays, time spent, first played, goodness, skips, and a bar for every month. Skips are counted from this version on\n- Tab bar: your own button always opens its page. After opening it from another tab it could get stuck, lit up on Home and only scrolling Home\n- Tab bar: the highlight goes straight to the page you tapped and stays there. No more jumping back first\n- Tab bar: the highlight stops at the ends of the bar and no longer shoots past them\n- Tab bar: your button's picture doesn't blink at every song and pause, and isn't see-through any more\n- Tab bar: two quick taps don't open the page twice\n- Tab bar: icons are easier to see over bright covers",
+  "version": "7.1",
+  "sha256": "54048756de393f2b297764b1b4a0e38f0c10da27dace96aab1a74341e03b85ea",
+  "notes": "- Your finger moves the living background now, not just its colour\n- Drag and the colours near your finger get pulled along. The whole background keeps drifting that way for a few seconds\n- Swipe fast and it flows faster for a moment, then calms down\n- Hold still and the colours part and slowly turn around your finger\n- It looks the same behind the glass chips and bars",
   "history": [
+    {
+      "version": "7.1",
+      "notes": "\n- Your finger moves the living background now, not just its colour\n- Drag and the colours near your finger get pulled along. The whole background keeps drifting that way for a few seconds\n- Swipe fast and it flows faster for a moment, then calms down\n- Hold still and the colours part and slowly turn around your finger\n- It looks the same behind the glass chips and bars"
+    },
     {
       "version": "7.0",
       "notes": "\n- The left button in the player shows your stats for the song now. The queue still has its button at the bottom right\n- Stats: plays, time spent, first played, goodness, skips, and a bar for every month. Skips are counted from this version on\n- Tab bar: your own button always opens its page. After opening it from another tab it could get stuck, lit up on Home and only scrolling Home\n- Tab bar: the highlight goes straight to the page you tapped and stays there. No more jumping back first\n- Tab bar: the highlight stops at the ends of the bar and no longer shoots past them\n- Tab bar: your button's picture doesn't blink at every song and pause, and isn't see-through any more\n- Tab bar: two quick taps don't open the page twice\n- Tab bar: icons are easier to see over bright covers"
@@ -58,10 +62,6 @@
     {
       "version": "5.7",
       "notes": "\n- Player window on Home: opens the player now. The little bars at the bottom right too.\n- Messages at the top of the screen: you can read all of it now, nothing gets cut off."
-    },
-    {
-      "version": "5.6",
-      "notes": "\n- Mirror on Home: always \"just a few of the best\" now, never another playlist.\n- The eye: swipe on Home and it opens as far as you swipe. Go back and it undoes. Let go past halfway and it opens the rest. Tapping still works.\n- The mouth: pull down at the top of the list to shut it, same way.\n- Library: she looks normal again. Only the text is fisheye, and it bulges more while you scroll.\n- Library list: shows all your playlists, not just the first 200.\n- Covers: they keep trying until they load, then stay saved on your phone. Playlists without their own picture get one too."
     }
   ]
 }
