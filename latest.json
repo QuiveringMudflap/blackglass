@@ -1,8 +1,12 @@
 {
-  "version": "8.1",
-  "sha256": "fccd6822af48c44679003423e5de3d2765a55158bf570a9b3e54c8d7f15ce1bc",
-  "notes": "- Menus are glass tiles now, like in Name & details: Create, the three dots, and the menu behind your picture\n- Name & details is one clean sheet, no more frame in a frame\n- Pop-ups are liquid glass, with a crying face when a song is unavailable\n- Settings are glass tiles too, and the list blurs away under the title\n- Fever Dream and Night Drive are in the archive. If you had one on, you're back on the normal look\n- The plugin is a quarter of the size now, so updates come in faster",
+  "version": "8.2",
+  "sha256": "971152ac11d51c44e4e05488c5db25c40868fe07fb1952f06bc1d1105d65e28e",
+  "notes": "- Stats: pick a year and there's a new line, Wrapped's way: that year's minutes counted the way Spotify Wrapped does it\n- Why the two were different: Wrapped stops on 15 November and leaves out everything under 30 seconds. The year above it runs to 31 December and has it all\n- Podcasts are in Wrapped's minutes too. Add your Spotify history once more and they're counted in that line",
   "history": [
+    {
+      "version": "8.2",
+      "notes": "\n- Stats: pick a year and there's a new line, Wrapped's way: that year's minutes counted the way Spotify Wrapped does it\n- Why the two were different: Wrapped stops on 15 November and leaves out everything under 30 seconds. The year above it runs to 31 December and has it all\n- Podcasts are in Wrapped's minutes too. Add your Spotify history once more and they're counted in that line"
+    },
     {
       "version": "8.1",
       "notes": "\n- Menus are glass tiles now, like in Name & details: Create, the three dots, and the menu behind your picture\n- Name & details is one clean sheet, no more frame in a frame\n- Pop-ups are liquid glass, with a crying face when a song is unavailable\n- Settings are glass tiles too, and the list blurs away under the title\n- Fever Dream and Night Drive are in the archive. If you had one on, you're back on the normal look\n- The plugin is a quarter of the size now, so updates come in faster"
@@ -58,10 +62,6 @@
     {
       "version": "6.8",
       "notes": "\n- The video button matches share and queue now: same thin lines, same size, same spacing\n- The music note that takes you back to the song is drawn the same way"
-    },
-    {
-      "version": "6.7",
-      "notes": "\n- Lyrics no longer run into the queue and save buttons. Both buttons sit level with the song's title now"
     }
   ]
 }
