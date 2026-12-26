@@ -29,6 +29,7 @@ Not made by or affiliated with Spotify.
 
 **Look**
 - Liquid glass on the tab bar, mini player, sheets, menus, buttons and cards
+- Spotify's menus in glass tiles: Create, the three dots, the side menu, and pop-ups that look sad when it's bad news
 - Looks (wallpapers for every page), accent colours and plain backgrounds, plus making your own look
 - Optional: every page takes its colours from the song that's playing
 - Glass squircle pills on Home, glass "new release" banners, grainy gradients on the Search category squares
@@ -134,7 +135,7 @@ Don't skip this part. Without it, Spotify won't open.
 
 ### Part 7: Add BlackGlass (phone)
 
-1. **[Download BlackGlass](https://raw.githubusercontent.com/QuiveringMudflap/blackglass/main/builds/BlackGlass-latest.dylib)** in Safari. That link is always the newest version. Older ones are in the [`builds`](builds) folder.
+1. **[Download BlackGlass](https://raw.githubusercontent.com/QuiveringMudflap/blackglass/main/builds/BlackGlass-latest.dylib)** in Safari. That link is always the newest version.
 2. In LiveContainer, open the **Tweaks** tab, tap **+** and choose **New folder**. Call it `BlackGlass`.
 3. Open that folder, tap **+**, choose **Import Tweak** and pick the `.dylib` you downloaded.
 4. Go back to **Apps**, hold down on Spotify, open its settings, tap **Tweak Folder** and choose `BlackGlass`.
@@ -229,11 +230,3 @@ There's no tracking, no analytics and no BlackGlass server. Your listening minut
 - **[KIF](https://github.com/kif-framework/KIF)**, a testing library. BlackGlass's backup way of opening the player makes a tap the way KIF does.
 
 These are separate projects. BlackGlass isn't affiliated with them.
-
-## Letters and pictures in Fever Dream
-
-Sedgwick Ave Display (Copyright Google Inc.) and Pirata One (Copyright Rodrigo Fuenzalida) are used as they are, under the [SIL Open Font License 1.1](https://openfontlicense.org). The chrome letters, the eye, the metal and the tags were made for this. The small writing in the pictures is set in Pinyon Script, Monsieur La Doulaise, Imperial Script, Playfair Display SC, Shippori Mincho, Share Tech Mono and Dela Gothic One, all under the same license. The people were made with an image generator: none of them exist.
-
-## Letters and pictures in Night Drive
-
-DotGothic16 (Copyright 2020 The DotGothic16 Project Authors) and Tilt Neon (Copyright 2019 The Tilt Project Authors) are in it with fewer characters than the originals, under the [SIL Open Font License 1.1](https://openfontlicense.org). The marker handwriting on the tapes, notes and labels was drawn for this, stroke by stroke, three times over for every letter. The clicks were made from scratch too. The rest of the writing in the pictures is set in DotGothic16, Tilt Neon, Barlow Condensed, Dela Gothic One, Reggae One, Neonderthaw and Share Tech Mono, all under the Open Font License, and in Yellowtail, under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). The car, the street and everything lying around in there were built and lit in Blender for this. Every shop, sign and brand in it is made up.
