@@ -1,8 +1,12 @@
 {
-  "version": "9.1",
-  "sha256": "7455dfedbccfb09c1b1310a9b45325a67458ad49a095b6b789d34b7d307f6d57",
-  "notes": "- Name & details is one piece of glass again, not three on top of each other, and nothing mirrors the title.\n- Edit playlist: songs no longer sit in boxes with the handles sticking out.\n- Add to this playlist: the same boxes are gone, so nothing gets cut off at the sides of the card.\n- Straight rows: a song that ends up too close to its neighbour on these pages gets put back in its place.",
+  "version": "9.2",
+  "sha256": "dfb45cf33cf896f94cca102f6855045efdaee5a4232551537b36de20f58f4393",
+  "notes": "- Song menu: scrolling fast no longer brings the old icons back on top of the new ones.\n- The right icon shows straight away when a row comes back into view.",
   "history": [
+    {
+      "version": "9.2",
+      "notes": "\n- Song menu: scrolling fast no longer brings the old icons back on top of the new ones.\n- The right icon shows straight away when a row comes back into view."
+    },
     {
       "version": "9.1",
       "notes": "\n- Name & details is one piece of glass again, not three on top of each other, and nothing mirrors the title.\n- Edit playlist: songs no longer sit in boxes with the handles sticking out.\n- Add to this playlist: the same boxes are gone, so nothing gets cut off at the sides of the card.\n- Straight rows: a song that ends up too close to its neighbour on these pages gets put back in its place."
@@ -58,10 +62,6 @@
     {
       "version": "7.8",
       "notes": "\n- Your streak: a ring round your picture on Home that fills up while you listen, with your days in a row under it. Tap the number for its page\n- One song a day keeps it alive, and two days off a month are forgiven\n- The wall: 7, 30, 100, 365, 730 and 1,000 days in a row each earn a record. Tap one and it plays the songs you loved in those days\n- More records for other things: 50,000 plays, one song a hundred times in a week, music in five countries\n- Eight rings to unlock, the longer the streak the better the ring\n- More days off the longer you last: three a month from 100 days, four from a year\n- Pop-ups inside the app: when you earn a record, use a day off, or are about to lose it all\n- Settings > Stats has the switches"
-    },
-    {
-      "version": "7.7",
-      "notes": "\n- Stats has four tabs now: Top, When, Habits and Finds\n- Top: who was your number one, month by month\n- When: every single day as a field of squares (tap one to go there), best day of the month, month and year, when music goes on and off, your longest sitting\n- Habits: what kind of listener you are, how songs come on and how they end, where in the world and on what device\n- Finds: this day in other years, songs you were obsessed with, songs you forgot about (with a button to play them all), songs that came back from the dead, songs that come in pairs, one song wonders, your 1,000th and 50,000th play\n- A button that takes you to a random day from your past\n- Most of this gets good once your Spotify history is in: Stats, all the way down, Add my Spotify history"
     }
   ]
 }

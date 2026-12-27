@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "9.2",
+   "d": "2026-12-27",
+   "t": "Spotify's old icons no longer show through the new ones in the song menu.",
+   "n": "- Song menu: scrolling fast no longer brings the old icons back on top of the new ones.\n- The right icon shows straight away when a row comes back into view."
+  },
+  {
    "v": "9.1",
    "d": "2026-12-27",
    "t": "Cleaner playlist pages: Name & details, Edit playlist and Add to this playlist.",
