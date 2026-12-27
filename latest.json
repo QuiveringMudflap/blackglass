@@ -1,8 +1,12 @@
 {
-  "version": "8.7",
-  "sha256": "15cc00a09ee9c8fa4eb7ad40fbe2571f344b9c9333c167d15ae69638e49df309",
-  "notes": "- New song menu icons: a paper plane, a ghost, a bin, a disco ball, a radio, a record and more, each modelled in 3D.\n- Three looks: candy, glass and chrome. Pick one in Settings at \"Song menu icons\". Flat brings the old ones back.\n- One card again: Go to album and Go to artists no longer have a gap between them.\n- Straight line: the Jam icon stands right under the others.\n- Reset goodness no longer has its top cut off when the menu opens.",
+  "version": "8.8",
+  "sha256": "624f1cd9d04978a2afcdc02285b3b34f15859a407bf1c3fb3dd935d1411d8dfb",
+  "notes": "- Done button: tick a playlist in \"Add to playlist\" and a Done button comes up. It adds the song and tells you when Spotify has said yes.\n- Add to playlist looks right: its search box is for finding a playlist again, not \"Search 2,439 songs\".\n- Song menu: rows no longer show up behind the song's cover and name when you scroll.",
   "history": [
+    {
+      "version": "8.8",
+      "notes": "\n- Done button: tick a playlist in \"Add to playlist\" and a Done button comes up. It adds the song and tells you when Spotify has said yes.\n- Add to playlist looks right: its search box is for finding a playlist again, not \"Search 2,439 songs\".\n- Song menu: rows no longer show up behind the song's cover and name when you scroll."
+    },
     {
       "version": "8.7",
       "notes": "\n- New song menu icons: a paper plane, a ghost, a bin, a disco ball, a radio, a record and more, each modelled in 3D.\n- Three looks: candy, glass and chrome. Pick one in Settings at \"Song menu icons\". Flat brings the old ones back.\n- One card again: Go to album and Go to artists no longer have a gap between them.\n- Straight line: the Jam icon stands right under the others.\n- Reset goodness no longer has its top cut off when the menu opens."
@@ -58,10 +62,6 @@
     {
       "version": "7.4",
       "notes": "\n- The music video button in the player sits a pixel lower and is sharper\n- The share icon is the same height as the two beside it now. The last fix for that never took"
-    },
-    {
-      "version": "7.3",
-      "notes": "\n- New: Stats, a button in the tab bar. Top songs, artists and albums, plays and minutes, for today, a week, any year or any two dates\n- Tap any song, artist or album in there for its own page: first play, every play, when you listen, how it ranks\n- When you listen as a 24 hour clock, your busiest weekday, streaks, biggest day, songs you repeated way too much, skips and shuffle\n- Genres, if you say yes to looking them up\n- New to you, skipped the most, and everything played lately\n- Share a picture of your stats\n- Adding your whole Spotify history now has clear steps, remembers when you asked, and tells you when to check your email. One card about it shows up once\n- History you add now counts play by play, with the hour and the day, instead of a total per month\n- The stats card in the player has a button for more on that song\n- Rewind is now called the recap. It's at the bottom of Stats"
     }
   ]
 }

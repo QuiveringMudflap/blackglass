@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "8.8",
+   "d": "2026-12-27",
+   "t": "Add to playlist has a Done button that really saves the song.",
+   "n": "- Done button: tick a playlist in \"Add to playlist\" and a Done button comes up. It adds the song and tells you when Spotify has said yes.\n- Add to playlist looks right: its search box is for finding a playlist again, not \"Search 2,439 songs\".\n- Song menu: rows no longer show up behind the song's cover and name when you scroll."
+  },
+  {
    "v": "8.7",
    "d": "2026-12-26",
    "t": "The song menu has real 3D icons now, in three looks you can switch between.",
