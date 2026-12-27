@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "9.0",
+   "d": "2026-12-27",
+   "t": "Adding songs to playlists should work again. BlackGlass was hiding Spotify's Done button.",
+   "n": "- Done button is back: tick a playlist, press Done, and Spotify saves the song itself. It was there all along, only invisible.\n- Quick add to playlist is off now, so \"Add to playlist\" opens Spotify's own page again. You can still turn it on in Settings, under Glass and movement."
+  },
+  {
    "v": "8.9",
    "d": "2026-12-27",
    "t": "Adding songs to playlists is rebuilt, and Home's shortcuts can sit in the middle at their normal size.",
