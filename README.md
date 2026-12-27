@@ -47,6 +47,7 @@ Not made by or affiliated with Spotify.
 - A streak: a flame with your days in a row, next to the filters on Home. The line round it fills while you listen, and long runs earn records for your wall
 - Smart shuffle: every song has a goodness number in a ring. Listening raises it, skipping early lowers it, and shuffle passes over the low ones. Every thousand adds a ring
 - What changed: every update explained in Settings, with a TLDR button
+- Back up settings: every choice in one file, for Files, AirDrop or a friend. Import shows what changes first and can be undone, and the last five copies are kept by themselves
 
 Everything can be switched on and off in BlackGlass settings.
 
@@ -193,7 +194,7 @@ That covers Spotify and BlackGlass too, since they live inside LiveContainer. If
 
 The report lists the shapes and sizes of what's on screen. It never includes your music, account or listening history.
 
-**Spotify won't open after an update:** open it two or three more times and BlackGlass will roll itself back. If it still won't open, go to LiveContainer's Tweaks tab, open the `BlackGlass` folder and delete the newest `.dylib`.
+**Spotify won't open after an update:** open it a few more times (up to five) and BlackGlass will roll itself back. If it still won't open, go to LiveContainer's Tweaks tab, open the `BlackGlass` folder and delete the newest `.dylib`.
 
 ---
 
