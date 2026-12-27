@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "9.1",
+   "d": "2026-12-27",
+   "t": "Cleaner playlist pages: Name & details, Edit playlist and Add to this playlist.",
+   "n": "- Name & details is one piece of glass again, not three on top of each other, and nothing mirrors the title.\n- Edit playlist: songs no longer sit in boxes with the handles sticking out.\n- Add to this playlist: the same boxes are gone, so nothing gets cut off at the sides of the card.\n- Straight rows: a song that ends up too close to its neighbour on these pages gets put back in its place."
+  },
+  {
    "v": "9.0",
    "d": "2026-12-27",
    "t": "Adding songs to playlists should work again. BlackGlass was hiding Spotify's Done button.",
