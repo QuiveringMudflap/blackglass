@@ -1,8 +1,12 @@
 {
-  "version": "8.8",
-  "sha256": "624f1cd9d04978a2afcdc02285b3b34f15859a407bf1c3fb3dd935d1411d8dfb",
-  "notes": "- Done button: tick a playlist in \"Add to playlist\" and a Done button comes up. It adds the song and tells you when Spotify has said yes.\n- Add to playlist looks right: its search box is for finding a playlist again, not \"Search 2,439 songs\".\n- Song menu: rows no longer show up behind the song's cover and name when you scroll.",
+  "version": "8.9",
+  "sha256": "789e896647fcd85c29ac57621b0fca59800f86aabdcbc56b4f3efc5489447796",
+  "notes": "- Add to playlist: in a song's menu it now opens a list of your playlists. Tap one and the song goes in, without Spotify's own page.\n- Added means added: it looks in the playlist afterwards, and only says so when the song is really there. If not, it says why.\n- Quick add to playlist is a switch in Settings, under Glass and movement. Off brings Spotify's page back.\n- Centred shortcuts: Home's pills in the middle at their normal size, with the suggestions hidden until you scroll. It's in Settings, under Home, Search and tabs.",
   "history": [
+    {
+      "version": "8.9",
+      "notes": "\n- Add to playlist: in a song's menu it now opens a list of your playlists. Tap one and the song goes in, without Spotify's own page.\n- Added means added: it looks in the playlist afterwards, and only says so when the song is really there. If not, it says why.\n- Quick add to playlist is a switch in Settings, under Glass and movement. Off brings Spotify's page back.\n- Centred shortcuts: Home's pills in the middle at their normal size, with the suggestions hidden until you scroll. It's in Settings, under Home, Search and tabs."
+    },
     {
       "version": "8.8",
       "notes": "\n- Done button: tick a playlist in \"Add to playlist\" and a Done button comes up. It adds the song and tells you when Spotify has said yes.\n- Add to playlist looks right: its search box is for finding a playlist again, not \"Search 2,439 songs\".\n- Song menu: rows no longer show up behind the song's cover and name when you scroll."
@@ -58,10 +62,6 @@
     {
       "version": "7.5",
       "notes": "\n- Home button: goes to Home again, not back to Stats. Search and Library too\n- Your history: every play sits at the hour it was where you were, also when you were travelling\n- Already added your Spotify history? Add it once more to get those hours right. Nothing counts double\n- It also keeps the country, the phone or computer, and how each song started and ended, for new stats that come next\n- Flying west no longer breaks your days in a row"
-    },
-    {
-      "version": "7.4",
-      "notes": "\n- The music video button in the player sits a pixel lower and is sharper\n- The share icon is the same height as the two beside it now. The last fix for that never took"
     }
   ]
 }

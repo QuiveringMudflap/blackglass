@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "8.9",
+   "d": "2026-12-27",
+   "t": "Adding songs to playlists is rebuilt, and Home's shortcuts can sit in the middle at their normal size.",
+   "n": "- Add to playlist: in a song's menu it now opens a list of your playlists. Tap one and the song goes in, without Spotify's own page.\n- Added means added: it looks in the playlist afterwards, and only says so when the song is really there. If not, it says why.\n- Quick add to playlist is a switch in Settings, under Glass and movement. Off brings Spotify's page back.\n- Centred shortcuts: Home's pills in the middle at their normal size, with the suggestions hidden until you scroll. It's in Settings, under Home, Search and tabs."
+  },
+  {
    "v": "8.8",
    "d": "2026-12-27",
    "t": "Add to playlist has a Done button that really saves the song.",
