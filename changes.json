@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "9.3",
+   "d": "2026-12-27",
+   "t": "Back up all your settings to a file, and safe mode no longer looks like it wiped them",
+   "n": "- New page in Settings, Back up settings: puts every switch, slider, look, font, wallpaper and tab in one file you can save, AirDrop or send to a friend\n- Import a file: shows exactly what will change before anything does, and can be undone\n- Keeps the last 5 copies by itself, one before every update\n- Include my stats: a switch, off by default. Stats changed by hand don't go back in\n- Files from older versions work, and a broken file changes nothing\n- Safe mode now says so at the top of Settings, with a button to leave it. Your switches show what you chose, also while it's on\n- Only crashes BlackGlass was part of count towards safe mode"
+  },
+  {
    "v": "9.2",
    "d": "2026-12-27",
    "t": "Spotify's old icons no longer show through the new ones in the song menu.",
