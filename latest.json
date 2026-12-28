@@ -1,8 +1,12 @@
 {
-  "version": "11.6",
-  "sha256": "a8348a8910de16e46f766be0bf637ccb821313bee7c8552a22aba542e9e897c3",
-  "notes": "- Hold two fingers: keep them still for a second on any screen. A picture and the screen report are copied, ready to paste.\n- Three fingers: still opens the settings, but doesn't save the screen anymore.\n- Glitch pictures: when the app finds something wrong, it takes a picture and circles the spot in red. It keeps the last 10.\n- Send all glitches at once: \"Send as files\" now sends the pictures along with the list.\n- Good to know: the pictures show what was on your screen, like song names. They stay on your phone until you send them.",
+  "version": "11.7",
+  "sha256": "85c8f927a99cae03c461f4c1234b425829887a39feea774f0f2f1419d53817be",
+  "notes": "- Most Played: you can scroll with your finger on the songs again. Swiping back from the edge works there too.\n- Two-finger picture: it now checks the picture before copying it, and tries two other ways if it comes out black.\n- Glitch pictures: same fix.",
   "history": [
+    {
+      "version": "11.7",
+      "notes": "\n- Most Played: you can scroll with your finger on the songs again. Swiping back from the edge works there too.\n- Two-finger picture: it now checks the picture before copying it, and tries two other ways if it comes out black.\n- Glitch pictures: same fix."
+    },
     {
       "version": "11.6",
       "notes": "\n- Hold two fingers: keep them still for a second on any screen. A picture and the screen report are copied, ready to paste.\n- Three fingers: still opens the settings, but doesn't save the screen anymore.\n- Glitch pictures: when the app finds something wrong, it takes a picture and circles the spot in red. It keeps the last 10.\n- Send all glitches at once: \"Send as files\" now sends the pictures along with the list.\n- Good to know: the pictures show what was on your screen, like song names. They stay on your phone until you send them."
@@ -58,10 +62,6 @@
     {
       "version": "10.3",
       "notes": "\n- Cheers - nothing comes up over them any more. If notifications are off, there's a line about it under the switch in Settings instead."
-    },
-    {
-      "version": "10.2",
-      "notes": "\n- Shuffle in the Queue - says \"Shuffle off\", \"Shuffle on\" or \"Smart shuffle\", and asks the player itself instead of going by a colour. Green with black is on, clear with white is off.\n- Repeat and Timer - the same. Repeat says off, all or one, and the timer shows what's left.\n- Share menu - no more blue square behind the search icon."
     }
   ]
 }

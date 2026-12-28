@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "11.7",
+   "d": "2026-12-28",
+   "t": "Most Played scrolls again, and the two-finger picture shouldn't come out black anymore.",
+   "n": "- Most Played: you can scroll with your finger on the songs again. Swiping back from the edge works there too.\n- Two-finger picture: it now checks the picture before copying it, and tries two other ways if it comes out black.\n- Glitch pictures: same fix."
+  },
+  {
    "v": "11.6",
    "d": "2026-12-28",
    "t": "Hold two fingers on a screen to copy a picture and the report. The glitch catcher takes pictures too.",
