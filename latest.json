@@ -1,8 +1,12 @@
 {
-  "version": "12.3",
-  "sha256": "f63156be52cae62641a1b8e3c210d59742a80068aba96ea4f3f98a13b83953b0",
-  "notes": "- Hidden bar inside the cover: tap or drag along the inside edge of the big cover to move through the song. The middle still flips to the next song, and holding still shows the cover big.\n- Little tutorial: the first time you open the big player it lights up the hidden bar and explains it. One tap closes it for good.\n- New in Settings: a switch for the hidden bar, and a button to see the tutorial again.\n- Mini player: the time disappears right when you let go of the progress bar.",
+  "version": "12.4",
+  "sha256": "9fc3a1d7adae5fea7d770828b909c5672a508eae8020c34d8c14003b70d0fc14",
+  "notes": "- Play button: you see the wallpaper's shapes through it again. A blur added behind it in 10.9 made it look frosted.\n- All other glass over the wallpaper: the same blur is gone there too.\n- Mini player: its glass is back to the shade it had before.",
   "history": [
+    {
+      "version": "12.4",
+      "notes": "\n- Play button: you see the wallpaper's shapes through it again. A blur added behind it in 10.9 made it look frosted.\n- All other glass over the wallpaper: the same blur is gone there too.\n- Mini player: its glass is back to the shade it had before."
+    },
     {
       "version": "12.3",
       "notes": "\n- Hidden bar inside the cover: tap or drag along the inside edge of the big cover to move through the song. The middle still flips to the next song, and holding still shows the cover big.\n- Little tutorial: the first time you open the big player it lights up the hidden bar and explains it. One tap closes it for good.\n- New in Settings: a switch for the hidden bar, and a button to see the tutorial again.\n- Mini player: the time disappears right when you let go of the progress bar."
@@ -58,10 +62,6 @@
     {
       "version": "11.0",
       "notes": "\n- Two keyboards - Settings > How it looks > Keyboard, then Apple's or Ours at the top\n- Ours looks like the iPhone's - same layout and sizes, the balloon over a pressed key, a smiley and a microphone underneath\n- Three looks to start from - iPhone, My theme or Bare, and every colour and size can still be changed\n- Real autocorrect - it goes by where your thumb landed, how common a word is and the word before it\n- It works in search - and it knows the artists and songs you've played, so it leaves those alone\n- Backspace undoes a fix - your word comes back and is never fixed again\n- Better suggestions - the word you're typing, the word that usually comes next, and your artists when you search\n- Apple's keyboard, dressed up - dark or light keys, with your theme or a colour behind them. iOS doesn't let apps recolour the keys themselves\n- Everything stays on your phone - the words it learns too"
-    },
-    {
-      "version": "10.9",
-      "notes": "\n- Playlist stats are back - saves, number of songs and hours show again, even with \"Remove unnecessary text\" on\n- Chat menu - rebuilt so BlackGlass leaves the buttons alone. Go to profile, Block and Delete chat should work now\n- Playlist menu - boxes and icons no longer vanish when you scroll it, and first letters aren't cut off\n- New menu icons - a pencil, a lock, people, a picture, an apple and a code tile, in candy, glass and chrome\n- Create cover art - no longer has a play count and a goodness ring, it's a button\n- Player cards - the background behind them is properly smooth now, and the artist card keeps its glass\n- Album songs - play counts show on albums\n- Album pages - no dark corners behind the cover, the cover isn't sliced when you scroll, shuffle and play move along, and the words are in the middle\n- Your name on a playlist - back in the middle under the title"
     }
   ]
 }

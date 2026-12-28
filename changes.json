@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "12.4",
+   "d": "2026-12-28",
+   "t": "The glass is clear again instead of frosted.",
+   "n": "- Play button: you see the wallpaper's shapes through it again. A blur added behind it in 10.9 made it look frosted.\n- All other glass over the wallpaper: the same blur is gone there too.\n- Mini player: its glass is back to the shade it had before."
+  },
+  {
    "v": "12.3",
    "d": "2026-12-28",
    "t": "The cover now has a hidden progress bar just inside its edge. The time in the mini player goes away as soon as you let go.",
