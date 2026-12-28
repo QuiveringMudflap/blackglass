@@ -45,7 +45,7 @@ Not made by or affiliated with Spotify.
 - The graph on it moves with your fingers, upright or on its side: slide through the years, pinch down to the hours of one day, hold to read. The rest of the page follows
 - Habits and finds: what kind of listener you are, songs you were obsessed with, songs you forgot, comebacks, this day in other years
 - A streak: a flame with your days in a row, next to the filters on Home. The line round it fills while you listen, and long runs earn records for your wall
-- Smart shuffle: every song has a goodness number in a ring. Listening raises it, skipping early lowers it, and shuffle passes over the low ones. Every thousand adds a ring, and gets the song confetti or a notification
+- Smart shuffle: every song has a goodness number in a ring. Listening raises it, skipping early lowers it, and shuffle passes over the low ones. Every thousand adds a ring, and gets the song confetti or a notification. Songs over 1,000 also give you levels, and every next thousand is worth double
 - What changed: every update explained in Settings, with a TLDR button
 - Back up settings: every choice in one file, for Files, AirDrop or a friend. Import shows what changes first and can be undone, and the last five copies are kept by themselves
 
