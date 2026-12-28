@@ -1,8 +1,12 @@
 {
-  "version": "12.9",
-  "sha256": "c5353ca64915875f98236f75eaa058f93cab365b05f6846b3aff4af396f82b68",
-  "notes": "- Home: the two chips now stand right behind the last filter that fits, with the same gap as the others. The rest of the filters are a swipe away.\n- Time chip: a bit smaller, with words the size of the filters.",
+  "version": "13.0",
+  "sha256": "acc5d48a253f5e9c4d89d7ffe0ba8c5b3e11af70a4cefc2d9e3929807d25be9c",
+  "notes": "- Mini player lyrics: undone the change from 12.0, so they work the way they did before. Long lines still come in parts.\n- Settings: the rows of a card no longer slide in one by one, which left gaps and overlaps between them.",
   "history": [
+    {
+      "version": "13.0",
+      "notes": "\n- Mini player lyrics: undone the change from 12.0, so they work the way they did before. Long lines still come in parts.\n- Settings: the rows of a card no longer slide in one by one, which left gaps and overlaps between them."
+    },
     {
       "version": "12.9",
       "notes": "\n- Home: the two chips now stand right behind the last filter that fits, with the same gap as the others. The rest of the filters are a swipe away.\n- Time chip: a bit smaller, with words the size of the filters."
@@ -58,10 +62,6 @@
     {
       "version": "11.6",
       "notes": "\n- Hold two fingers: keep them still for a second on any screen. A picture and the screen report are copied, ready to paste.\n- Three fingers: still opens the settings, but doesn't save the screen anymore.\n- Glitch pictures: when the app finds something wrong, it takes a picture and circles the spot in red. It keeps the last 10.\n- Send all glitches at once: \"Send as files\" now sends the pictures along with the list.\n- Good to know: the pictures show what was on your screen, like song names. They stay on your phone until you send them."
-    },
-    {
-      "version": "11.5",
-      "notes": "\n- Import a playlist: paste a link from Apple Music, YouTube or SoundCloud. It finds the songs on Spotify, shows you what it found, and makes the playlist.\n- Import a list: paste song names from anywhere, one on each line, and it does the same.\n- Pick first: tap a song to leave it out, name the playlist, or add the songs to one you already have.\n- Your own files: choose audio files from the Files app and play them in \"Your files\". They stay on this phone.\n- Where it is: \"Import your music\" at the bottom of Your Library, or Settings, Playlists and artists."
     }
   ]
 }

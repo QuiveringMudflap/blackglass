@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "13.0",
+   "d": "2026-12-28",
+   "t": "The mini player's lyrics are back to how they were, and the cards in Settings stay in one piece.",
+   "n": "- Mini player lyrics: undone the change from 12.0, so they work the way they did before. Long lines still come in parts.\n- Settings: the rows of a card no longer slide in one by one, which left gaps and overlaps between them."
+  },
+  {
    "v": "12.9",
    "d": "2026-12-28",
    "t": "The streak and the time no longer sit on top of the filters on Home.",
