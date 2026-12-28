@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "11.3",
+   "d": "2026-12-28",
+   "t": "BlackGlass now checks every page you open, fixes what it can by itself, and keeps one list of glitches you can send in one go.",
+   "n": "- It looks each page over once the page stands still: words that don't fit in their button, icons that aren't in the middle, glass inside glass, dark bars across the background. Those get put right on the spot\n- Pages nobody has checked: your theme and background, but no guessed glass. There's a switch for it under Something looks wrong, \"Only restyle checked pages\"\n- Send all glitches at once: a new row in Settings. Everything it found, plus every screen you held three fingers on, in one file. No more eleven screenshots\n- Hold three fingers on as many screens as you like, the last five are kept. \"Start a new list\" empties it after you've sent it\n- Only shapes, sizes and technical names are written down, never your music or messages, and it stays on your phone until you send it"
+  },
+  {
    "v": "11.2",
    "d": "2026-12-28",
    "t": "Most Played is sorted by your own plays, shuffle gets your best songs near the top, and a button that mixes a queue Spotify won't shuffle.",
