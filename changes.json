@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "11.4",
+   "d": "2026-12-28",
+   "t": "Most Played really shows sorted now, Shuffle and Repeat stop flashing, artist pages scroll back up, and no more jump between the 3D cover and the flat one.",
+   "n": "- Most Played: Spotify only puts fifty songs on the page at a time, so the order never got to show. It does now, and the rest joins in as you scroll down\n- Shuffle on is left alone: the app no longer restarts your music to put it in order while shuffle is on, or while you have songs in your own queue\n- Shuffle and Repeat in the Queue: they change once when you tap, and don't flash back and forth anymore\n- Artist pages: you can scroll back up. Albums, videos and the biography were being closed up by mistake while you scrolled, so they were missing too. Only the short videos are hidden now\n- 3D cover: the flat cover melts into the 3D one as you turn it, and back again when it lands. No more switch in a single frame\n- Tab bar: song names behind it melt into colour, like behind the small player\n- Search: no more big circles round the green checks\n- Side menu: scrolling it no longer puts a loose box over your profile\n- Spotify code page: the save button had two pieces of glass, now one\n- Messages like \"Copied\" have a solid background, so they're readable over buttons"
+  },
+  {
    "v": "11.3",
    "d": "2026-12-28",
    "t": "BlackGlass now checks every page you open, fixes what it can by itself, and keeps one list of glitches you can send in one go.",
