@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "10.2",
+   "d": "2026-12-28",
+   "t": "The Queue buttons now say if they're on or off.",
+   "n": "- Shuffle in the Queue - says \"Shuffle off\", \"Shuffle on\" or \"Smart shuffle\", and asks the player itself instead of going by a colour. Green with black is on, clear with white is off.\n- Repeat and Timer - the same. Repeat says off, all or one, and the timer shows what's left.\n- Share menu - no more blue square behind the search icon."
+  },
+  {
    "v": "10.1",
    "d": "2026-12-28",
    "t": "Playlist covers you can spin keep working, and a slider for how big they are.",

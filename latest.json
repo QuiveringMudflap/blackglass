@@ -1,8 +1,12 @@
 {
-  "version": "10.1",
-  "sha256": "5a73df914950e04cf4ff3ddc97f743f926a2845b6334e3fc4994d25530267c69",
-  "notes": "- 3D covers - fixed two ways they could stop working: leaving a page in the middle of a spin, and going back to a playlist you opened earlier.\n- Playlist cover size - a new slider under Playlists and artists, from small to nearly full width, with a little preview. Double-tap to put it back.",
+  "version": "10.2",
+  "sha256": "c7b1441c2a9dcb0bbe11d76cee0d3352ac7ea43454c9eeec9f10ea5fa143aa1c",
+  "notes": "- Shuffle in the Queue - says \"Shuffle off\", \"Shuffle on\" or \"Smart shuffle\", and asks the player itself instead of going by a colour. Green with black is on, clear with white is off.\n- Repeat and Timer - the same. Repeat says off, all or one, and the timer shows what's left.\n- Share menu - no more blue square behind the search icon.",
   "history": [
+    {
+      "version": "10.2",
+      "notes": "\n- Shuffle in the Queue - says \"Shuffle off\", \"Shuffle on\" or \"Smart shuffle\", and asks the player itself instead of going by a colour. Green with black is on, clear with white is off.\n- Repeat and Timer - the same. Repeat says off, all or one, and the timer shows what's left.\n- Share menu - no more blue square behind the search icon."
+    },
     {
       "version": "10.1",
       "notes": "\n- 3D covers - fixed two ways they could stop working: leaving a page in the middle of a spin, and going back to a playlist you opened earlier.\n- Playlist cover size - a new slider under Playlists and artists, from small to nearly full width, with a little preview. Double-tap to put it back."
@@ -58,10 +62,6 @@
     {
       "version": "8.8",
       "notes": "\n- Done button: tick a playlist in \"Add to playlist\" and a Done button comes up. It adds the song and tells you when Spotify has said yes.\n- Add to playlist looks right: its search box is for finding a playlist again, not \"Search 2,439 songs\".\n- Song menu: rows no longer show up behind the song's cover and name when you scroll."
-    },
-    {
-      "version": "8.7",
-      "notes": "\n- New song menu icons: a paper plane, a ghost, a bin, a disco ball, a radio, a record and more, each modelled in 3D.\n- Three looks: candy, glass and chrome. Pick one in Settings at \"Song menu icons\". Flat brings the old ones back.\n- One card again: Go to album and Go to artists no longer have a gap between them.\n- Straight line: the Jam icon stands right under the others.\n- Reset goodness no longer has its top cut off when the menu opens."
     }
   ]
 }
