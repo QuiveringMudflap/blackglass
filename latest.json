@@ -1,8 +1,12 @@
 {
-  "version": "11.4",
-  "sha256": "8ccdebc28b181f4c8847e44fbd65f83ccf9f1520edd8c5a4b129eb1b213ea8fe",
-  "notes": "- Most Played: Spotify only puts fifty songs on the page at a time, so the order never got to show. It does now, and the rest joins in as you scroll down\n- Shuffle on is left alone: the app no longer restarts your music to put it in order while shuffle is on, or while you have songs in your own queue\n- Shuffle and Repeat in the Queue: they change once when you tap, and don't flash back and forth anymore\n- Artist pages: you can scroll back up. Albums, videos and the biography were being closed up by mistake while you scrolled, so they were missing too. Only the short videos are hidden now\n- 3D cover: the flat cover melts into the 3D one as you turn it, and back again when it lands. No more switch in a single frame\n- Tab bar: song names behind it melt into colour, like behind the small player\n- Search: no more big circles round the green checks\n- Side menu: scrolling it no longer puts a loose box over your profile\n- Spotify code page: the save button had two pieces of glass, now one\n- Messages like \"Copied\" have a solid background, so they're readable over buttons",
+  "version": "11.5",
+  "sha256": "0bbec910cf372317e9f38711d0e7d64d89c654660ff170e98bb99a49d6820ecb",
+  "notes": "- Import a playlist: paste a link from Apple Music, YouTube or SoundCloud. It finds the songs on Spotify, shows you what it found, and makes the playlist.\n- Import a list: paste song names from anywhere, one on each line, and it does the same.\n- Pick first: tap a song to leave it out, name the playlist, or add the songs to one you already have.\n- Your own files: choose audio files from the Files app and play them in \"Your files\". They stay on this phone.\n- Where it is: \"Import your music\" at the bottom of Your Library, or Settings, Playlists and artists.",
   "history": [
+    {
+      "version": "11.5",
+      "notes": "\n- Import a playlist: paste a link from Apple Music, YouTube or SoundCloud. It finds the songs on Spotify, shows you what it found, and makes the playlist.\n- Import a list: paste song names from anywhere, one on each line, and it does the same.\n- Pick first: tap a song to leave it out, name the playlist, or add the songs to one you already have.\n- Your own files: choose audio files from the Files app and play them in \"Your files\". They stay on this phone.\n- Where it is: \"Import your music\" at the bottom of Your Library, or Settings, Playlists and artists."
+    },
     {
       "version": "11.4",
       "notes": "\n- Most Played: Spotify only puts fifty songs on the page at a time, so the order never got to show. It does now, and the rest joins in as you scroll down\n- Shuffle on is left alone: the app no longer restarts your music to put it in order while shuffle is on, or while you have songs in your own queue\n- Shuffle and Repeat in the Queue: they change once when you tap, and don't flash back and forth anymore\n- Artist pages: you can scroll back up. Albums, videos and the biography were being closed up by mistake while you scrolled, so they were missing too. Only the short videos are hidden now\n- 3D cover: the flat cover melts into the 3D one as you turn it, and back again when it lands. No more switch in a single frame\n- Tab bar: song names behind it melt into colour, like behind the small player\n- Search: no more big circles round the green checks\n- Side menu: scrolling it no longer puts a loose box over your profile\n- Spotify code page: the save button had two pieces of glass, now one\n- Messages like \"Copied\" have a solid background, so they're readable over buttons"
@@ -58,10 +62,6 @@
     {
       "version": "10.1",
       "notes": "\n- 3D covers - fixed two ways they could stop working: leaving a page in the middle of a spin, and going back to a playlist you opened earlier.\n- Playlist cover size - a new slider under Playlists and artists, from small to nearly full width, with a little preview. Double-tap to put it back."
-    },
-    {
-      "version": "10.0",
-      "notes": "\n- Plus menu - tap beside it or pull it down and it's gone. It can't come back by itself any more.\n- What's on Home - rebuilt to look like the rest of Settings. On means you see it, off means it's gone. What you had hidden stays hidden.\n- Remove unnecessary text - a new switch under Less clutter, off until you turn it on. Hides lines that only explain things, playlist descriptions, saves and hours, and \"Video\" in front of names."
     }
   ]
 }

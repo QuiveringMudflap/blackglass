@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "11.5",
+   "d": "2026-12-28",
+   "t": "Import your music works now: paste a link or a list and get a playlist, or add audio files from your phone.",
+   "n": "- Import a playlist: paste a link from Apple Music, YouTube or SoundCloud. It finds the songs on Spotify, shows you what it found, and makes the playlist.\n- Import a list: paste song names from anywhere, one on each line, and it does the same.\n- Pick first: tap a song to leave it out, name the playlist, or add the songs to one you already have.\n- Your own files: choose audio files from the Files app and play them in \"Your files\". They stay on this phone.\n- Where it is: \"Import your music\" at the bottom of Your Library, or Settings, Playlists and artists."
+  },
+  {
    "v": "11.4",
    "d": "2026-12-28",
    "t": "Most Played really shows sorted now, Shuffle and Repeat stop flashing, artist pages scroll back up, and no more jump between the 3D cover and the flat one.",
