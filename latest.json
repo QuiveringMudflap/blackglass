@@ -1,8 +1,12 @@
 {
-  "version": "11.8",
-  "sha256": "73a85ea8f7d713a286db7d4a9b2029b1a92f3e556b3e59584db5173961680bad",
-  "notes": "- Most Played: it doesn't jump back to Spotify's order anymore when you scroll or when the page loads more songs.\n- Further down: songs after the first 50 are in your order too. Before, those could show Spotify's order.",
+  "version": "11.9",
+  "sha256": "bde06b34055523f48296b0c8d9047ab70af0434c910db088bb571c832e08c5f8",
+  "notes": "- Send feedback: write what's broken or what you'd like in Settings, Help, then press Send. It opens on GitHub, filled in, and you post it there.\n- Good to know: you need a GitHub account and posts are public. Only your BlackGlass and iOS version are added.",
   "history": [
+    {
+      "version": "11.9",
+      "notes": "\n- Send feedback: write what's broken or what you'd like in Settings, Help, then press Send. It opens on GitHub, filled in, and you post it there.\n- Good to know: you need a GitHub account and posts are public. Only your BlackGlass and iOS version are added."
+    },
     {
       "version": "11.8",
       "notes": "\n- Most Played: it doesn't jump back to Spotify's order anymore when you scroll or when the page loads more songs.\n- Further down: songs after the first 50 are in your order too. Before, those could show Spotify's order."
@@ -58,10 +62,6 @@
     {
       "version": "10.5",
       "notes": "\n- Playlist cover size: Big and Huge now make room, with the name, the buttons and the songs moving down\n- Playlist cover size: the text in Settings lines up with the other rows\n- Credits card: the glass wakes up when the card fades in, with its bright edge like the Lyrics card\n- Glass in the player: what's behind it moves along with the wallpaper, soft instead of blocky\n- Stutters: each song's info is read once instead of over and over"
-    },
-    {
-      "version": "10.4",
-      "notes": "\n- Shuffle, Repeat and Timer: our own drawing and name on top of the glass, so nothing smears or doubles\n- Shuffle, Repeat and Timer: the colour, the drawing and the name always change together\n- Playing song: one card with one progress line, never two on top of each other\n- Songs: even gaps while the list is being shuffled, and all the handles in one line\n- Sheets: round corners from the first moment they open"
     }
   ]
 }
