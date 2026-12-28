@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "10.4",
+   "d": "2026-12-28",
+   "t": "the Queue is repaired: sharp buttons, one card for the playing song, even rows.",
+   "n": "- Shuffle, Repeat and Timer: our own drawing and name on top of the glass, so nothing smears or doubles\n- Shuffle, Repeat and Timer: the colour, the drawing and the name always change together\n- Playing song: one card with one progress line, never two on top of each other\n- Songs: even gaps while the list is being shuffled, and all the handles in one line\n- Sheets: round corners from the first moment they open"
+  },
+  {
    "v": "10.3",
    "d": "2026-12-28",
    "t": "The \"Notifications are off\" alert is gone.",

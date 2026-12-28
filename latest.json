@@ -1,8 +1,12 @@
 {
-  "version": "10.3",
-  "sha256": "e3d4feed8817962e1e7f18f940748f8205dd7b3c81b635851a2a97a6b86e0d28",
-  "notes": "- Cheers - nothing comes up over them any more. If notifications are off, there's a line about it under the switch in Settings instead.",
+  "version": "10.4",
+  "sha256": "acd6fd0f48e6a1caeed20908b540de2573e3a7c5deb41838ba203adae1ea6b95",
+  "notes": "- Shuffle, Repeat and Timer: our own drawing and name on top of the glass, so nothing smears or doubles\n- Shuffle, Repeat and Timer: the colour, the drawing and the name always change together\n- Playing song: one card with one progress line, never two on top of each other\n- Songs: even gaps while the list is being shuffled, and all the handles in one line\n- Sheets: round corners from the first moment they open",
   "history": [
+    {
+      "version": "10.4",
+      "notes": "\n- Shuffle, Repeat and Timer: our own drawing and name on top of the glass, so nothing smears or doubles\n- Shuffle, Repeat and Timer: the colour, the drawing and the name always change together\n- Playing song: one card with one progress line, never two on top of each other\n- Songs: even gaps while the list is being shuffled, and all the handles in one line\n- Sheets: round corners from the first moment they open"
+    },
     {
       "version": "10.3",
       "notes": "\n- Cheers - nothing comes up over them any more. If notifications are off, there's a line about it under the switch in Settings instead."
@@ -58,10 +62,6 @@
     {
       "version": "9.0",
       "notes": "\n- Done button is back: tick a playlist, press Done, and Spotify saves the song itself. It was there all along, only invisible.\n- Quick add to playlist is off now, so \"Add to playlist\" opens Spotify's own page again. You can still turn it on in Settings, under Glass and movement."
-    },
-    {
-      "version": "8.9",
-      "notes": "\n- Add to playlist: in a song's menu it now opens a list of your playlists. Tap one and the song goes in, without Spotify's own page.\n- Added means added: it looks in the playlist afterwards, and only says so when the song is really there. If not, it says why.\n- Quick add to playlist is a switch in Settings, under Glass and movement. Off brings Spotify's page back.\n- Centred shortcuts: Home's pills in the middle at their normal size, with the suggestions hidden until you scroll. It's in Settings, under Home, Search and tabs."
     }
   ]
 }
