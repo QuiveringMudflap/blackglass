@@ -1,8 +1,12 @@
 {
-  "version": "13.1",
-  "sha256": "4b80dc5ded934d748a799080bb47c412e0726e160f04482a1cb69a5e1a4961be",
-  "notes": "- Home: with the streak and today's time up top, the filters now scroll until the last one is fully clear of them.\n- Artist pages: \"See more\" sits lower, so it no longer touches the last song.",
+  "version": "13.2",
+  "sha256": "aec6d2f8475204c22f8174a1e248088f26662e43d578ef9930751e708c054f09",
+  "notes": "- Prism: a new living look. Blurry light that drifts and splits into rainbow, on black, with soft grain. It's first in the list in Settings > Theme > Living.\n- Prism song: the same thing in the colours of whatever is playing.\n- Offline: no more strip along the bottom. A small Offline chip shows over the mini player for a few seconds instead.\n- Mini player bar: when you let go, the dot, the time and the thick line go at the same moment.\n- Pressed songs: a song you hold down lights up softly instead of turning black.",
   "history": [
+    {
+      "version": "13.2",
+      "notes": "\n- Prism: a new living look. Blurry light that drifts and splits into rainbow, on black, with soft grain. It's first in the list in Settings > Theme > Living.\n- Prism song: the same thing in the colours of whatever is playing.\n- Offline: no more strip along the bottom. A small Offline chip shows over the mini player for a few seconds instead.\n- Mini player bar: when you let go, the dot, the time and the thick line go at the same moment.\n- Pressed songs: a song you hold down lights up softly instead of turning black."
+    },
     {
       "version": "13.1",
       "notes": "\n- Home: with the streak and today's time up top, the filters now scroll until the last one is fully clear of them.\n- Artist pages: \"See more\" sits lower, so it no longer touches the last song."
@@ -58,10 +62,6 @@
     {
       "version": "11.8",
       "notes": "\n- Most Played: it doesn't jump back to Spotify's order anymore when you scroll or when the page loads more songs.\n- Further down: songs after the first 50 are in your order too. Before, those could show Spotify's order."
-    },
-    {
-      "version": "11.7",
-      "notes": "\n- Most Played: you can scroll with your finger on the songs again. Swiping back from the edge works there too.\n- Two-finger picture: it now checks the picture before copying it, and tries two other ways if it comes out black.\n- Glitch pictures: same fix."
     }
   ]
 }

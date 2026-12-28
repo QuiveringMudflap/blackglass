@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "13.2",
+   "d": "2026-12-28",
+   "t": "A new moving background called Prism, no more \"You're offline\" strip, and the mini player's bar lets go all at once.",
+   "n": "- Prism: a new living look. Blurry light that drifts and splits into rainbow, on black, with soft grain. It's first in the list in Settings > Theme > Living.\n- Prism song: the same thing in the colours of whatever is playing.\n- Offline: no more strip along the bottom. A small Offline chip shows over the mini player for a few seconds instead.\n- Mini player bar: when you let go, the dot, the time and the thick line go at the same moment.\n- Pressed songs: a song you hold down lights up softly instead of turning black."
+  },
+  {
    "v": "13.1",
    "d": "2026-12-28",
    "t": "The filters on Home scroll all the way again, and \"See more\" on artist pages has room above it.",
