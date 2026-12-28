@@ -1,8 +1,12 @@
 {
-  "version": "9.4",
-  "sha256": "7ed9374b846dc52e704a1634f182092ae0e3b7cbcb6f792b564f48a098785b15",
-  "notes": "- Confetti and a happy pop-up when a song reaches 1,000 goodness, and again at every next thousand. Tap it to open that song's page\n- If Spotify isn't on screen, your phone sends a notification with the cover instead\n- See a cheer: a button in Settings, under Smart shuffle, that shows you one right away\n- Every song gets it once per thousand, and songs already over it stay quiet until their next one\n- Switch it off with Cheer at 1,000 goodness",
+  "version": "9.5",
+  "sha256": "b5b4e58cd198c481f6fccf2176dfa8915c517fe227c1db8d4b7d6ea23b434e90",
+  "notes": "- Levels: a song at 1,000 goodness is worth 1 level, 2,000 is 2, 3,000 is 4, 4,000 is 8, doubling every time. Skipping a song later never costs you a level\n- Your level is on the Stats page with a name to go with it. Tap it for the songs it comes from and the ones that are nearly there\n- Crazier cheers: cannons from 2,000, more shaking from 3,000, and from 4,000 the whole screen with rays and fireworks, growing with every thousand\n- On the lock screen too: from 3,000 the notification keeps going off a few more times, up to five extra\n- See a cheer lets you pick how many thousands to look at",
   "history": [
+    {
+      "version": "9.5",
+      "notes": "\n- Levels: a song at 1,000 goodness is worth 1 level, 2,000 is 2, 3,000 is 4, 4,000 is 8, doubling every time. Skipping a song later never costs you a level\n- Your level is on the Stats page with a name to go with it. Tap it for the songs it comes from and the ones that are nearly there\n- Crazier cheers: cannons from 2,000, more shaking from 3,000, and from 4,000 the whole screen with rays and fireworks, growing with every thousand\n- On the lock screen too: from 3,000 the notification keeps going off a few more times, up to five extra\n- See a cheer lets you pick how many thousands to look at"
+    },
     {
       "version": "9.4",
       "notes": "\n- Confetti and a happy pop-up when a song reaches 1,000 goodness, and again at every next thousand. Tap it to open that song's page\n- If Spotify isn't on screen, your phone sends a notification with the cover instead\n- See a cheer: a button in Settings, under Smart shuffle, that shows you one right away\n- Every song gets it once per thousand, and songs already over it stay quiet until their next one\n- Switch it off with Cheer at 1,000 goodness"
@@ -58,10 +62,6 @@
     {
       "version": "8.1",
       "notes": "\n- Menus are glass tiles now, like in Name & details: Create, the three dots, and the menu behind your picture\n- Name & details is one clean sheet, no more frame in a frame\n- Pop-ups are liquid glass, with a crying face when a song is unavailable\n- Settings are glass tiles too, and the list blurs away under the title\n- Fever Dream and Night Drive are in the archive. If you had one on, you're back on the normal look\n- The plugin is a quarter of the size now, so updates come in faster"
-    },
-    {
-      "version": "8.0",
-      "notes": "\n- Fixed: filter chips could get stuck tiny, like in your Library\n- Streak sits next to the Home chips now. Your picture is clean again\n- Streak rewards are gone. The wall stays, and everybody gets two days off a month\n- Goodness rings: more colours as the number goes up, and a second ring from 1,000\n- Skip faster, lose more goodness: five levels within 10 seconds. The skip button counts too now\n- Sort by goodness: a song that's in the playlist more than once shows only once\n- Gone: the lonely little queue icon next to the song title\n- Gone: goodness and plays on your own profile in Spotify's settings"
     }
   ]
 }

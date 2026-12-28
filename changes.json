@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "9.5",
+   "d": "2026-12-28",
+   "t": "You have a level now, and cheers go crazier with every thousand",
+   "n": "- Levels: a song at 1,000 goodness is worth 1 level, 2,000 is 2, 3,000 is 4, 4,000 is 8, doubling every time. Skipping a song later never costs you a level\n- Your level is on the Stats page with a name to go with it. Tap it for the songs it comes from and the ones that are nearly there\n- Crazier cheers: cannons from 2,000, more shaking from 3,000, and from 4,000 the whole screen with rays and fireworks, growing with every thousand\n- On the lock screen too: from 3,000 the notification keeps going off a few more times, up to five extra\n- See a cheer lets you pick how many thousands to look at"
+  },
+  {
    "v": "9.4",
    "d": "2026-12-28",
    "t": "Songs that cross 1,000 goodness get a party",
