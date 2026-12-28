@@ -1,8 +1,12 @@
 {
-  "version": "12.5",
-  "sha256": "1499c458899ba67e098140450470caeb79bf3cd5203ec6fd450ef30ed310d11e",
-  "notes": "- Volume boost: a slider in Settings, Big player. Goes from off to 300%, and you hear it while you drag. Loud peaks are eased down so they don't crackle.\n- Good to know: songs that are already loud gain less. It doesn't work on other speakers over Connect.\n- Careful: above 150% it can hurt your ears in headphones.\n- Hidden bar: now just the line of a small square in the middle of the cover. Inside and outside that line, the cover works as always.\n- Tutorial: shows once more, with the new size.\n- Streak page: the line under the big ring is gone once today counts.",
+  "version": "12.6",
+  "sha256": "f7cf96d2455225c6ff25ef84ad1fd2930567e224cd55ca1786f1dce6ef6ad98c",
+  "notes": "- Skipping: the next song starts at the beginning. A jump meant for the song before could land on the new one.\n- Double-tap at the side of the cover: just touching the progress bar no longer moves the song. You have to drag it, or hold it for a moment.\n- Hidden bar in the cover: gone, and its tutorial and settings too.\n- Music videos: a video that starts by itself no longer brings back the old player with the old progress bar. You get the cover and the ring, and the video button shows the video when you want it.",
   "history": [
+    {
+      "version": "12.6",
+      "notes": "\n- Skipping: the next song starts at the beginning. A jump meant for the song before could land on the new one.\n- Double-tap at the side of the cover: just touching the progress bar no longer moves the song. You have to drag it, or hold it for a moment.\n- Hidden bar in the cover: gone, and its tutorial and settings too.\n- Music videos: a video that starts by itself no longer brings back the old player with the old progress bar. You get the cover and the ring, and the video button shows the video when you want it."
+    },
     {
       "version": "12.5",
       "notes": "\n- Volume boost: a slider in Settings, Big player. Goes from off to 300%, and you hear it while you drag. Loud peaks are eased down so they don't crackle.\n- Good to know: songs that are already loud gain less. It doesn't work on other speakers over Connect.\n- Careful: above 150% it can hurt your ears in headphones.\n- Hidden bar: now just the line of a small square in the middle of the cover. Inside and outside that line, the cover works as always.\n- Tutorial: shows once more, with the new size.\n- Streak page: the line under the big ring is gone once today counts."
@@ -58,10 +62,6 @@
     {
       "version": "11.2",
       "notes": "\n- Most Played: opens with your most played song on top, all time, highest first. The number is the same \"N plays\" you already see on each row. Songs you've never played are at the bottom\n- Playing in that order: tap a song and the next one is the one under it. The big play button starts at the top. Shuffle works as before\n- Sort menu on that playlist: there's a \"Your plays\" choice. Pick any other order and it stays that way until you pick Your plays again\n- Nothing is changed on Spotify itself: the order only exists in the app, and every other playlist is left alone\n- Best ones near the top: this replaces \"Bring back the best ones\". While you shuffle a playlist, every few songs one of its best is put next. The higher its goodness, the more often\n- Queue: when you've queued five songs or more and shuffle is on, there's a \"Mix these\" button beside Clear. Spotify always plays songs you queued yourself in order, so this empties the queue and puts them back mixed\n- Find the playing song: on Most Played it jumps straight to it"
-    },
-    {
-      "version": "11.1",
-      "notes": "\n- Filters: no more second edge inside the glass while you press one\n- Song rows: a song you tapped no longer keeps a solid black box behind it\n- Spotify code page: new look, with a big rounded cover, its colours glowing behind it, and a glass Save to photos button that fits its words. The big 3D icon over the cover is gone\n- Three dots menu: pressing a row in the middle of a card lights it up, instead of cutting a square dark box out of it\n- Side menu: Your Premium has a box like the rest, and the round spot behind New message no longer sticks out\n- Back arrow: in the middle of its circle on Spotify's Settings page too\n- Title bars: a page like Recents no longer has a solid bar with a hard edge at the top. It fades out\n- Queue: Clear is level with the title\n- New message: Cancel fits in its button, and Search has a box\n- Chats: message cards and the typing box are glass, and a long name no longer gets cut off\n- Round buttons: no glass circle inside another glass circle\n- Mini player: song names behind it melt into colour, instead of showing as mirrored letters"
     }
   ]
 }
