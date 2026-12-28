@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "12.1",
+   "d": "2026-12-28",
+   "t": "The clear glass is back on the mini player and the tab bar, and nothing takes glass away by itself anymore.",
+   "n": "- Mini player and tab bar: real glass again. A blur that was put under it made it look flat and grey.\n- New pages: they get glass right away again, instead of waiting until they're checked.\n- Glitch catcher: it doesn't remove glass anymore. It only writes that down."
+  },
+  {
    "v": "12.0",
    "d": "2026-12-28",
    "t": "Tidier album pages, a readable clock on white covers, and no more ghost lyric in the mini player.",

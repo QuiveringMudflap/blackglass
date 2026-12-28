@@ -1,8 +1,12 @@
 {
-  "version": "12.0",
-  "sha256": "31fbb0c8b5597c53a06fd2872549b3eaaba879bc70b708751d72c31ba6369e9e",
-  "notes": "- Album songs: the name, artist and your plays are spaced evenly, and the ring doesn't touch the number under it.\n- Pressing the playing song: no more square light sticking out around the round shape.\n- Clock and battery: a soft shadow behind them when a big cover is up there, so you can read them on white.\n- Mini player lyrics: the old line disappears before it reaches the song's name.\n- Plus button: no glass circle, so it matches the buttons beside it.",
+  "version": "12.1",
+  "sha256": "2a1dff1f652a5b0995a6c8f0b6fda7574a9419423536464950baf35a35abaf93",
+  "notes": "- Mini player and tab bar: real glass again. A blur that was put under it made it look flat and grey.\n- New pages: they get glass right away again, instead of waiting until they're checked.\n- Glitch catcher: it doesn't remove glass anymore. It only writes that down.",
   "history": [
+    {
+      "version": "12.1",
+      "notes": "\n- Mini player and tab bar: real glass again. A blur that was put under it made it look flat and grey.\n- New pages: they get glass right away again, instead of waiting until they're checked.\n- Glitch catcher: it doesn't remove glass anymore. It only writes that down."
+    },
     {
       "version": "12.0",
       "notes": "\n- Album songs: the name, artist and your plays are spaced evenly, and the ring doesn't touch the number under it.\n- Pressing the playing song: no more square light sticking out around the round shape.\n- Clock and battery: a soft shadow behind them when a big cover is up there, so you can read them on white.\n- Mini player lyrics: the old line disappears before it reaches the song's name.\n- Plus button: no glass circle, so it matches the buttons beside it."
@@ -58,10 +62,6 @@
     {
       "version": "10.7",
       "notes": "\n- Queue: the three lines you drag by are inside the card, all in one spot\n- Queue: changing shuffle swaps the names cleanly, no more two songs through each other\n- Queue: no more grey slivers in the corners\n- Albums: the cover follows your cover size, like playlists\n- Albums: a second way to find the songs, so they get their play counts\n- Search: the search bar is one clean shape\n- Mini player lyrics: a line that's too long is cut in half, and the next part shows when it's sung\n- Name & details: the extra frame is gone, and Cancel and Save aren't smeared any more\n- Add to this playlist: no box round the dots, no dark blue lines, glass on Search and behind its search page"
-    },
-    {
-      "version": "10.6",
-      "notes": "\n- Freeze: big playlist covers no longer touch the list's own margin, which Spotify kept changing back forever\n- Big and Huge covers: the name, the buttons and the songs are moved down another way\n- Safety: if a page ever keeps moving by itself, BlackGlass leaves it alone"
     }
   ]
 }
