@@ -1,8 +1,12 @@
 {
-  "version": "12.8",
-  "sha256": "af0c48bbdd0cbde4155ce19987eb911f44dc6834d07d004bf6fadf3aabc3fc58",
-  "notes": "- Time listened today: 3h 1m instead of 3:01. Under an hour it's just the minutes, like 42m.",
+  "version": "12.9",
+  "sha256": "c5353ca64915875f98236f75eaa058f93cab365b05f6846b3aff4af396f82b68",
+  "notes": "- Home: the two chips now stand right behind the last filter that fits, with the same gap as the others. The rest of the filters are a swipe away.\n- Time chip: a bit smaller, with words the size of the filters.",
   "history": [
+    {
+      "version": "12.9",
+      "notes": "\n- Home: the two chips now stand right behind the last filter that fits, with the same gap as the others. The rest of the filters are a swipe away.\n- Time chip: a bit smaller, with words the size of the filters."
+    },
     {
       "version": "12.8",
       "notes": "\n- Time listened today: 3h 1m instead of 3:01. Under an hour it's just the minutes, like 42m."
@@ -58,10 +62,6 @@
     {
       "version": "11.5",
       "notes": "\n- Import a playlist: paste a link from Apple Music, YouTube or SoundCloud. It finds the songs on Spotify, shows you what it found, and makes the playlist.\n- Import a list: paste song names from anywhere, one on each line, and it does the same.\n- Pick first: tap a song to leave it out, name the playlist, or add the songs to one you already have.\n- Your own files: choose audio files from the Files app and play them in \"Your files\". They stay on this phone.\n- Where it is: \"Import your music\" at the bottom of Your Library, or Settings, Playlists and artists."
-    },
-    {
-      "version": "11.4",
-      "notes": "\n- Most Played: Spotify only puts fifty songs on the page at a time, so the order never got to show. It does now, and the rest joins in as you scroll down\n- Shuffle on is left alone: the app no longer restarts your music to put it in order while shuffle is on, or while you have songs in your own queue\n- Shuffle and Repeat in the Queue: they change once when you tap, and don't flash back and forth anymore\n- Artist pages: you can scroll back up. Albums, videos and the biography were being closed up by mistake while you scrolled, so they were missing too. Only the short videos are hidden now\n- 3D cover: the flat cover melts into the 3D one as you turn it, and back again when it lands. No more switch in a single frame\n- Tab bar: song names behind it melt into colour, like behind the small player\n- Search: no more big circles round the green checks\n- Side menu: scrolling it no longer puts a loose box over your profile\n- Spotify code page: the save button had two pieces of glass, now one\n- Messages like \"Copied\" have a solid background, so they're readable over buttons"
     }
   ]
 }

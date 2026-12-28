@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "12.9",
+   "d": "2026-12-28",
+   "t": "The streak and the time no longer sit on top of the filters on Home.",
+   "n": "- Home: the two chips now stand right behind the last filter that fits, with the same gap as the others. The rest of the filters are a swipe away.\n- Time chip: a bit smaller, with words the size of the filters."
+  },
+  {
    "v": "12.8",
    "d": "2026-12-28",
    "t": "The time next to your streak now reads like 3h 1m.",
