@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "9.8",
+   "d": "2026-12-28",
+   "t": "Likes don't count for levels any more, albums show play counts, and you can make a song's history disappear",
+   "n": "- Levels: the 25 goodness from a like is left out, so only listening gets you there\n- New scale: 1,000 is 1 level, 2,000 is 2, 3,000 is 4, and 4,000 or more is 8. That's the most one song can give\n- Forget this song: a button at the bottom of a song's page in Stats. Its plays, goodness and levels go away\n- Albums: the world's play count belongs on every song. Songs you've played more than once also show your own plays and goodness"
+  },
+  {
    "v": "9.7",
    "d": "2026-12-28",
    "t": "The secret worlds are far more detailed, covers come back quicker, and the ring finally does something",
