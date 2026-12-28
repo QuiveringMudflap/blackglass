@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "9.6",
+   "d": "2026-12-28",
+   "t": "Playlist and album covers are 3D now. Grab one and spin it",
+   "n": "- Drag a cover sideways and it turns with your finger, any way you like. Rest your finger on it for a moment first and you can start up or down too, so scrolling still works\n- Let go and it coasts a little, then slowly drifts back to the front\n- There's something on the back. Every playlist keeps its own\n- Playlist cover thickness: a dial of its own in Settings, from paper to brick\n- Switch it off with Covers you can spin"
+  },
+  {
    "v": "9.5",
    "d": "2026-12-28",
    "t": "You have a level now, and cheers go crazier with every thousand",

@@ -1,8 +1,12 @@
 {
-  "version": "9.5",
-  "sha256": "b5b4e58cd198c481f6fccf2176dfa8915c517fe227c1db8d4b7d6ea23b434e90",
-  "notes": "- Levels: a song at 1,000 goodness is worth 1 level, 2,000 is 2, 3,000 is 4, 4,000 is 8, doubling every time. Skipping a song later never costs you a level\n- Your level is on the Stats page with a name to go with it. Tap it for the songs it comes from and the ones that are nearly there\n- Crazier cheers: cannons from 2,000, more shaking from 3,000, and from 4,000 the whole screen with rays and fireworks, growing with every thousand\n- On the lock screen too: from 3,000 the notification keeps going off a few more times, up to five extra\n- See a cheer lets you pick how many thousands to look at",
+  "version": "9.6",
+  "sha256": "091eb016e60e68ab34cce23016ea927802450a526f382a3629a0db9368cb2958",
+  "notes": "- Drag a cover sideways and it turns with your finger, any way you like. Rest your finger on it for a moment first and you can start up or down too, so scrolling still works\n- Let go and it coasts a little, then slowly drifts back to the front\n- There's something on the back. Every playlist keeps its own\n- Playlist cover thickness: a dial of its own in Settings, from paper to brick\n- Switch it off with Covers you can spin",
   "history": [
+    {
+      "version": "9.6",
+      "notes": "\n- Drag a cover sideways and it turns with your finger, any way you like. Rest your finger on it for a moment first and you can start up or down too, so scrolling still works\n- Let go and it coasts a little, then slowly drifts back to the front\n- There's something on the back. Every playlist keeps its own\n- Playlist cover thickness: a dial of its own in Settings, from paper to brick\n- Switch it off with Covers you can spin"
+    },
     {
       "version": "9.5",
       "notes": "\n- Levels: a song at 1,000 goodness is worth 1 level, 2,000 is 2, 3,000 is 4, 4,000 is 8, doubling every time. Skipping a song later never costs you a level\n- Your level is on the Stats page with a name to go with it. Tap it for the songs it comes from and the ones that are nearly there\n- Crazier cheers: cannons from 2,000, more shaking from 3,000, and from 4,000 the whole screen with rays and fireworks, growing with every thousand\n- On the lock screen too: from 3,000 the notification keeps going off a few more times, up to five extra\n- See a cheer lets you pick how many thousands to look at"
@@ -58,10 +62,6 @@
     {
       "version": "8.2",
       "notes": "\n- Stats: pick a year and there's a new line, Wrapped's way: that year's minutes counted the way Spotify Wrapped does it\n- Why the two were different: Wrapped stops on 15 November and leaves out everything under 30 seconds. The year above it runs to 31 December and has it all\n- Podcasts are in Wrapped's minutes too. Add your Spotify history once more and they're counted in that line"
-    },
-    {
-      "version": "8.1",
-      "notes": "\n- Menus are glass tiles now, like in Name & details: Create, the three dots, and the menu behind your picture\n- Name & details is one clean sheet, no more frame in a frame\n- Pop-ups are liquid glass, with a crying face when a song is unavailable\n- Settings are glass tiles too, and the list blurs away under the title\n- Fever Dream and Night Drive are in the archive. If you had one on, you're back on the normal look\n- The plugin is a quarter of the size now, so updates come in faster"
     }
   ]
 }
