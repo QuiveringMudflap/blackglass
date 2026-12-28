@@ -1,8 +1,12 @@
 {
-  "version": "11.7",
-  "sha256": "85c8f927a99cae03c461f4c1234b425829887a39feea774f0f2f1419d53817be",
-  "notes": "- Most Played: you can scroll with your finger on the songs again. Swiping back from the edge works there too.\n- Two-finger picture: it now checks the picture before copying it, and tries two other ways if it comes out black.\n- Glitch pictures: same fix.",
+  "version": "11.8",
+  "sha256": "73a85ea8f7d713a286db7d4a9b2029b1a92f3e556b3e59584db5173961680bad",
+  "notes": "- Most Played: it doesn't jump back to Spotify's order anymore when you scroll or when the page loads more songs.\n- Further down: songs after the first 50 are in your order too. Before, those could show Spotify's order.",
   "history": [
+    {
+      "version": "11.8",
+      "notes": "\n- Most Played: it doesn't jump back to Spotify's order anymore when you scroll or when the page loads more songs.\n- Further down: songs after the first 50 are in your order too. Before, those could show Spotify's order."
+    },
     {
       "version": "11.7",
       "notes": "\n- Most Played: you can scroll with your finger on the songs again. Swiping back from the edge works there too.\n- Two-finger picture: it now checks the picture before copying it, and tries two other ways if it comes out black.\n- Glitch pictures: same fix."
@@ -58,10 +62,6 @@
     {
       "version": "10.4",
       "notes": "\n- Shuffle, Repeat and Timer: our own drawing and name on top of the glass, so nothing smears or doubles\n- Shuffle, Repeat and Timer: the colour, the drawing and the name always change together\n- Playing song: one card with one progress line, never two on top of each other\n- Songs: even gaps while the list is being shuffled, and all the handles in one line\n- Sheets: round corners from the first moment they open"
-    },
-    {
-      "version": "10.3",
-      "notes": "\n- Cheers - nothing comes up over them any more. If notifications are off, there's a line about it under the switch in Settings instead."
     }
   ]
 }
