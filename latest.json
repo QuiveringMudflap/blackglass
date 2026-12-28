@@ -1,8 +1,12 @@
 {
-  "version": "10.2",
-  "sha256": "c7b1441c2a9dcb0bbe11d76cee0d3352ac7ea43454c9eeec9f10ea5fa143aa1c",
-  "notes": "- Shuffle in the Queue - says \"Shuffle off\", \"Shuffle on\" or \"Smart shuffle\", and asks the player itself instead of going by a colour. Green with black is on, clear with white is off.\n- Repeat and Timer - the same. Repeat says off, all or one, and the timer shows what's left.\n- Share menu - no more blue square behind the search icon.",
+  "version": "10.3",
+  "sha256": "e3d4feed8817962e1e7f18f940748f8205dd7b3c81b635851a2a97a6b86e0d28",
+  "notes": "- Cheers - nothing comes up over them any more. If notifications are off, there's a line about it under the switch in Settings instead.",
   "history": [
+    {
+      "version": "10.3",
+      "notes": "\n- Cheers - nothing comes up over them any more. If notifications are off, there's a line about it under the switch in Settings instead."
+    },
     {
       "version": "10.2",
       "notes": "\n- Shuffle in the Queue - says \"Shuffle off\", \"Shuffle on\" or \"Smart shuffle\", and asks the player itself instead of going by a colour. Green with black is on, clear with white is off.\n- Repeat and Timer - the same. Repeat says off, all or one, and the timer shows what's left.\n- Share menu - no more blue square behind the search icon."
@@ -58,10 +62,6 @@
     {
       "version": "8.9",
       "notes": "\n- Add to playlist: in a song's menu it now opens a list of your playlists. Tap one and the song goes in, without Spotify's own page.\n- Added means added: it looks in the playlist afterwards, and only says so when the song is really there. If not, it says why.\n- Quick add to playlist is a switch in Settings, under Glass and movement. Off brings Spotify's page back.\n- Centred shortcuts: Home's pills in the middle at their normal size, with the suggestions hidden until you scroll. It's in Settings, under Home, Search and tabs."
-    },
-    {
-      "version": "8.8",
-      "notes": "\n- Done button: tick a playlist in \"Add to playlist\" and a Done button comes up. It adds the song and tells you when Spotify has said yes.\n- Add to playlist looks right: its search box is for finding a playlist again, not \"Search 2,439 songs\".\n- Song menu: rows no longer show up behind the song's cover and name when you scroll."
     }
   ]
 }

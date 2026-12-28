@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "10.3",
+   "d": "2026-12-28",
+   "t": "The \"Notifications are off\" alert is gone.",
+   "n": "- Cheers - nothing comes up over them any more. If notifications are off, there's a line about it under the switch in Settings instead."
+  },
+  {
    "v": "10.2",
    "d": "2026-12-28",
    "t": "The Queue buttons now say if they're on or off.",
