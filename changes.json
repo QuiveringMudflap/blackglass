@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "10.8",
+   "d": "2026-12-28",
+   "t": "a keyboard of your own, in the colours of your theme. Turn it on in Settings, Keyboard.",
+   "n": "- Keyboard: off until you switch it on, then it's used everywhere in Spotify\n- Keyboard: matches your theme and changes along with it\n- Keyboard: your own colours for the keys, letters, background and highlight\n- Keyboard: glass, solid, outline or no keys, with sliders for how solid, outline, corners, spacing, height and letter size\n- Keyboard: four fonts, three ways a key reacts, haptics, click sound and a number row\n- Keyboard: suggestions, typo fixing, accents when you hold a letter, and hold space to move the cursor\n- Keyboard: the smiley key brings Apple's keyboard back for emoji, swiping and dictation"
+  },
+  {
    "v": "10.7",
    "d": "2026-12-28",
    "t": "Queue and sheets cleaned up, album covers get big too, and long lyrics split in half.",
