@@ -1,8 +1,12 @@
 {
-  "version": "9.6",
-  "sha256": "091eb016e60e68ab34cce23016ea927802450a526f382a3629a0db9368cb2958",
-  "notes": "- Drag a cover sideways and it turns with your finger, any way you like. Rest your finger on it for a moment first and you can start up or down too, so scrolling still works\n- Let go and it coasts a little, then slowly drifts back to the front\n- There's something on the back. Every playlist keeps its own\n- Playlist cover thickness: a dial of its own in Settings, from paper to brick\n- Switch it off with Covers you can spin",
+  "version": "9.7",
+  "sha256": "05d4bf9922b7f99625e99b3fa6c82f76e15329dc9d173584f891e90c695580e5",
+  "notes": "- All three worlds redrawn. Look closely, also below the ground and under the water\n- Covers are back at the front in about a second and a half. A flick still sends them round\n- The ring closes at 30 minutes a day, with a slider in Settings from 10 minutes to 4 hours\n- Every 7 rings you close earn an extra day off, on top of the 2 a month. They keep until you need one\n- The worlds are drawn as sharp as your phone can manage without lagging",
   "history": [
+    {
+      "version": "9.7",
+      "notes": "\n- All three worlds redrawn. Look closely, also below the ground and under the water\n- Covers are back at the front in about a second and a half. A flick still sends them round\n- The ring closes at 30 minutes a day, with a slider in Settings from 10 minutes to 4 hours\n- Every 7 rings you close earn an extra day off, on top of the 2 a month. They keep until you need one\n- The worlds are drawn as sharp as your phone can manage without lagging"
+    },
     {
       "version": "9.6",
       "notes": "\n- Drag a cover sideways and it turns with your finger, any way you like. Rest your finger on it for a moment first and you can start up or down too, so scrolling still works\n- Let go and it coasts a little, then slowly drifts back to the front\n- There's something on the back. Every playlist keeps its own\n- Playlist cover thickness: a dial of its own in Settings, from paper to brick\n- Switch it off with Covers you can spin"
@@ -58,10 +62,6 @@
     {
       "version": "8.3",
       "notes": "\n- What changed page. Settings > Updates > What changed has every update with everything that was in it, and a TLDR button on each one.\n- Songs no longer queue themselves. Smart shuffle was putting songs far over 100 back in the queue. That's now a switch in Settings, off by default.\n- Settings look like before. The bright glass bubbles are gone, and the close button is a plain cross again.\n- Three rings and up. Every thousand goodness adds a ring: two from 1,000, three from 2,000, four from 3,000. The ones inside stay full.\n- Plays on albums. Album pages should show the plays and your own plays on every song again. The goodness ring only shows for songs you've played.\n- Glass on the side of the cover. The glimmer now runs over the edge too when the cover turns, at any thickness.\n- Big shortcuts without spikes. A new switch puts big Home shortcuts in the middle of the first screen and hides the rest until you scroll.\n- The streak no longer lies on top of the Home filters. They stay still while it sits next to them.\n- A different font for each kind of text. Titles, names and small text can each have their own. Off by default, and you can pick all three.\n- A Stats icon for every icon set, a rising line, so it no longer looks like Library.\n- All the player backgrounds. Four of them were missing from the ones that come by on their own.\n- Your covers in the tutorials. They show the albums you play the most.\n- No short videos in Search, not even for a second.\n- The song credits page is no longer cut off at the bottom.\n- Less stutter. A font file was being opened over and over while you scrolled."
-    },
-    {
-      "version": "8.2",
-      "notes": "\n- Stats: pick a year and there's a new line, Wrapped's way: that year's minutes counted the way Spotify Wrapped does it\n- Why the two were different: Wrapped stops on 15 November and leaves out everything under 30 seconds. The year above it runs to 31 December and has it all\n- Podcasts are in Wrapped's minutes too. Add your Spotify history once more and they're counted in that line"
     }
   ]
 }
