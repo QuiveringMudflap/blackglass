@@ -1,8 +1,12 @@
 {
-  "version": "12.7",
-  "sha256": "ec18ab22618c3ebbb26441a3e94be183b5ca0820265114e815a710b4f516caed",
-  "notes": "- Time listened today: a small chip next to the streak, in hours and minutes, like 3:01. It goes up while music plays and starts at 0:00 each day.\n- Tap it to open your stats.\n- New in Settings: a switch to hide it, right under Streak on Home.",
+  "version": "12.8",
+  "sha256": "af0c48bbdd0cbde4155ce19987eb911f44dc6834d07d004bf6fadf3aabc3fc58",
+  "notes": "- Time listened today: 3h 1m instead of 3:01. Under an hour it's just the minutes, like 42m.",
   "history": [
+    {
+      "version": "12.8",
+      "notes": "\n- Time listened today: 3h 1m instead of 3:01. Under an hour it's just the minutes, like 42m."
+    },
     {
       "version": "12.7",
       "notes": "\n- Time listened today: a small chip next to the streak, in hours and minutes, like 3:01. It goes up while music plays and starts at 0:00 each day.\n- Tap it to open your stats.\n- New in Settings: a switch to hide it, right under Streak on Home."
@@ -58,10 +62,6 @@
     {
       "version": "11.4",
       "notes": "\n- Most Played: Spotify only puts fifty songs on the page at a time, so the order never got to show. It does now, and the rest joins in as you scroll down\n- Shuffle on is left alone: the app no longer restarts your music to put it in order while shuffle is on, or while you have songs in your own queue\n- Shuffle and Repeat in the Queue: they change once when you tap, and don't flash back and forth anymore\n- Artist pages: you can scroll back up. Albums, videos and the biography were being closed up by mistake while you scrolled, so they were missing too. Only the short videos are hidden now\n- 3D cover: the flat cover melts into the 3D one as you turn it, and back again when it lands. No more switch in a single frame\n- Tab bar: song names behind it melt into colour, like behind the small player\n- Search: no more big circles round the green checks\n- Side menu: scrolling it no longer puts a loose box over your profile\n- Spotify code page: the save button had two pieces of glass, now one\n- Messages like \"Copied\" have a solid background, so they're readable over buttons"
-    },
-    {
-      "version": "11.3",
-      "notes": "\n- It looks each page over once the page stands still: words that don't fit in their button, icons that aren't in the middle, glass inside glass, dark bars across the background. Those get put right on the spot\n- Pages nobody has checked: your theme and background, but no guessed glass. There's a switch for it under Something looks wrong, \"Only restyle checked pages\"\n- Send all glitches at once: a new row in Settings. Everything it found, plus every screen you held three fingers on, in one file. No more eleven screenshots\n- Hold three fingers on as many screens as you like, the last five are kept. \"Start a new list\" empties it after you've sent it\n- Only shapes, sizes and technical names are written down, never your music or messages, and it stays on your phone until you send it"
     }
   ]
 }
