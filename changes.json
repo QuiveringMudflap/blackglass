@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "11.6",
+   "d": "2026-12-28",
+   "t": "Hold two fingers on a screen to copy a picture and the report. The glitch catcher takes pictures too.",
+   "n": "- Hold two fingers: keep them still for a second on any screen. A picture and the screen report are copied, ready to paste.\n- Three fingers: still opens the settings, but doesn't save the screen anymore.\n- Glitch pictures: when the app finds something wrong, it takes a picture and circles the spot in red. It keeps the last 10.\n- Send all glitches at once: \"Send as files\" now sends the pictures along with the list.\n- Good to know: the pictures show what was on your screen, like song names. They stay on your phone until you send them."
+  },
+  {
    "v": "11.5",
    "d": "2026-12-28",
    "t": "Import your music works now: paste a link or a list and get a playlist, or add audio files from your phone.",

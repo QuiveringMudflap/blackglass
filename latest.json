@@ -1,8 +1,12 @@
 {
-  "version": "11.5",
-  "sha256": "0bbec910cf372317e9f38711d0e7d64d89c654660ff170e98bb99a49d6820ecb",
-  "notes": "- Import a playlist: paste a link from Apple Music, YouTube or SoundCloud. It finds the songs on Spotify, shows you what it found, and makes the playlist.\n- Import a list: paste song names from anywhere, one on each line, and it does the same.\n- Pick first: tap a song to leave it out, name the playlist, or add the songs to one you already have.\n- Your own files: choose audio files from the Files app and play them in \"Your files\". They stay on this phone.\n- Where it is: \"Import your music\" at the bottom of Your Library, or Settings, Playlists and artists.",
+  "version": "11.6",
+  "sha256": "a8348a8910de16e46f766be0bf637ccb821313bee7c8552a22aba542e9e897c3",
+  "notes": "- Hold two fingers: keep them still for a second on any screen. A picture and the screen report are copied, ready to paste.\n- Three fingers: still opens the settings, but doesn't save the screen anymore.\n- Glitch pictures: when the app finds something wrong, it takes a picture and circles the spot in red. It keeps the last 10.\n- Send all glitches at once: \"Send as files\" now sends the pictures along with the list.\n- Good to know: the pictures show what was on your screen, like song names. They stay on your phone until you send them.",
   "history": [
+    {
+      "version": "11.6",
+      "notes": "\n- Hold two fingers: keep them still for a second on any screen. A picture and the screen report are copied, ready to paste.\n- Three fingers: still opens the settings, but doesn't save the screen anymore.\n- Glitch pictures: when the app finds something wrong, it takes a picture and circles the spot in red. It keeps the last 10.\n- Send all glitches at once: \"Send as files\" now sends the pictures along with the list.\n- Good to know: the pictures show what was on your screen, like song names. They stay on your phone until you send them."
+    },
     {
       "version": "11.5",
       "notes": "\n- Import a playlist: paste a link from Apple Music, YouTube or SoundCloud. It finds the songs on Spotify, shows you what it found, and makes the playlist.\n- Import a list: paste song names from anywhere, one on each line, and it does the same.\n- Pick first: tap a song to leave it out, name the playlist, or add the songs to one you already have.\n- Your own files: choose audio files from the Files app and play them in \"Your files\". They stay on this phone.\n- Where it is: \"Import your music\" at the bottom of Your Library, or Settings, Playlists and artists."
@@ -58,10 +62,6 @@
     {
       "version": "10.2",
       "notes": "\n- Shuffle in the Queue - says \"Shuffle off\", \"Shuffle on\" or \"Smart shuffle\", and asks the player itself instead of going by a colour. Green with black is on, clear with white is off.\n- Repeat and Timer - the same. Repeat says off, all or one, and the timer shows what's left.\n- Share menu - no more blue square behind the search icon."
-    },
-    {
-      "version": "10.1",
-      "notes": "\n- 3D covers - fixed two ways they could stop working: leaving a page in the middle of a spin, and going back to a playlist you opened earlier.\n- Playlist cover size - a new slider under Playlists and artists, from small to nearly full width, with a little preview. Double-tap to put it back."
     }
   ]
 }
