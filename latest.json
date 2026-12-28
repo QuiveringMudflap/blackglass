@@ -1,8 +1,12 @@
 {
-  "version": "10.6",
-  "sha256": "66ca181b4a7b4edbb47addb26d252333d9798a46c4cb789c5c31e6ad1d529ef1",
-  "notes": "- Freeze: big playlist covers no longer touch the list's own margin, which Spotify kept changing back forever\n- Big and Huge covers: the name, the buttons and the songs are moved down another way\n- Safety: if a page ever keeps moving by itself, BlackGlass leaves it alone",
+  "version": "10.7",
+  "sha256": "b83ae8d2888e6bcaf7ae4db9a30caefe9f573ec7a52043cde85c8fc35a1a4c6d",
+  "notes": "- Queue: the three lines you drag by are inside the card, all in one spot\n- Queue: changing shuffle swaps the names cleanly, no more two songs through each other\n- Queue: no more grey slivers in the corners\n- Albums: the cover follows your cover size, like playlists\n- Albums: a second way to find the songs, so they get their play counts\n- Search: the search bar is one clean shape\n- Mini player lyrics: a line that's too long is cut in half, and the next part shows when it's sung\n- Name & details: the extra frame is gone, and Cancel and Save aren't smeared any more\n- Add to this playlist: no box round the dots, no dark blue lines, glass on Search and behind its search page",
   "history": [
+    {
+      "version": "10.7",
+      "notes": "\n- Queue: the three lines you drag by are inside the card, all in one spot\n- Queue: changing shuffle swaps the names cleanly, no more two songs through each other\n- Queue: no more grey slivers in the corners\n- Albums: the cover follows your cover size, like playlists\n- Albums: a second way to find the songs, so they get their play counts\n- Search: the search bar is one clean shape\n- Mini player lyrics: a line that's too long is cut in half, and the next part shows when it's sung\n- Name & details: the extra frame is gone, and Cancel and Save aren't smeared any more\n- Add to this playlist: no box round the dots, no dark blue lines, glass on Search and behind its search page"
+    },
     {
       "version": "10.6",
       "notes": "\n- Freeze: big playlist covers no longer touch the list's own margin, which Spotify kept changing back forever\n- Big and Huge covers: the name, the buttons and the songs are moved down another way\n- Safety: if a page ever keeps moving by itself, BlackGlass leaves it alone"
@@ -58,10 +62,6 @@
     {
       "version": "9.3",
       "notes": "\n- New page in Settings, Back up settings: puts every switch, slider, look, font, wallpaper and tab in one file you can save, AirDrop or send to a friend\n- Import a file: shows exactly what will change before anything does, and can be undone\n- Keeps the last 5 copies by itself, one before every update\n- Include my stats: a switch, off by default. Stats changed by hand don't go back in\n- Files from older versions work, and a broken file changes nothing\n- Safe mode now says so at the top of Settings, with a button to leave it. Your switches show what you chose, also while it's on\n- Only crashes BlackGlass was part of count towards safe mode"
-    },
-    {
-      "version": "9.2",
-      "notes": "\n- Song menu: scrolling fast no longer brings the old icons back on top of the new ones.\n- The right icon shows straight away when a row comes back into view."
     }
   ]
 }

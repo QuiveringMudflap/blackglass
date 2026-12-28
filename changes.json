@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "10.7",
+   "d": "2026-12-28",
+   "t": "Queue and sheets cleaned up, album covers get big too, and long lyrics split in half.",
+   "n": "- Queue: the three lines you drag by are inside the card, all in one spot\n- Queue: changing shuffle swaps the names cleanly, no more two songs through each other\n- Queue: no more grey slivers in the corners\n- Albums: the cover follows your cover size, like playlists\n- Albums: a second way to find the songs, so they get their play counts\n- Search: the search bar is one clean shape\n- Mini player lyrics: a line that's too long is cut in half, and the next part shows when it's sung\n- Name & details: the extra frame is gone, and Cancel and Save aren't smeared any more\n- Add to this playlist: no box round the dots, no dark blue lines, glass on Search and behind its search page"
+  },
+  {
    "v": "10.6",
    "d": "2026-12-28",
    "t": "fixes the freeze when you open a playlist.",
