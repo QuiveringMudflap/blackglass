@@ -1,8 +1,12 @@
 {
-  "version": "10.0",
-  "sha256": "c4c6d2ba67c1738ebec713af44d898e02eda920c4063f8126bebd3d8492e6375",
-  "notes": "- Plus menu - tap beside it or pull it down and it's gone. It can't come back by itself any more.\n- What's on Home - rebuilt to look like the rest of Settings. On means you see it, off means it's gone. What you had hidden stays hidden.\n- Remove unnecessary text - a new switch under Less clutter, off until you turn it on. Hides lines that only explain things, playlist descriptions, saves and hours, and \"Video\" in front of names.",
+  "version": "10.1",
+  "sha256": "5a73df914950e04cf4ff3ddc97f743f926a2845b6334e3fc4994d25530267c69",
+  "notes": "- 3D covers - fixed two ways they could stop working: leaving a page in the middle of a spin, and going back to a playlist you opened earlier.\n- Playlist cover size - a new slider under Playlists and artists, from small to nearly full width, with a little preview. Double-tap to put it back.",
   "history": [
+    {
+      "version": "10.1",
+      "notes": "\n- 3D covers - fixed two ways they could stop working: leaving a page in the middle of a spin, and going back to a playlist you opened earlier.\n- Playlist cover size - a new slider under Playlists and artists, from small to nearly full width, with a little preview. Double-tap to put it back."
+    },
     {
       "version": "10.0",
       "notes": "\n- Plus menu - tap beside it or pull it down and it's gone. It can't come back by itself any more.\n- What's on Home - rebuilt to look like the rest of Settings. On means you see it, off means it's gone. What you had hidden stays hidden.\n- Remove unnecessary text - a new switch under Less clutter, off until you turn it on. Hides lines that only explain things, playlist descriptions, saves and hours, and \"Video\" in front of names."
@@ -58,10 +62,6 @@
     {
       "version": "8.7",
       "notes": "\n- New song menu icons: a paper plane, a ghost, a bin, a disco ball, a radio, a record and more, each modelled in 3D.\n- Three looks: candy, glass and chrome. Pick one in Settings at \"Song menu icons\". Flat brings the old ones back.\n- One card again: Go to album and Go to artists no longer have a gap between them.\n- Straight line: the Jam icon stands right under the others.\n- Reset goodness no longer has its top cut off when the menu opens."
-    },
-    {
-      "version": "8.6",
-      "notes": "\n- Quick open: Home shows right away, the way you left it, while Spotify wakes up behind it. Works from the second start on.\n- Tap early: a pill you tap before Spotify is ready lights up and opens as soon as it can.\n- Song menu in colour: every action has its own colour behind the icon, so you find it without reading.\n- Song menu in groups: share and save, remove, queue, jam and radio, album and artist each sit together on one calm card.\n- Movie start is skipped while Quick open is on. Turn Quick open off in Settings to get it back."
     }
   ]
 }

@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "10.1",
+   "d": "2026-12-28",
+   "t": "Playlist covers you can spin keep working, and a slider for how big they are.",
+   "n": "- 3D covers - fixed two ways they could stop working: leaving a page in the middle of a spin, and going back to a playlist you opened earlier.\n- Playlist cover size - a new slider under Playlists and artists, from small to nearly full width, with a little preview. Double-tap to put it back."
+  },
+  {
    "v": "10.0",
    "d": "2026-12-28",
    "t": "The plus menu closes and stays closed, a new \"What's on Home\" page, and a switch that removes text you don't need.",
