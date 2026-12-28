@@ -1,8 +1,12 @@
 {
-  "version": "10.4",
-  "sha256": "acd6fd0f48e6a1caeed20908b540de2573e3a7c5deb41838ba203adae1ea6b95",
-  "notes": "- Shuffle, Repeat and Timer: our own drawing and name on top of the glass, so nothing smears or doubles\n- Shuffle, Repeat and Timer: the colour, the drawing and the name always change together\n- Playing song: one card with one progress line, never two on top of each other\n- Songs: even gaps while the list is being shuffled, and all the handles in one line\n- Sheets: round corners from the first moment they open",
+  "version": "10.5",
+  "sha256": "e40186120f86068c49b2bad61f45c806e3ffdaf84d81e0af8cd51beca0077757",
+  "notes": "- Playlist cover size: Big and Huge now make room, with the name, the buttons and the songs moving down\n- Playlist cover size: the text in Settings lines up with the other rows\n- Credits card: the glass wakes up when the card fades in, with its bright edge like the Lyrics card\n- Glass in the player: what's behind it moves along with the wallpaper, soft instead of blocky\n- Stutters: each song's info is read once instead of over and over",
   "history": [
+    {
+      "version": "10.5",
+      "notes": "\n- Playlist cover size: Big and Huge now make room, with the name, the buttons and the songs moving down\n- Playlist cover size: the text in Settings lines up with the other rows\n- Credits card: the glass wakes up when the card fades in, with its bright edge like the Lyrics card\n- Glass in the player: what's behind it moves along with the wallpaper, soft instead of blocky\n- Stutters: each song's info is read once instead of over and over"
+    },
     {
       "version": "10.4",
       "notes": "\n- Shuffle, Repeat and Timer: our own drawing and name on top of the glass, so nothing smears or doubles\n- Shuffle, Repeat and Timer: the colour, the drawing and the name always change together\n- Playing song: one card with one progress line, never two on top of each other\n- Songs: even gaps while the list is being shuffled, and all the handles in one line\n- Sheets: round corners from the first moment they open"
@@ -58,10 +62,6 @@
     {
       "version": "9.1",
       "notes": "\n- Name & details is one piece of glass again, not three on top of each other, and nothing mirrors the title.\n- Edit playlist: songs no longer sit in boxes with the handles sticking out.\n- Add to this playlist: the same boxes are gone, so nothing gets cut off at the sides of the card.\n- Straight rows: a song that ends up too close to its neighbour on these pages gets put back in its place."
-    },
-    {
-      "version": "9.0",
-      "notes": "\n- Done button is back: tick a playlist, press Done, and Spotify saves the song itself. It was there all along, only invisible.\n- Quick add to playlist is off now, so \"Add to playlist\" opens Spotify's own page again. You can still turn it on in Settings, under Glass and movement."
     }
   ]
 }

@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "10.5",
+   "d": "2026-12-28",
+   "t": "Big and Huge playlist covers really get bigger, the Credits card is live glass, and less stutter.",
+   "n": "- Playlist cover size: Big and Huge now make room, with the name, the buttons and the songs moving down\n- Playlist cover size: the text in Settings lines up with the other rows\n- Credits card: the glass wakes up when the card fades in, with its bright edge like the Lyrics card\n- Glass in the player: what's behind it moves along with the wallpaper, soft instead of blocky\n- Stutters: each song's info is read once instead of over and over"
+  },
+  {
    "v": "10.4",
    "d": "2026-12-28",
    "t": "the Queue is repaired: sharp buttons, one card for the playing song, even rows.",
