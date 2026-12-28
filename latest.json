@@ -1,8 +1,12 @@
 {
-  "version": "13.0",
-  "sha256": "acc5d48a253f5e9c4d89d7ffe0ba8c5b3e11af70a4cefc2d9e3929807d25be9c",
-  "notes": "- Mini player lyrics: undone the change from 12.0, so they work the way they did before. Long lines still come in parts.\n- Settings: the rows of a card no longer slide in one by one, which left gaps and overlaps between them.",
+  "version": "13.1",
+  "sha256": "4b80dc5ded934d748a799080bb47c412e0726e160f04482a1cb69a5e1a4961be",
+  "notes": "- Home: with the streak and today's time up top, the filters now scroll until the last one is fully clear of them.\n- Artist pages: \"See more\" sits lower, so it no longer touches the last song.",
   "history": [
+    {
+      "version": "13.1",
+      "notes": "\n- Home: with the streak and today's time up top, the filters now scroll until the last one is fully clear of them.\n- Artist pages: \"See more\" sits lower, so it no longer touches the last song."
+    },
     {
       "version": "13.0",
       "notes": "\n- Mini player lyrics: undone the change from 12.0, so they work the way they did before. Long lines still come in parts.\n- Settings: the rows of a card no longer slide in one by one, which left gaps and overlaps between them."
@@ -58,10 +62,6 @@
     {
       "version": "11.7",
       "notes": "\n- Most Played: you can scroll with your finger on the songs again. Swiping back from the edge works there too.\n- Two-finger picture: it now checks the picture before copying it, and tries two other ways if it comes out black.\n- Glitch pictures: same fix."
-    },
-    {
-      "version": "11.6",
-      "notes": "\n- Hold two fingers: keep them still for a second on any screen. A picture and the screen report are copied, ready to paste.\n- Three fingers: still opens the settings, but doesn't save the screen anymore.\n- Glitch pictures: when the app finds something wrong, it takes a picture and circles the spot in red. It keeps the last 10.\n- Send all glitches at once: \"Send as files\" now sends the pictures along with the list.\n- Good to know: the pictures show what was on your screen, like song names. They stay on your phone until you send them."
     }
   ]
 }

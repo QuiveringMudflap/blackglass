@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "13.1",
+   "d": "2026-12-28",
+   "t": "The filters on Home scroll all the way again, and \"See more\" on artist pages has room above it.",
+   "n": "- Home: with the streak and today's time up top, the filters now scroll until the last one is fully clear of them.\n- Artist pages: \"See more\" sits lower, so it no longer touches the last song."
+  },
+  {
    "v": "13.0",
    "d": "2026-12-28",
    "t": "The mini player's lyrics are back to how they were, and the cards in Settings stay in one piece.",
