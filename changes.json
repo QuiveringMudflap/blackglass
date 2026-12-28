@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "10.6",
+   "d": "2026-12-28",
+   "t": "fixes the freeze when you open a playlist.",
+   "n": "- Freeze: big playlist covers no longer touch the list's own margin, which Spotify kept changing back forever\n- Big and Huge covers: the name, the buttons and the songs are moved down another way\n- Safety: if a page ever keeps moving by itself, BlackGlass leaves it alone"
+  },
+  {
    "v": "10.5",
    "d": "2026-12-28",
    "t": "Big and Huge playlist covers really get bigger, the Credits card is live glass, and less stutter.",

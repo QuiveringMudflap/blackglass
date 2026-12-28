@@ -1,8 +1,12 @@
 {
-  "version": "10.5",
-  "sha256": "e40186120f86068c49b2bad61f45c806e3ffdaf84d81e0af8cd51beca0077757",
-  "notes": "- Playlist cover size: Big and Huge now make room, with the name, the buttons and the songs moving down\n- Playlist cover size: the text in Settings lines up with the other rows\n- Credits card: the glass wakes up when the card fades in, with its bright edge like the Lyrics card\n- Glass in the player: what's behind it moves along with the wallpaper, soft instead of blocky\n- Stutters: each song's info is read once instead of over and over",
+  "version": "10.6",
+  "sha256": "66ca181b4a7b4edbb47addb26d252333d9798a46c4cb789c5c31e6ad1d529ef1",
+  "notes": "- Freeze: big playlist covers no longer touch the list's own margin, which Spotify kept changing back forever\n- Big and Huge covers: the name, the buttons and the songs are moved down another way\n- Safety: if a page ever keeps moving by itself, BlackGlass leaves it alone",
   "history": [
+    {
+      "version": "10.6",
+      "notes": "\n- Freeze: big playlist covers no longer touch the list's own margin, which Spotify kept changing back forever\n- Big and Huge covers: the name, the buttons and the songs are moved down another way\n- Safety: if a page ever keeps moving by itself, BlackGlass leaves it alone"
+    },
     {
       "version": "10.5",
       "notes": "\n- Playlist cover size: Big and Huge now make room, with the name, the buttons and the songs moving down\n- Playlist cover size: the text in Settings lines up with the other rows\n- Credits card: the glass wakes up when the card fades in, with its bright edge like the Lyrics card\n- Glass in the player: what's behind it moves along with the wallpaper, soft instead of blocky\n- Stutters: each song's info is read once instead of over and over"
@@ -58,10 +62,6 @@
     {
       "version": "9.2",
       "notes": "\n- Song menu: scrolling fast no longer brings the old icons back on top of the new ones.\n- The right icon shows straight away when a row comes back into view."
-    },
-    {
-      "version": "9.1",
-      "notes": "\n- Name & details is one piece of glass again, not three on top of each other, and nothing mirrors the title.\n- Edit playlist: songs no longer sit in boxes with the handles sticking out.\n- Add to this playlist: the same boxes are gone, so nothing gets cut off at the sides of the card.\n- Straight rows: a song that ends up too close to its neighbour on these pages gets put back in its place."
     }
   ]
 }
