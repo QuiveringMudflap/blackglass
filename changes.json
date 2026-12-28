@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "12.5",
+   "d": "2026-12-28",
+   "t": "A volume boost up to 300%, a much smaller hidden progress bar, and less text on the streak page.",
+   "n": "- Volume boost: a slider in Settings, Big player. Goes from off to 300%, and you hear it while you drag. Loud peaks are eased down so they don't crackle.\n- Good to know: songs that are already loud gain less. It doesn't work on other speakers over Connect.\n- Careful: above 150% it can hurt your ears in headphones.\n- Hidden bar: now just the line of a small square in the middle of the cover. Inside and outside that line, the cover works as always.\n- Tutorial: shows once more, with the new size.\n- Streak page: the line under the big ring is gone once today counts."
+  },
+  {
    "v": "12.4",
    "d": "2026-12-28",
    "t": "The glass is clear again instead of frosted.",

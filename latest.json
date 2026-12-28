@@ -1,8 +1,12 @@
 {
-  "version": "12.4",
-  "sha256": "9fc3a1d7adae5fea7d770828b909c5672a508eae8020c34d8c14003b70d0fc14",
-  "notes": "- Play button: you see the wallpaper's shapes through it again. A blur added behind it in 10.9 made it look frosted.\n- All other glass over the wallpaper: the same blur is gone there too.\n- Mini player: its glass is back to the shade it had before.",
+  "version": "12.5",
+  "sha256": "1499c458899ba67e098140450470caeb79bf3cd5203ec6fd450ef30ed310d11e",
+  "notes": "- Volume boost: a slider in Settings, Big player. Goes from off to 300%, and you hear it while you drag. Loud peaks are eased down so they don't crackle.\n- Good to know: songs that are already loud gain less. It doesn't work on other speakers over Connect.\n- Careful: above 150% it can hurt your ears in headphones.\n- Hidden bar: now just the line of a small square in the middle of the cover. Inside and outside that line, the cover works as always.\n- Tutorial: shows once more, with the new size.\n- Streak page: the line under the big ring is gone once today counts.",
   "history": [
+    {
+      "version": "12.5",
+      "notes": "\n- Volume boost: a slider in Settings, Big player. Goes from off to 300%, and you hear it while you drag. Loud peaks are eased down so they don't crackle.\n- Good to know: songs that are already loud gain less. It doesn't work on other speakers over Connect.\n- Careful: above 150% it can hurt your ears in headphones.\n- Hidden bar: now just the line of a small square in the middle of the cover. Inside and outside that line, the cover works as always.\n- Tutorial: shows once more, with the new size.\n- Streak page: the line under the big ring is gone once today counts."
+    },
     {
       "version": "12.4",
       "notes": "\n- Play button: you see the wallpaper's shapes through it again. A blur added behind it in 10.9 made it look frosted.\n- All other glass over the wallpaper: the same blur is gone there too.\n- Mini player: its glass is back to the shade it had before."
@@ -58,10 +62,6 @@
     {
       "version": "11.1",
       "notes": "\n- Filters: no more second edge inside the glass while you press one\n- Song rows: a song you tapped no longer keeps a solid black box behind it\n- Spotify code page: new look, with a big rounded cover, its colours glowing behind it, and a glass Save to photos button that fits its words. The big 3D icon over the cover is gone\n- Three dots menu: pressing a row in the middle of a card lights it up, instead of cutting a square dark box out of it\n- Side menu: Your Premium has a box like the rest, and the round spot behind New message no longer sticks out\n- Back arrow: in the middle of its circle on Spotify's Settings page too\n- Title bars: a page like Recents no longer has a solid bar with a hard edge at the top. It fades out\n- Queue: Clear is level with the title\n- New message: Cancel fits in its button, and Search has a box\n- Chats: message cards and the typing box are glass, and a long name no longer gets cut off\n- Round buttons: no glass circle inside another glass circle\n- Mini player: song names behind it melt into colour, instead of showing as mirrored letters"
-    },
-    {
-      "version": "11.0",
-      "notes": "\n- Two keyboards - Settings > How it looks > Keyboard, then Apple's or Ours at the top\n- Ours looks like the iPhone's - same layout and sizes, the balloon over a pressed key, a smiley and a microphone underneath\n- Three looks to start from - iPhone, My theme or Bare, and every colour and size can still be changed\n- Real autocorrect - it goes by where your thumb landed, how common a word is and the word before it\n- It works in search - and it knows the artists and songs you've played, so it leaves those alone\n- Backspace undoes a fix - your word comes back and is never fixed again\n- Better suggestions - the word you're typing, the word that usually comes next, and your artists when you search\n- Apple's keyboard, dressed up - dark or light keys, with your theme or a colour behind them. iOS doesn't let apps recolour the keys themselves\n- Everything stays on your phone - the words it learns too"
     }
   ]
 }
