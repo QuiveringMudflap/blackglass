@@ -1,8 +1,12 @@
 {
-  "version": "10.8",
-  "sha256": "e2646fc0e7a595274f5c1b802eece9f3975c1c094e1db988f70dfe6376f4177b",
-  "notes": "- Keyboard: off until you switch it on, then it's used everywhere in Spotify\n- Keyboard: matches your theme and changes along with it\n- Keyboard: your own colours for the keys, letters, background and highlight\n- Keyboard: glass, solid, outline or no keys, with sliders for how solid, outline, corners, spacing, height and letter size\n- Keyboard: four fonts, three ways a key reacts, haptics, click sound and a number row\n- Keyboard: suggestions, typo fixing, accents when you hold a letter, and hold space to move the cursor\n- Keyboard: the smiley key brings Apple's keyboard back for emoji, swiping and dictation",
+  "version": "10.9",
+  "sha256": "f30cfe59f66066f6027919bf2181f76aab1db5de6e8757564a45efe8867bfb10",
+  "notes": "- Playlist stats are back - saves, number of songs and hours show again, even with \"Remove unnecessary text\" on\n- Chat menu - rebuilt so BlackGlass leaves the buttons alone. Go to profile, Block and Delete chat should work now\n- Playlist menu - boxes and icons no longer vanish when you scroll it, and first letters aren't cut off\n- New menu icons - a pencil, a lock, people, a picture, an apple and a code tile, in candy, glass and chrome\n- Create cover art - no longer has a play count and a goodness ring, it's a button\n- Player cards - the background behind them is properly smooth now, and the artist card keeps its glass\n- Album songs - play counts show on albums\n- Album pages - no dark corners behind the cover, the cover isn't sliced when you scroll, shuffle and play move along, and the words are in the middle\n- Your name on a playlist - back in the middle under the title",
   "history": [
+    {
+      "version": "10.9",
+      "notes": "\n- Playlist stats are back - saves, number of songs and hours show again, even with \"Remove unnecessary text\" on\n- Chat menu - rebuilt so BlackGlass leaves the buttons alone. Go to profile, Block and Delete chat should work now\n- Playlist menu - boxes and icons no longer vanish when you scroll it, and first letters aren't cut off\n- New menu icons - a pencil, a lock, people, a picture, an apple and a code tile, in candy, glass and chrome\n- Create cover art - no longer has a play count and a goodness ring, it's a button\n- Player cards - the background behind them is properly smooth now, and the artist card keeps its glass\n- Album songs - play counts show on albums\n- Album pages - no dark corners behind the cover, the cover isn't sliced when you scroll, shuffle and play move along, and the words are in the middle\n- Your name on a playlist - back in the middle under the title"
+    },
     {
       "version": "10.8",
       "notes": "\n- Keyboard: off until you switch it on, then it's used everywhere in Spotify\n- Keyboard: matches your theme and changes along with it\n- Keyboard: your own colours for the keys, letters, background and highlight\n- Keyboard: glass, solid, outline or no keys, with sliders for how solid, outline, corners, spacing, height and letter size\n- Keyboard: four fonts, three ways a key reacts, haptics, click sound and a number row\n- Keyboard: suggestions, typo fixing, accents when you hold a letter, and hold space to move the cursor\n- Keyboard: the smiley key brings Apple's keyboard back for emoji, swiping and dictation"
@@ -58,10 +62,6 @@
     {
       "version": "9.5",
       "notes": "\n- Levels: a song at 1,000 goodness is worth 1 level, 2,000 is 2, 3,000 is 4, 4,000 is 8, doubling every time. Skipping a song later never costs you a level\n- Your level is on the Stats page with a name to go with it. Tap it for the songs it comes from and the ones that are nearly there\n- Crazier cheers: cannons from 2,000, more shaking from 3,000, and from 4,000 the whole screen with rays and fireworks, growing with every thousand\n- On the lock screen too: from 3,000 the notification keeps going off a few more times, up to five extra\n- See a cheer lets you pick how many thousands to look at"
-    },
-    {
-      "version": "9.4",
-      "notes": "\n- Confetti and a happy pop-up when a song reaches 1,000 goodness, and again at every next thousand. Tap it to open that song's page\n- If Spotify isn't on screen, your phone sends a notification with the cover instead\n- See a cheer: a button in Settings, under Smart shuffle, that shows you one right away\n- Every song gets it once per thousand, and songs already over it stay quiet until their next one\n- Switch it off with Cheer at 1,000 goodness"
     }
   ]
 }
