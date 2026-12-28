@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "11.2",
+   "d": "2026-12-28",
+   "t": "Most Played is sorted by your own plays, shuffle gets your best songs near the top, and a button that mixes a queue Spotify won't shuffle.",
+   "n": "- Most Played: opens with your most played song on top, all time, highest first. The number is the same \"N plays\" you already see on each row. Songs you've never played are at the bottom\n- Playing in that order: tap a song and the next one is the one under it. The big play button starts at the top. Shuffle works as before\n- Sort menu on that playlist: there's a \"Your plays\" choice. Pick any other order and it stays that way until you pick Your plays again\n- Nothing is changed on Spotify itself: the order only exists in the app, and every other playlist is left alone\n- Best ones near the top: this replaces \"Bring back the best ones\". While you shuffle a playlist, every few songs one of its best is put next. The higher its goodness, the more often\n- Queue: when you've queued five songs or more and shuffle is on, there's a \"Mix these\" button beside Clear. Spotify always plays songs you queued yourself in order, so this empties the queue and puts them back mixed\n- Find the playing song: on Most Played it jumps straight to it"
+  },
+  {
    "v": "11.1",
    "d": "2026-12-28",
    "t": "a cleaning round. The glitches from the last batch of screenshots, and a new look for the Spotify code page.",
