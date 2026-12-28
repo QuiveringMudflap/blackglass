@@ -1,8 +1,12 @@
 {
-  "version": "12.2",
-  "sha256": "ab464db71643b29cfae414c6786a66ea6786fa73d4a5168ae95da1817b31d1a5",
-  "notes": "- Artist names: in the big player, tapping a name opens that artist. No menu.\n- Tiny names: songs with a name of one or two letters still show the menu. Turn it off in Settings, Big player.\n- Mini player: drag the end of the progress bar to move through the song. Tapping the bar does nothing.\n- Offers: pop-ups like the Audiobooks+ one are also caught when they show up long after you opened Spotify, or are made like a web page.",
+  "version": "12.3",
+  "sha256": "f63156be52cae62641a1b8e3c210d59742a80068aba96ea4f3f98a13b83953b0",
+  "notes": "- Hidden bar inside the cover: tap or drag along the inside edge of the big cover to move through the song. The middle still flips to the next song, and holding still shows the cover big.\n- Little tutorial: the first time you open the big player it lights up the hidden bar and explains it. One tap closes it for good.\n- New in Settings: a switch for the hidden bar, and a button to see the tutorial again.\n- Mini player: the time disappears right when you let go of the progress bar.",
   "history": [
+    {
+      "version": "12.3",
+      "notes": "\n- Hidden bar inside the cover: tap or drag along the inside edge of the big cover to move through the song. The middle still flips to the next song, and holding still shows the cover big.\n- Little tutorial: the first time you open the big player it lights up the hidden bar and explains it. One tap closes it for good.\n- New in Settings: a switch for the hidden bar, and a button to see the tutorial again.\n- Mini player: the time disappears right when you let go of the progress bar."
+    },
     {
       "version": "12.2",
       "notes": "\n- Artist names: in the big player, tapping a name opens that artist. No menu.\n- Tiny names: songs with a name of one or two letters still show the menu. Turn it off in Settings, Big player.\n- Mini player: drag the end of the progress bar to move through the song. Tapping the bar does nothing.\n- Offers: pop-ups like the Audiobooks+ one are also caught when they show up long after you opened Spotify, or are made like a web page."
@@ -58,10 +62,6 @@
     {
       "version": "10.9",
       "notes": "\n- Playlist stats are back - saves, number of songs and hours show again, even with \"Remove unnecessary text\" on\n- Chat menu - rebuilt so BlackGlass leaves the buttons alone. Go to profile, Block and Delete chat should work now\n- Playlist menu - boxes and icons no longer vanish when you scroll it, and first letters aren't cut off\n- New menu icons - a pencil, a lock, people, a picture, an apple and a code tile, in candy, glass and chrome\n- Create cover art - no longer has a play count and a goodness ring, it's a button\n- Player cards - the background behind them is properly smooth now, and the artist card keeps its glass\n- Album songs - play counts show on albums\n- Album pages - no dark corners behind the cover, the cover isn't sliced when you scroll, shuffle and play move along, and the words are in the middle\n- Your name on a playlist - back in the middle under the title"
-    },
-    {
-      "version": "10.8",
-      "notes": "\n- Keyboard: off until you switch it on, then it's used everywhere in Spotify\n- Keyboard: matches your theme and changes along with it\n- Keyboard: your own colours for the keys, letters, background and highlight\n- Keyboard: glass, solid, outline or no keys, with sliders for how solid, outline, corners, spacing, height and letter size\n- Keyboard: four fonts, three ways a key reacts, haptics, click sound and a number row\n- Keyboard: suggestions, typo fixing, accents when you hold a letter, and hold space to move the cursor\n- Keyboard: the smiley key brings Apple's keyboard back for emoji, swiping and dictation"
     }
   ]
 }

@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "12.3",
+   "d": "2026-12-28",
+   "t": "The cover now has a hidden progress bar just inside its edge. The time in the mini player goes away as soon as you let go.",
+   "n": "- Hidden bar inside the cover: tap or drag along the inside edge of the big cover to move through the song. The middle still flips to the next song, and holding still shows the cover big.\n- Little tutorial: the first time you open the big player it lights up the hidden bar and explains it. One tap closes it for good.\n- New in Settings: a switch for the hidden bar, and a button to see the tutorial again.\n- Mini player: the time disappears right when you let go of the progress bar."
+  },
+  {
    "v": "12.2",
    "d": "2026-12-28",
    "t": "Tap an artist to go straight there, drag the bar in the mini player, and Spotify's offers get closed better.",
