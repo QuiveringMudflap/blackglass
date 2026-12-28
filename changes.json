@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "9.9",
+   "d": "2026-12-28",
+   "t": "Playlist covers keep their size when you spin them, artist pages don't open out of an album cover any more, and the Queue buttons are redone.",
+   "n": "- Playlist cover - stays exactly the same size from the moment you grab it until it's back.\n- Artist names - tapping one in a playlist no longer zooms in with the song's album cover. The page just slides in.\n- Queue buttons - Shuffle, Repeat and Timer are three matching buttons with their names back. What's on is filled in, with black on top.\n- Queue pause button - sits inside the song's card instead of hanging off the edge.\n- Streak ring - always closes at 1 hour 30 minutes. The slider is gone."
+  },
+  {
    "v": "9.8",
    "d": "2026-12-28",
    "t": "Likes don't count for levels any more, albums show play counts, and you can make a song's history disappear",

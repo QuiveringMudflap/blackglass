@@ -1,8 +1,12 @@
 {
-  "version": "9.8",
-  "sha256": "9280ca4e5de213088fed893aa2a8b56b7333cea1aa5914a1e076c4e723b20254",
-  "notes": "- Levels: the 25 goodness from a like is left out, so only listening gets you there\n- New scale: 1,000 is 1 level, 2,000 is 2, 3,000 is 4, and 4,000 or more is 8. That's the most one song can give\n- Forget this song: a button at the bottom of a song's page in Stats. Its plays, goodness and levels go away\n- Albums: the world's play count belongs on every song. Songs you've played more than once also show your own plays and goodness",
+  "version": "9.9",
+  "sha256": "8e5f96ea4363ca6b55d3090f0ccf8d6a4238393f4348b10682f863a9bfd71250",
+  "notes": "- Playlist cover - stays exactly the same size from the moment you grab it until it's back.\n- Artist names - tapping one in a playlist no longer zooms in with the song's album cover. The page just slides in.\n- Queue buttons - Shuffle, Repeat and Timer are three matching buttons with their names back. What's on is filled in, with black on top.\n- Queue pause button - sits inside the song's card instead of hanging off the edge.\n- Streak ring - always closes at 1 hour 30 minutes. The slider is gone.",
   "history": [
+    {
+      "version": "9.9",
+      "notes": "\n- Playlist cover - stays exactly the same size from the moment you grab it until it's back.\n- Artist names - tapping one in a playlist no longer zooms in with the song's album cover. The page just slides in.\n- Queue buttons - Shuffle, Repeat and Timer are three matching buttons with their names back. What's on is filled in, with black on top.\n- Queue pause button - sits inside the song's card instead of hanging off the edge.\n- Streak ring - always closes at 1 hour 30 minutes. The slider is gone."
+    },
     {
       "version": "9.8",
       "notes": "\n- Levels: the 25 goodness from a like is left out, so only listening gets you there\n- New scale: 1,000 is 1 level, 2,000 is 2, 3,000 is 4, and 4,000 or more is 8. That's the most one song can give\n- Forget this song: a button at the bottom of a song's page in Stats. Its plays, goodness and levels go away\n- Albums: the world's play count belongs on every song. Songs you've played more than once also show your own plays and goodness"
@@ -58,10 +62,6 @@
     {
       "version": "8.5",
       "notes": "\n- The streak stays clear of the filters. When Following slides in, the filters now stop at the streak instead of going right through it.\n- No more ghost page behind the big pills. After picking Music or another filter, the page you came from could stay faintly visible behind them for four seconds.\n- The big pills sit in the middle. The space between your friends' names and the pills is now the same as between the pills and the small player."
-    },
-    {
-      "version": "8.4",
-      "notes": "\n- Find the song in your playlist. While you're in a playlist, tap the little cover in the mini player and the list scrolls to the song that's playing, even with thousands of songs. Tap again or touch the list to stop it. Anywhere else that tap still opens the player.\n- The big graph works upright. No more turning your phone, but you still can. It follows your fingers faster, pinching goes further, and a hard flick moves more than one day.\n- One colour for the goodness rings. The inner rings no longer get a colour of their own.\n- Songs taken off Spotify. Playing one from Stats now tells you it's gone and offers another upload if there is one.\n- The Song Unavailable box should be glass every time. The second time it could stay the plain box.\n- No black box when you hold a message in the side menu.\n- The big play button on playlists has a glass edge again."
     }
   ]
 }
