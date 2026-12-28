@@ -1,8 +1,12 @@
 {
-  "version": "12.6",
-  "sha256": "f7cf96d2455225c6ff25ef84ad1fd2930567e224cd55ca1786f1dce6ef6ad98c",
-  "notes": "- Skipping: the next song starts at the beginning. A jump meant for the song before could land on the new one.\n- Double-tap at the side of the cover: just touching the progress bar no longer moves the song. You have to drag it, or hold it for a moment.\n- Hidden bar in the cover: gone, and its tutorial and settings too.\n- Music videos: a video that starts by itself no longer brings back the old player with the old progress bar. You get the cover and the ring, and the video button shows the video when you want it.",
+  "version": "12.7",
+  "sha256": "ec18ab22618c3ebbb26441a3e94be183b5ca0820265114e815a710b4f516caed",
+  "notes": "- Time listened today: a small chip next to the streak, in hours and minutes, like 3:01. It goes up while music plays and starts at 0:00 each day.\n- Tap it to open your stats.\n- New in Settings: a switch to hide it, right under Streak on Home.",
   "history": [
+    {
+      "version": "12.7",
+      "notes": "\n- Time listened today: a small chip next to the streak, in hours and minutes, like 3:01. It goes up while music plays and starts at 0:00 each day.\n- Tap it to open your stats.\n- New in Settings: a switch to hide it, right under Streak on Home."
+    },
     {
       "version": "12.6",
       "notes": "\n- Skipping: the next song starts at the beginning. A jump meant for the song before could land on the new one.\n- Double-tap at the side of the cover: just touching the progress bar no longer moves the song. You have to drag it, or hold it for a moment.\n- Hidden bar in the cover: gone, and its tutorial and settings too.\n- Music videos: a video that starts by itself no longer brings back the old player with the old progress bar. You get the cover and the ring, and the video button shows the video when you want it."
@@ -58,10 +62,6 @@
     {
       "version": "11.3",
       "notes": "\n- It looks each page over once the page stands still: words that don't fit in their button, icons that aren't in the middle, glass inside glass, dark bars across the background. Those get put right on the spot\n- Pages nobody has checked: your theme and background, but no guessed glass. There's a switch for it under Something looks wrong, \"Only restyle checked pages\"\n- Send all glitches at once: a new row in Settings. Everything it found, plus every screen you held three fingers on, in one file. No more eleven screenshots\n- Hold three fingers on as many screens as you like, the last five are kept. \"Start a new list\" empties it after you've sent it\n- Only shapes, sizes and technical names are written down, never your music or messages, and it stays on your phone until you send it"
-    },
-    {
-      "version": "11.2",
-      "notes": "\n- Most Played: opens with your most played song on top, all time, highest first. The number is the same \"N plays\" you already see on each row. Songs you've never played are at the bottom\n- Playing in that order: tap a song and the next one is the one under it. The big play button starts at the top. Shuffle works as before\n- Sort menu on that playlist: there's a \"Your plays\" choice. Pick any other order and it stays that way until you pick Your plays again\n- Nothing is changed on Spotify itself: the order only exists in the app, and every other playlist is left alone\n- Best ones near the top: this replaces \"Bring back the best ones\". While you shuffle a playlist, every few songs one of its best is put next. The higher its goodness, the more often\n- Queue: when you've queued five songs or more and shuffle is on, there's a \"Mix these\" button beside Clear. Spotify always plays songs you queued yourself in order, so this empties the queue and puts them back mixed\n- Find the playing song: on Most Played it jumps straight to it"
     }
   ]
 }
