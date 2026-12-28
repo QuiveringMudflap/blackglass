@@ -1,8 +1,12 @@
 {
-  "version": "10.9",
-  "sha256": "f30cfe59f66066f6027919bf2181f76aab1db5de6e8757564a45efe8867bfb10",
-  "notes": "- Playlist stats are back - saves, number of songs and hours show again, even with \"Remove unnecessary text\" on\n- Chat menu - rebuilt so BlackGlass leaves the buttons alone. Go to profile, Block and Delete chat should work now\n- Playlist menu - boxes and icons no longer vanish when you scroll it, and first letters aren't cut off\n- New menu icons - a pencil, a lock, people, a picture, an apple and a code tile, in candy, glass and chrome\n- Create cover art - no longer has a play count and a goodness ring, it's a button\n- Player cards - the background behind them is properly smooth now, and the artist card keeps its glass\n- Album songs - play counts show on albums\n- Album pages - no dark corners behind the cover, the cover isn't sliced when you scroll, shuffle and play move along, and the words are in the middle\n- Your name on a playlist - back in the middle under the title",
+  "version": "11.0",
+  "sha256": "d49f496ac30c73a902929a3c3652491617a394072d6e10646163e64d6bcb35f3",
+  "notes": "- Two keyboards - Settings > How it looks > Keyboard, then Apple's or Ours at the top\n- Ours looks like the iPhone's - same layout and sizes, the balloon over a pressed key, a smiley and a microphone underneath\n- Three looks to start from - iPhone, My theme or Bare, and every colour and size can still be changed\n- Real autocorrect - it goes by where your thumb landed, how common a word is and the word before it\n- It works in search - and it knows the artists and songs you've played, so it leaves those alone\n- Backspace undoes a fix - your word comes back and is never fixed again\n- Better suggestions - the word you're typing, the word that usually comes next, and your artists when you search\n- Apple's keyboard, dressed up - dark or light keys, with your theme or a colour behind them. iOS doesn't let apps recolour the keys themselves\n- Everything stays on your phone - the words it learns too",
   "history": [
+    {
+      "version": "11.0",
+      "notes": "\n- Two keyboards - Settings > How it looks > Keyboard, then Apple's or Ours at the top\n- Ours looks like the iPhone's - same layout and sizes, the balloon over a pressed key, a smiley and a microphone underneath\n- Three looks to start from - iPhone, My theme or Bare, and every colour and size can still be changed\n- Real autocorrect - it goes by where your thumb landed, how common a word is and the word before it\n- It works in search - and it knows the artists and songs you've played, so it leaves those alone\n- Backspace undoes a fix - your word comes back and is never fixed again\n- Better suggestions - the word you're typing, the word that usually comes next, and your artists when you search\n- Apple's keyboard, dressed up - dark or light keys, with your theme or a colour behind them. iOS doesn't let apps recolour the keys themselves\n- Everything stays on your phone - the words it learns too"
+    },
     {
       "version": "10.9",
       "notes": "\n- Playlist stats are back - saves, number of songs and hours show again, even with \"Remove unnecessary text\" on\n- Chat menu - rebuilt so BlackGlass leaves the buttons alone. Go to profile, Block and Delete chat should work now\n- Playlist menu - boxes and icons no longer vanish when you scroll it, and first letters aren't cut off\n- New menu icons - a pencil, a lock, people, a picture, an apple and a code tile, in candy, glass and chrome\n- Create cover art - no longer has a play count and a goodness ring, it's a button\n- Player cards - the background behind them is properly smooth now, and the artist card keeps its glass\n- Album songs - play counts show on albums\n- Album pages - no dark corners behind the cover, the cover isn't sliced when you scroll, shuffle and play move along, and the words are in the middle\n- Your name on a playlist - back in the middle under the title"
@@ -58,10 +62,6 @@
     {
       "version": "9.6",
       "notes": "\n- Drag a cover sideways and it turns with your finger, any way you like. Rest your finger on it for a moment first and you can start up or down too, so scrolling still works\n- Let go and it coasts a little, then slowly drifts back to the front\n- There's something on the back. Every playlist keeps its own\n- Playlist cover thickness: a dial of its own in Settings, from paper to brick\n- Switch it off with Covers you can spin"
-    },
-    {
-      "version": "9.5",
-      "notes": "\n- Levels: a song at 1,000 goodness is worth 1 level, 2,000 is 2, 3,000 is 4, 4,000 is 8, doubling every time. Skipping a song later never costs you a level\n- Your level is on the Stats page with a name to go with it. Tap it for the songs it comes from and the ones that are nearly there\n- Crazier cheers: cannons from 2,000, more shaking from 3,000, and from 4,000 the whole screen with rays and fireworks, growing with every thousand\n- On the lock screen too: from 3,000 the notification keeps going off a few more times, up to five extra\n- See a cheer lets you pick how many thousands to look at"
     }
   ]
 }

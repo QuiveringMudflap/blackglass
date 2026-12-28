@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "11.0",
+   "d": "2026-12-28",
+   "t": "Pick your keyboard in Settings: Apple's dressed up, or our own, which now looks like an iPhone's and has real autocorrect.",
+   "n": "- Two keyboards - Settings > How it looks > Keyboard, then Apple's or Ours at the top\n- Ours looks like the iPhone's - same layout and sizes, the balloon over a pressed key, a smiley and a microphone underneath\n- Three looks to start from - iPhone, My theme or Bare, and every colour and size can still be changed\n- Real autocorrect - it goes by where your thumb landed, how common a word is and the word before it\n- It works in search - and it knows the artists and songs you've played, so it leaves those alone\n- Backspace undoes a fix - your word comes back and is never fixed again\n- Better suggestions - the word you're typing, the word that usually comes next, and your artists when you search\n- Apple's keyboard, dressed up - dark or light keys, with your theme or a colour behind them. iOS doesn't let apps recolour the keys themselves\n- Everything stays on your phone - the words it learns too"
+  },
+  {
    "v": "10.9",
    "d": "2026-12-28",
    "t": "Menus, album pages, the player's cards and playlist stats are fixed.",
