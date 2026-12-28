@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "10.0",
+   "d": "2026-12-28",
+   "t": "The plus menu closes and stays closed, a new \"What's on Home\" page, and a switch that removes text you don't need.",
+   "n": "- Plus menu - tap beside it or pull it down and it's gone. It can't come back by itself any more.\n- What's on Home - rebuilt to look like the rest of Settings. On means you see it, off means it's gone. What you had hidden stays hidden.\n- Remove unnecessary text - a new switch under Less clutter, off until you turn it on. Hides lines that only explain things, playlist descriptions, saves and hours, and \"Video\" in front of names."
+  },
+  {
    "v": "9.9",
    "d": "2026-12-28",
    "t": "Playlist covers keep their size when you spin them, artist pages don't open out of an album cover any more, and the Queue buttons are redone.",
