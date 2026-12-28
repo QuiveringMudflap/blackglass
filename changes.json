@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "9.4",
+   "d": "2026-12-28",
+   "t": "Songs that cross 1,000 goodness get a party",
+   "n": "- Confetti and a happy pop-up when a song reaches 1,000 goodness, and again at every next thousand. Tap it to open that song's page\n- If Spotify isn't on screen, your phone sends a notification with the cover instead\n- See a cheer: a button in Settings, under Smart shuffle, that shows you one right away\n- Every song gets it once per thousand, and songs already over it stay quiet until their next one\n- Switch it off with Cheer at 1,000 goodness"
+  },
+  {
    "v": "9.3",
    "d": "2026-12-27",
    "t": "Back up all your settings to a file, and safe mode no longer looks like it wiped them",

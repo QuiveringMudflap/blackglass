@@ -1,8 +1,12 @@
 {
-  "version": "9.3",
-  "sha256": "3194a1f26fd035bcfaa3a94875cf8ec509ed03e74c4ce50c22562288970ceb98",
-  "notes": "- New page in Settings, Back up settings: puts every switch, slider, look, font, wallpaper and tab in one file you can save, AirDrop or send to a friend\n- Import a file: shows exactly what will change before anything does, and can be undone\n- Keeps the last 5 copies by itself, one before every update\n- Include my stats: a switch, off by default. Stats changed by hand don't go back in\n- Files from older versions work, and a broken file changes nothing\n- Safe mode now says so at the top of Settings, with a button to leave it. Your switches show what you chose, also while it's on\n- Only crashes BlackGlass was part of count towards safe mode",
+  "version": "9.4",
+  "sha256": "7ed9374b846dc52e704a1634f182092ae0e3b7cbcb6f792b564f48a098785b15",
+  "notes": "- Confetti and a happy pop-up when a song reaches 1,000 goodness, and again at every next thousand. Tap it to open that song's page\n- If Spotify isn't on screen, your phone sends a notification with the cover instead\n- See a cheer: a button in Settings, under Smart shuffle, that shows you one right away\n- Every song gets it once per thousand, and songs already over it stay quiet until their next one\n- Switch it off with Cheer at 1,000 goodness",
   "history": [
+    {
+      "version": "9.4",
+      "notes": "\n- Confetti and a happy pop-up when a song reaches 1,000 goodness, and again at every next thousand. Tap it to open that song's page\n- If Spotify isn't on screen, your phone sends a notification with the cover instead\n- See a cheer: a button in Settings, under Smart shuffle, that shows you one right away\n- Every song gets it once per thousand, and songs already over it stay quiet until their next one\n- Switch it off with Cheer at 1,000 goodness"
+    },
     {
       "version": "9.3",
       "notes": "\n- New page in Settings, Back up settings: puts every switch, slider, look, font, wallpaper and tab in one file you can save, AirDrop or send to a friend\n- Import a file: shows exactly what will change before anything does, and can be undone\n- Keeps the last 5 copies by itself, one before every update\n- Include my stats: a switch, off by default. Stats changed by hand don't go back in\n- Files from older versions work, and a broken file changes nothing\n- Safe mode now says so at the top of Settings, with a button to leave it. Your switches show what you chose, also while it's on\n- Only crashes BlackGlass was part of count towards safe mode"
@@ -58,10 +62,6 @@
     {
       "version": "8.0",
       "notes": "\n- Fixed: filter chips could get stuck tiny, like in your Library\n- Streak sits next to the Home chips now. Your picture is clean again\n- Streak rewards are gone. The wall stays, and everybody gets two days off a month\n- Goodness rings: more colours as the number goes up, and a second ring from 1,000\n- Skip faster, lose more goodness: five levels within 10 seconds. The skip button counts too now\n- Sort by goodness: a song that's in the playlist more than once shows only once\n- Gone: the lonely little queue icon next to the song title\n- Gone: goodness and plays on your own profile in Spotify's settings"
-    },
-    {
-      "version": "7.9",
-      "notes": "\n- The graph in Stats slides smoother\n- Holding a bar to read it no longer changes the time you picked\n- After adding your Spotify history the streak ring comes right back, and a record you earned with it waits till you've read what was added"
     }
   ]
 }
