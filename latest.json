@@ -1,8 +1,12 @@
 {
-  "version": "11.9",
-  "sha256": "bde06b34055523f48296b0c8d9047ab70af0434c910db088bb571c832e08c5f8",
-  "notes": "- Send feedback: write what's broken or what you'd like in Settings, Help, then press Send. It opens on GitHub, filled in, and you post it there.\n- Good to know: you need a GitHub account and posts are public. Only your BlackGlass and iOS version are added.",
+  "version": "12.0",
+  "sha256": "31fbb0c8b5597c53a06fd2872549b3eaaba879bc70b708751d72c31ba6369e9e",
+  "notes": "- Album songs: the name, artist and your plays are spaced evenly, and the ring doesn't touch the number under it.\n- Pressing the playing song: no more square light sticking out around the round shape.\n- Clock and battery: a soft shadow behind them when a big cover is up there, so you can read them on white.\n- Mini player lyrics: the old line disappears before it reaches the song's name.\n- Plus button: no glass circle, so it matches the buttons beside it.",
   "history": [
+    {
+      "version": "12.0",
+      "notes": "\n- Album songs: the name, artist and your plays are spaced evenly, and the ring doesn't touch the number under it.\n- Pressing the playing song: no more square light sticking out around the round shape.\n- Clock and battery: a soft shadow behind them when a big cover is up there, so you can read them on white.\n- Mini player lyrics: the old line disappears before it reaches the song's name.\n- Plus button: no glass circle, so it matches the buttons beside it."
+    },
     {
       "version": "11.9",
       "notes": "\n- Send feedback: write what's broken or what you'd like in Settings, Help, then press Send. It opens on GitHub, filled in, and you post it there.\n- Good to know: you need a GitHub account and posts are public. Only your BlackGlass and iOS version are added."
@@ -58,10 +62,6 @@
     {
       "version": "10.6",
       "notes": "\n- Freeze: big playlist covers no longer touch the list's own margin, which Spotify kept changing back forever\n- Big and Huge covers: the name, the buttons and the songs are moved down another way\n- Safety: if a page ever keeps moving by itself, BlackGlass leaves it alone"
-    },
-    {
-      "version": "10.5",
-      "notes": "\n- Playlist cover size: Big and Huge now make room, with the name, the buttons and the songs moving down\n- Playlist cover size: the text in Settings lines up with the other rows\n- Credits card: the glass wakes up when the card fades in, with its bright edge like the Lyrics card\n- Glass in the player: what's behind it moves along with the wallpaper, soft instead of blocky\n- Stutters: each song's info is read once instead of over and over"
     }
   ]
 }
