@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "12.2",
+   "d": "2026-12-28",
+   "t": "Tap an artist to go straight there, drag the bar in the mini player, and Spotify's offers get closed better.",
+   "n": "- Artist names: in the big player, tapping a name opens that artist. No menu.\n- Tiny names: songs with a name of one or two letters still show the menu. Turn it off in Settings, Big player.\n- Mini player: drag the end of the progress bar to move through the song. Tapping the bar does nothing.\n- Offers: pop-ups like the Audiobooks+ one are also caught when they show up long after you opened Spotify, or are made like a web page."
+  },
+  {
    "v": "12.1",
    "d": "2026-12-28",
    "t": "The clear glass is back on the mini player and the tab bar, and nothing takes glass away by itself anymore.",

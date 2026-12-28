@@ -1,8 +1,12 @@
 {
-  "version": "12.1",
-  "sha256": "2a1dff1f652a5b0995a6c8f0b6fda7574a9419423536464950baf35a35abaf93",
-  "notes": "- Mini player and tab bar: real glass again. A blur that was put under it made it look flat and grey.\n- New pages: they get glass right away again, instead of waiting until they're checked.\n- Glitch catcher: it doesn't remove glass anymore. It only writes that down.",
+  "version": "12.2",
+  "sha256": "ab464db71643b29cfae414c6786a66ea6786fa73d4a5168ae95da1817b31d1a5",
+  "notes": "- Artist names: in the big player, tapping a name opens that artist. No menu.\n- Tiny names: songs with a name of one or two letters still show the menu. Turn it off in Settings, Big player.\n- Mini player: drag the end of the progress bar to move through the song. Tapping the bar does nothing.\n- Offers: pop-ups like the Audiobooks+ one are also caught when they show up long after you opened Spotify, or are made like a web page.",
   "history": [
+    {
+      "version": "12.2",
+      "notes": "\n- Artist names: in the big player, tapping a name opens that artist. No menu.\n- Tiny names: songs with a name of one or two letters still show the menu. Turn it off in Settings, Big player.\n- Mini player: drag the end of the progress bar to move through the song. Tapping the bar does nothing.\n- Offers: pop-ups like the Audiobooks+ one are also caught when they show up long after you opened Spotify, or are made like a web page."
+    },
     {
       "version": "12.1",
       "notes": "\n- Mini player and tab bar: real glass again. A blur that was put under it made it look flat and grey.\n- New pages: they get glass right away again, instead of waiting until they're checked.\n- Glitch catcher: it doesn't remove glass anymore. It only writes that down."
@@ -58,10 +62,6 @@
     {
       "version": "10.8",
       "notes": "\n- Keyboard: off until you switch it on, then it's used everywhere in Spotify\n- Keyboard: matches your theme and changes along with it\n- Keyboard: your own colours for the keys, letters, background and highlight\n- Keyboard: glass, solid, outline or no keys, with sliders for how solid, outline, corners, spacing, height and letter size\n- Keyboard: four fonts, three ways a key reacts, haptics, click sound and a number row\n- Keyboard: suggestions, typo fixing, accents when you hold a letter, and hold space to move the cursor\n- Keyboard: the smiley key brings Apple's keyboard back for emoji, swiping and dictation"
-    },
-    {
-      "version": "10.7",
-      "notes": "\n- Queue: the three lines you drag by are inside the card, all in one spot\n- Queue: changing shuffle swaps the names cleanly, no more two songs through each other\n- Queue: no more grey slivers in the corners\n- Albums: the cover follows your cover size, like playlists\n- Albums: a second way to find the songs, so they get their play counts\n- Search: the search bar is one clean shape\n- Mini player lyrics: a line that's too long is cut in half, and the next part shows when it's sung\n- Name & details: the extra frame is gone, and Cancel and Save aren't smeared any more\n- Add to this playlist: no box round the dots, no dark blue lines, glass on Search and behind its search page"
     }
   ]
 }
