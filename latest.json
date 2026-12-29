@@ -1,8 +1,12 @@
 {
-  "version": "13.2",
-  "sha256": "aec6d2f8475204c22f8174a1e248088f26662e43d578ef9930751e708c054f09",
-  "notes": "- Prism: a new living look. Blurry light that drifts and splits into rainbow, on black, with soft grain. It's first in the list in Settings > Theme > Living.\n- Prism song: the same thing in the colours of whatever is playing.\n- Offline: no more strip along the bottom. A small Offline chip shows over the mini player for a few seconds instead.\n- Mini player bar: when you let go, the dot, the time and the thick line go at the same moment.\n- Pressed songs: a song you hold down lights up softly instead of turning black.",
+  "version": "13.3",
+  "sha256": "7a6b896ce5e949ed0b37e90480038290444842d825c3d578a692ff1b9e2054f1",
+  "notes": "- Glass: edges you see through cards, chips and the search bar are smooth instead of pixelated.\n- Big player: no more line under the Credits card.\n- Settings: every row stays right against the next one.",
   "history": [
+    {
+      "version": "13.3",
+      "notes": "\n- Glass: edges you see through cards, chips and the search bar are smooth instead of pixelated.\n- Big player: no more line under the Credits card.\n- Settings: every row stays right against the next one."
+    },
     {
       "version": "13.2",
       "notes": "\n- Prism: a new living look. Blurry light that drifts and splits into rainbow, on black, with soft grain. It's first in the list in Settings > Theme > Living.\n- Prism song: the same thing in the colours of whatever is playing.\n- Offline: no more strip along the bottom. A small Offline chip shows over the mini player for a few seconds instead.\n- Mini player bar: when you let go, the dot, the time and the thick line go at the same moment.\n- Pressed songs: a song you hold down lights up softly instead of turning black."
@@ -58,10 +62,6 @@
     {
       "version": "11.9",
       "notes": "\n- Send feedback: write what's broken or what you'd like in Settings, Help, then press Send. It opens on GitHub, filled in, and you post it there.\n- Good to know: you need a GitHub account and posts are public. Only your BlackGlass and iOS version are added."
-    },
-    {
-      "version": "11.8",
-      "notes": "\n- Most Played: it doesn't jump back to Spotify's order anymore when you scroll or when the page loads more songs.\n- Further down: songs after the first 50 are in your order too. Before, those could show Spotify's order."
     }
   ]
 }
