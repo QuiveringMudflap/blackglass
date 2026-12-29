@@ -10,6 +10,8 @@ Not made by or affiliated with Spotify.
 
 ---
 
+**On a Windows computer?** There is a version for that too: [BlackGlass for the computer](desktop/README.md).
+
 ## What it does
 
 **Look**

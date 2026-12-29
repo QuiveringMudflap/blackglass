@@ -1,0 +1,2 @@
+/* BlackGlass puts its own looks in while Spotify runs. This is only what you see for the first blink. */
+body{background-color:var(--spice-main)}
