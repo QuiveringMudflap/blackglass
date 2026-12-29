@@ -1,8 +1,12 @@
 {
-  "version": "13.3",
-  "sha256": "7a6b896ce5e949ed0b37e90480038290444842d825c3d578a692ff1b9e2054f1",
-  "notes": "- Glass: edges you see through cards, chips and the search bar are smooth instead of pixelated.\n- Big player: no more line under the Credits card.\n- Settings: every row stays right against the next one.",
+  "version": "13.4",
+  "sha256": "29638012c6d94701fb0def1d4785d37adb5f943b82295b395dbc99763b0b8bbd",
+  "notes": "- Hold a cover: a moment after it opens it turns into the largest one there is, and that's also the one you save.\n- Big player and album pages: the cover is as sharp as your screen can show.\n- Close and save buttons on a held cover: you can see them on white covers too.",
   "history": [
+    {
+      "version": "13.4",
+      "notes": "\n- Hold a cover: a moment after it opens it turns into the largest one there is, and that's also the one you save.\n- Big player and album pages: the cover is as sharp as your screen can show.\n- Close and save buttons on a held cover: you can see them on white covers too."
+    },
     {
       "version": "13.3",
       "notes": "\n- Glass: edges you see through cards, chips and the search bar are smooth instead of pixelated.\n- Big player: no more line under the Credits card.\n- Settings: every row stays right against the next one."
@@ -58,10 +62,6 @@
     {
       "version": "12.0",
       "notes": "\n- Album songs: the name, artist and your plays are spaced evenly, and the ring doesn't touch the number under it.\n- Pressing the playing song: no more square light sticking out around the round shape.\n- Clock and battery: a soft shadow behind them when a big cover is up there, so you can read them on white.\n- Mini player lyrics: the old line disappears before it reaches the song's name.\n- Plus button: no glass circle, so it matches the buttons beside it."
-    },
-    {
-      "version": "11.9",
-      "notes": "\n- Send feedback: write what's broken or what you'd like in Settings, Help, then press Send. It opens on GitHub, filled in, and you post it there.\n- Good to know: you need a GitHub account and posts are public. Only your BlackGlass and iOS version are added."
     }
   ]
 }

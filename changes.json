@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "13.4",
+   "d": "2026-12-29",
+   "t": "Big covers are up to three times sharper.",
+   "n": "- Hold a cover: a moment after it opens it turns into the largest one there is, and that's also the one you save.\n- Big player and album pages: the cover is as sharp as your screen can show.\n- Close and save buttons on a held cover: you can see them on white covers too."
+  },
+  {
    "v": "13.3",
    "d": "2026-12-29",
    "t": "Glass over the wallpaper is sharp again, the stray line under Credits is gone, and Settings rows line up.",
