@@ -1,8 +1,12 @@
 {
-  "version": "13.8",
-  "sha256": "43178f0770745bd3be628c2da4906c0c382f56c6556eac12f3a07877c8033e4e",
-  "notes": "- Smoother background: it's now fixed to the list, so it can't trail behind however fast you scroll. Your finger doesn't push the colours around while you scroll either. The same goes for the background behind glass, and for pages sliding in and out.\n- No more repeats: with \"Best ones near the top\" on, a good song no longer comes back a few songs later. It only picks ones you haven't heard for at least a day, never the same artist twice close together, and it remembers after a restart.\n- Date added: songs in a playlist show the day you added them, small, after your own plays. There's a switch for it under Playlists and artists.\n- Swipe up for the player: from the mini player, the tab bar, just above them, or the lower right side of the page. Swiping down there still scrolls. Two switches for it under Mini player.\n- Home shortcuts: swiping up on the mini player used to open those. It does again if you turn off \"Swipe up to open the player\".\n- Heart: when it breaks, the little spike on top is gone.\n- Share menu: the dark square behind Search is gone, this time in the right place.\n- Worlds: one of the worlds behind your covers is gone. A playlist that had it gets another one.",
+  "version": "13.9",
+  "sha256": "daaa9358ec39077d6411500fc163f44ed2dd4ceb78c9036d71d2587e1a4a5426",
+  "notes": "- Cat world: the cat on the stairs hasn't opened since 13.7, and your phone kept downloading it again. Fixed.",
   "history": [
+    {
+      "version": "13.9",
+      "notes": "\n- Cat world: the cat on the stairs hasn't opened since 13.7, and your phone kept downloading it again. Fixed."
+    },
     {
       "version": "13.8",
       "notes": "\n- Smoother background: it's now fixed to the list, so it can't trail behind however fast you scroll. Your finger doesn't push the colours around while you scroll either. The same goes for the background behind glass, and for pages sliding in and out.\n- No more repeats: with \"Best ones near the top\" on, a good song no longer comes back a few songs later. It only picks ones you haven't heard for at least a day, never the same artist twice close together, and it remembers after a restart.\n- Date added: songs in a playlist show the day you added them, small, after your own plays. There's a switch for it under Playlists and artists.\n- Swipe up for the player: from the mini player, the tab bar, just above them, or the lower right side of the page. Swiping down there still scrolls. Two switches for it under Mini player.\n- Home shortcuts: swiping up on the mini player used to open those. It does again if you turn off \"Swipe up to open the player\".\n- Heart: when it breaks, the little spike on top is gone.\n- Share menu: the dark square behind Search is gone, this time in the right place.\n- Worlds: one of the worlds behind your covers is gone. A playlist that had it gets another one."
@@ -58,10 +62,6 @@
     {
       "version": "12.5",
       "notes": "\n- Volume boost: a slider in Settings, Big player. Goes from off to 300%, and you hear it while you drag. Loud peaks are eased down so they don't crackle.\n- Good to know: songs that are already loud gain less. It doesn't work on other speakers over Connect.\n- Careful: above 150% it can hurt your ears in headphones.\n- Hidden bar: now just the line of a small square in the middle of the cover. Inside and outside that line, the cover works as always.\n- Tutorial: shows once more, with the new size.\n- Streak page: the line under the big ring is gone once today counts."
-    },
-    {
-      "version": "12.4",
-      "notes": "\n- Play button: you see the wallpaper's shapes through it again. A blur added behind it in 10.9 made it look frosted.\n- All other glass over the wallpaper: the same blur is gone there too.\n- Mini player: its glass is back to the shade it had before."
     }
   ]
 }

@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "13.9",
+   "d": "2026-12-30",
+   "t": "Quick fix so the cat on the stairs shows up again.",
+   "n": "- Cat world: the cat on the stairs hasn't opened since 13.7, and your phone kept downloading it again. Fixed."
+  },
+  {
    "v": "13.8",
    "d": "2026-12-30",
    "t": "The background sticks to your list, a smarter queue, dates on your songs, and swipe up opens the player.",
