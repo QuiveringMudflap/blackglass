@@ -1,8 +1,12 @@
 {
-  "version": "14.1",
-  "sha256": "e433d32e446aea00c3c33a6ab3800f27a22ba8b954530af64222eb8720d9a48b",
-  "notes": "- Cat Stairs rebuilt: real walls, steps, a railing, a cat and about 130,000 separate leaves. Look left along the wall, look right under the other stairs\n- The three-eyed girl rebuilt: real head, hair cables, hand and computer, with a city behind her that you only see when you turn\n- Her eyes follow you when you turn the cover, and she blinks\n- The sky on her computer screen moves\n- No more grain over covers: the film grain on the page now goes around them\n- The frame of every turning cover has smooth edges, no more jagged steps\n- Your main playlist shows these two first, the girl and then the cat\n- The other worlds are still the old kind. They get the same treatment next",
+  "version": "14.2",
+  "sha256": "6f7a8bd59b22e2ca79f855286a5c1d63baa89641825ffd964649101b47cbe69c",
+  "notes": "- Graffiti Stairs is built from real things: curved wall, steps, window, twisted railing. Tilt it and you look past the bars, down on the steps and out of the window\n- New person on the steps: a made-up skater with a huge hoodie, baggy jeans, headphones and his board. The girl from before is gone\n- The light is real: the window lights him, and he throws a soft shadow on the steps\n- Soft light falls in from the window, with a bit of dust in it\n- Fixed tiny dots that could light up like a lamp on edges in the 3D worlds",
   "history": [
+    {
+      "version": "14.2",
+      "notes": "\n- Graffiti Stairs is built from real things: curved wall, steps, window, twisted railing. Tilt it and you look past the bars, down on the steps and out of the window\n- New person on the steps: a made-up skater with a huge hoodie, baggy jeans, headphones and his board. The girl from before is gone\n- The light is real: the window lights him, and he throws a soft shadow on the steps\n- Soft light falls in from the window, with a bit of dust in it\n- Fixed tiny dots that could light up like a lamp on edges in the 3D worlds"
+    },
     {
       "version": "14.1",
       "notes": "\n- Cat Stairs rebuilt: real walls, steps, a railing, a cat and about 130,000 separate leaves. Look left along the wall, look right under the other stairs\n- The three-eyed girl rebuilt: real head, hair cables, hand and computer, with a city behind her that you only see when you turn\n- Her eyes follow you when you turn the cover, and she blinks\n- The sky on her computer screen moves\n- No more grain over covers: the film grain on the page now goes around them\n- The frame of every turning cover has smooth edges, no more jagged steps\n- Your main playlist shows these two first, the girl and then the cat\n- The other worlds are still the old kind. They get the same treatment next"
@@ -58,10 +62,6 @@
     {
       "version": "12.8",
       "notes": "\n- Time listened today: 3h 1m instead of 3:01. Under an hour it's just the minutes, like 42m."
-    },
-    {
-      "version": "12.7",
-      "notes": "\n- Time listened today: a small chip next to the streak, in hours and minutes, like 3:01. It goes up while music plays and starts at 0:00 each day.\n- Tap it to open your stats.\n- New in Settings: a switch to hide it, right under Streak on Home."
     }
   ]
 }
