@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "13.6",
+   "d": "2026-12-30",
+   "t": "No more black rows, likes you can actually tell apart, covers that sharpen smoothly, a background that scrolls with you, and a 3D world behind the player's cover when nothing is queued.",
+   "n": "- No more black rows. Hold a song and iPhone used to lift it onto a black card of its own. That card is see-through now, and anything else that paints a row black under your finger is cleared too.\n- Liking and unliking look different. A like pops in pink. Taking it back breaks the heart in two, and the halves fall. Before, in Prism, both were grey.\n- Sharp covers come in smoothly. The large one starts loading as soon as your finger rests on a cover, not after it has opened, and it melts in slowly instead of swapping in a blink. Covers you've already seen sharp stay on the phone, and the next song's is fetched ahead of time.\n- The background scrolls with the page. It still moves by itself, but scroll and it goes up along with the songs, grain and all. Same in the player and in our settings.\n- A 3D world behind the player's cover when no song comes next. Turn the cover and look inside. It only turns sideways and always swings back to the front by itself. Each song gets a different world.\n- Share menu: the dark square behind the Search sign is gone."
+  },
+  {
    "v": "13.5",
    "d": "2026-12-30",
    "t": "15 new worlds behind the covers, and your main playlist shows a different one each time.",

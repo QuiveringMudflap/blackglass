@@ -1,8 +1,12 @@
 {
-  "version": "13.5",
-  "sha256": "7a2dc84e8d87739fab744ce6dab7e38924c8d9424563991e99610f6185735e60",
-  "notes": "- 15 new worlds when you spin a cover: a graffiti stairwell, a blizzard, a glass airport, a chrome angel, a three-eyed machine, a fighter jet, two giant trees, a vine staircase with a cat, a train that grew over, a river, a laundromat in space, a flooded station with jellyfish, a night market and a whale made of stars.\n- They're far more detailed than the old ones, and they move: water, light, snow, rain, leaves, planets.\n- Your main playlist: another world each time you open it, and none twice until you've seen them all.\n- Every other playlist and album: gets its own world and keeps it.\n- The new worlds download by themselves once, about 13 MB. Until they're in you'll still see the old ones. They wait if Low Data Mode is on.",
+  "version": "13.6",
+  "sha256": "e61dc4816e16ff7d281169ac8c1b40872508f50ba56d4d3725d9435015a468a3",
+  "notes": "- No more black rows. Hold a song and iPhone used to lift it onto a black card of its own. That card is see-through now, and anything else that paints a row black under your finger is cleared too.\n- Liking and unliking look different. A like pops in pink. Taking it back breaks the heart in two, and the halves fall. Before, in Prism, both were grey.\n- Sharp covers come in smoothly. The large one starts loading as soon as your finger rests on a cover, not after it has opened, and it melts in slowly instead of swapping in a blink. Covers you've already seen sharp stay on the phone, and the next song's is fetched ahead of time.\n- The background scrolls with the page. It still moves by itself, but scroll and it goes up along with the songs, grain and all. Same in the player and in our settings.\n- A 3D world behind the player's cover when no song comes next. Turn the cover and look inside. It only turns sideways and always swings back to the front by itself. Each song gets a different world.\n- Share menu: the dark square behind the Search sign is gone.",
   "history": [
+    {
+      "version": "13.6",
+      "notes": "\n- No more black rows. Hold a song and iPhone used to lift it onto a black card of its own. That card is see-through now, and anything else that paints a row black under your finger is cleared too.\n- Liking and unliking look different. A like pops in pink. Taking it back breaks the heart in two, and the halves fall. Before, in Prism, both were grey.\n- Sharp covers come in smoothly. The large one starts loading as soon as your finger rests on a cover, not after it has opened, and it melts in slowly instead of swapping in a blink. Covers you've already seen sharp stay on the phone, and the next song's is fetched ahead of time.\n- The background scrolls with the page. It still moves by itself, but scroll and it goes up along with the songs, grain and all. Same in the player and in our settings.\n- A 3D world behind the player's cover when no song comes next. Turn the cover and look inside. It only turns sideways and always swings back to the front by itself. Each song gets a different world.\n- Share menu: the dark square behind the Search sign is gone."
+    },
     {
       "version": "13.5",
       "notes": "\n- 15 new worlds when you spin a cover: a graffiti stairwell, a blizzard, a glass airport, a chrome angel, a three-eyed machine, a fighter jet, two giant trees, a vine staircase with a cat, a train that grew over, a river, a laundromat in space, a flooded station with jellyfish, a night market and a whale made of stars.\n- They're far more detailed than the old ones, and they move: water, light, snow, rain, leaves, planets.\n- Your main playlist: another world each time you open it, and none twice until you've seen them all.\n- Every other playlist and album: gets its own world and keeps it.\n- The new worlds download by themselves once, about 13 MB. Until they're in you'll still see the old ones. They wait if Low Data Mode is on."
@@ -58,10 +62,6 @@
     {
       "version": "12.2",
       "notes": "\n- Artist names: in the big player, tapping a name opens that artist. No menu.\n- Tiny names: songs with a name of one or two letters still show the menu. Turn it off in Settings, Big player.\n- Mini player: drag the end of the progress bar to move through the song. Tapping the bar does nothing.\n- Offers: pop-ups like the Audiobooks+ one are also caught when they show up long after you opened Spotify, or are made like a web page."
-    },
-    {
-      "version": "12.1",
-      "notes": "\n- Mini player and tab bar: real glass again. A blur that was put under it made it look flat and grey.\n- New pages: they get glass right away again, instead of waiting until they're checked.\n- Glitch catcher: it doesn't remove glass anymore. It only writes that down."
     }
   ]
 }
