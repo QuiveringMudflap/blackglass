@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "14.0",
+   "d": "2026-12-30",
+   "t": "The cat on the stairs is completely redone, and every world behind a cover is now a real window you can lean into.",
+   "n": "- Cat Stairs: rebuilt from scratch. Thick hanging vines, a proper window, worn steps with sunlit edges, a rusty railing and a new cat with real fur.\n- Tilting: the worlds now lie behind a frame with thick sides, and looking in from the side shows more of the room. No more smearing or mirrored bits.\n- Steep angles: past about 55 degrees it turns into glass that reflects your cover.\n- Sharper: worlds stay crisp at a slant."
+  },
+  {
    "v": "13.9",
    "d": "2026-12-30",
    "t": "Quick fix so the cat on the stairs shows up again.",

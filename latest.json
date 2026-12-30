@@ -1,8 +1,12 @@
 {
-  "version": "13.9",
-  "sha256": "daaa9358ec39077d6411500fc163f44ed2dd4ceb78c9036d71d2587e1a4a5426",
-  "notes": "- Cat world: the cat on the stairs hasn't opened since 13.7, and your phone kept downloading it again. Fixed.",
+  "version": "14.0",
+  "sha256": "974ad31b07d9e493bc3d1f72bfee9d32b21235652c534dc396f0fc5654316f73",
+  "notes": "- Cat Stairs: rebuilt from scratch. Thick hanging vines, a proper window, worn steps with sunlit edges, a rusty railing and a new cat with real fur.\n- Tilting: the worlds now lie behind a frame with thick sides, and looking in from the side shows more of the room. No more smearing or mirrored bits.\n- Steep angles: past about 55 degrees it turns into glass that reflects your cover.\n- Sharper: worlds stay crisp at a slant.",
   "history": [
+    {
+      "version": "14.0",
+      "notes": "\n- Cat Stairs: rebuilt from scratch. Thick hanging vines, a proper window, worn steps with sunlit edges, a rusty railing and a new cat with real fur.\n- Tilting: the worlds now lie behind a frame with thick sides, and looking in from the side shows more of the room. No more smearing or mirrored bits.\n- Steep angles: past about 55 degrees it turns into glass that reflects your cover.\n- Sharper: worlds stay crisp at a slant."
+    },
     {
       "version": "13.9",
       "notes": "\n- Cat world: the cat on the stairs hasn't opened since 13.7, and your phone kept downloading it again. Fixed."
@@ -58,10 +62,6 @@
     {
       "version": "12.6",
       "notes": "\n- Skipping: the next song starts at the beginning. A jump meant for the song before could land on the new one.\n- Double-tap at the side of the cover: just touching the progress bar no longer moves the song. You have to drag it, or hold it for a moment.\n- Hidden bar in the cover: gone, and its tutorial and settings too.\n- Music videos: a video that starts by itself no longer brings back the old player with the old progress bar. You get the cover and the ring, and the video button shows the video when you want it."
-    },
-    {
-      "version": "12.5",
-      "notes": "\n- Volume boost: a slider in Settings, Big player. Goes from off to 300%, and you hear it while you drag. Loud peaks are eased down so they don't crackle.\n- Good to know: songs that are already loud gain less. It doesn't work on other speakers over Connect.\n- Careful: above 150% it can hurt your ears in headphones.\n- Hidden bar: now just the line of a small square in the middle of the cover. Inside and outside that line, the cover works as always.\n- Tutorial: shows once more, with the new size.\n- Streak page: the line under the big ring is gone once today counts."
     }
   ]
 }
