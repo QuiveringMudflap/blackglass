@@ -1,3 +1,5 @@
+The people in the worlds behind the covers started from the MakeHuman base mesh, released as CC0 (public domain).
+
 BlackGlass uses these open source projects. Thank you!
 
 == SymSpell: the English word list and word pairs for our own keyboard's autocorrect (changed: packed smaller, everyday typing words and artist names added)
