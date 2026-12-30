@@ -21,7 +21,17 @@ try {
   if ($me.IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)) { throw 'This window runs as administrator, and Spotify does not like that. Open a normal PowerShell window and paste the line again.' }
 
   if (-not (Test-Path $spotify)) {
-    if (Get-AppxPackage -Name 'SpotifyAB.SpotifyMusic' -ErrorAction SilentlyContinue) { throw 'You have the Spotify from the Microsoft Store. Uninstall that one first, then paste the line again.' }
+    if (Get-AppxPackage -Name 'SpotifyAB.SpotifyMusic' -ErrorAction SilentlyContinue) {
+      Write-Host ''
+      Write-Host '  You have the Spotify from the Microsoft Store. Nothing can be put into that one, so it has to go, and the normal Spotify comes in its place.'
+      Write-Host '  Your playlists and likes are in your account and stay. Only songs you downloaded on this computer are lost.'
+      if ((Read-Host '  Take the Store one off? (y/n)') -notmatch '^\s*y') { throw 'Nothing was changed, the Store one is still there. Paste the line again if you change your mind.' }
+      Say 'Taking the Store one off...'
+      Get-Process Spotify -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue
+      Start-Sleep 1
+      Get-AppxPackage -Name 'SpotifyAB.SpotifyMusic' | Remove-AppxPackage
+      if (Get-AppxPackage -Name 'SpotifyAB.SpotifyMusic' -ErrorAction SilentlyContinue) { throw 'Windows did not let go of the Store one. Uninstall Spotify under Settings > Apps > Installed apps, then paste the line again.' }
+    }
     Say 'Getting Spotify from Spotify itself...'
     $setup = Join-Path $env:TEMP 'SpotifySetup.exe'
     Invoke-WebRequest -UseBasicParsing 'https://download.scdn.co/SpotifySetup.exe' -OutFile $setup

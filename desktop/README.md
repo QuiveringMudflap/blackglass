@@ -1,6 +1,6 @@
 # BlackGlass for the computer
 
-The same idea as on the phone, for Spotify on Windows: living backgrounds behind the whole app, clear glass, goodness rings, your own plays, your streak, and a big player with lyrics. It needs the Spotify from spotify.com, not the one from the Microsoft Store.
+The same idea as on the phone, for Spotify on Windows: living backgrounds behind the whole app, clear glass, goodness rings, your own plays, your streak, and a big player with lyrics. It needs the Spotify from spotify.com. If you have the one from the Microsoft Store, the installer asks first and then swaps it.
 
 **Put it on:** open PowerShell from the Start menu, paste this line and press Enter.
 
