@@ -49,7 +49,7 @@ Not made by or affiliated with Spotify.
 - A streak: a flame with your days in a row, next to the filters on Home. The line round it fills while you listen, and long runs earn records for your wall
 - Smart shuffle: every song has a goodness number in a ring. Listening raises it, skipping early lowers it, and shuffle passes over the low ones. Every thousand adds a ring, and gets the song confetti or a notification. Songs over 1,000 also give you levels, and 2,000 is worth 2, 3,000 is 4 and 4,000 is 8
 - What changed: every update explained in Settings, with a TLDR button
-- Covers you can spin: drag a playlist or album cover and it turns any way you like, as a real 3D slab with its own thickness. There is a world on the back, one of 18, and each list keeps its own: an airport full of plants, a cat on a stairwell under hanging ivy, a jet tearing through a cloud, a whale made of stars. With nothing left in the queue, the player's cover has one too
+- Covers you can spin: drag a playlist or album cover and it turns any way you like, as a real 3D slab with its own thickness. There is a world on the back, one of 17, and each list keeps its own: an airport full of plants, a cat on a stairwell under hanging ivy, a jet tearing through a cloud, a whale made of stars. With nothing left in the queue, the player's cover has one too
 - Back up settings: every choice in one file, for Files, AirDrop or a friend. Import shows what changes first and can be undone, and the last five copies are kept by themselves
 
 Everything can be switched on and off in BlackGlass settings.
