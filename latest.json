@@ -1,8 +1,12 @@
 {
-  "version": "13.7",
-  "sha256": "8aa608785216e7bfb4276fd6c0b6e85005965e134c5b42154132c33b939d782c",
-  "notes": "- Eight worlds built again from nothing: the mossy tree, looking up the trunk, the cat on the stairs, the airport, the river, the jet, the blizzard and the graffiti stairwell. Each one is made around the exact spot its picture was taken from, so everything is where it should be.\n- The airport has the plane outside, the leaning glass wall, the ring of hanging plants, the benches, the light strips in the floor and people waiting.\n- The blizzard is a crouching figure on wet asphalt in thick snow now, not a forest.\n- The jet banks the right way, with fire and ice-blue vapour coming off its wings.\n- The river has real sun on the water, tall grass, wild flowers and a dark wood behind.\n- Two more got better light: the train carriage and the chrome angel.\n- They're about 16 MB together and come in by themselves a little after Spotify opens.",
+  "version": "13.8",
+  "sha256": "43178f0770745bd3be628c2da4906c0c382f56c6556eac12f3a07877c8033e4e",
+  "notes": "- Smoother background: it's now fixed to the list, so it can't trail behind however fast you scroll. Your finger doesn't push the colours around while you scroll either. The same goes for the background behind glass, and for pages sliding in and out.\n- No more repeats: with \"Best ones near the top\" on, a good song no longer comes back a few songs later. It only picks ones you haven't heard for at least a day, never the same artist twice close together, and it remembers after a restart.\n- Date added: songs in a playlist show the day you added them, small, after your own plays. There's a switch for it under Playlists and artists.\n- Swipe up for the player: from the mini player, the tab bar, just above them, or the lower right side of the page. Swiping down there still scrolls. Two switches for it under Mini player.\n- Home shortcuts: swiping up on the mini player used to open those. It does again if you turn off \"Swipe up to open the player\".\n- Heart: when it breaks, the little spike on top is gone.\n- Share menu: the dark square behind Search is gone, this time in the right place.\n- Worlds: one of the worlds behind your covers is gone. A playlist that had it gets another one.",
   "history": [
+    {
+      "version": "13.8",
+      "notes": "\n- Smoother background: it's now fixed to the list, so it can't trail behind however fast you scroll. Your finger doesn't push the colours around while you scroll either. The same goes for the background behind glass, and for pages sliding in and out.\n- No more repeats: with \"Best ones near the top\" on, a good song no longer comes back a few songs later. It only picks ones you haven't heard for at least a day, never the same artist twice close together, and it remembers after a restart.\n- Date added: songs in a playlist show the day you added them, small, after your own plays. There's a switch for it under Playlists and artists.\n- Swipe up for the player: from the mini player, the tab bar, just above them, or the lower right side of the page. Swiping down there still scrolls. Two switches for it under Mini player.\n- Home shortcuts: swiping up on the mini player used to open those. It does again if you turn off \"Swipe up to open the player\".\n- Heart: when it breaks, the little spike on top is gone.\n- Share menu: the dark square behind Search is gone, this time in the right place.\n- Worlds: one of the worlds behind your covers is gone. A playlist that had it gets another one."
+    },
     {
       "version": "13.7",
       "notes": "\n- Eight worlds built again from nothing: the mossy tree, looking up the trunk, the cat on the stairs, the airport, the river, the jet, the blizzard and the graffiti stairwell. Each one is made around the exact spot its picture was taken from, so everything is where it should be.\n- The airport has the plane outside, the leaning glass wall, the ring of hanging plants, the benches, the light strips in the floor and people waiting.\n- The blizzard is a crouching figure on wet asphalt in thick snow now, not a forest.\n- The jet banks the right way, with fire and ice-blue vapour coming off its wings.\n- The river has real sun on the water, tall grass, wild flowers and a dark wood behind.\n- Two more got better light: the train carriage and the chrome angel.\n- They're about 16 MB together and come in by themselves a little after Spotify opens."
@@ -58,10 +62,6 @@
     {
       "version": "12.4",
       "notes": "\n- Play button: you see the wallpaper's shapes through it again. A blur added behind it in 10.9 made it look frosted.\n- All other glass over the wallpaper: the same blur is gone there too.\n- Mini player: its glass is back to the shade it had before."
-    },
-    {
-      "version": "12.3",
-      "notes": "\n- Hidden bar inside the cover: tap or drag along the inside edge of the big cover to move through the song. The middle still flips to the next song, and holding still shows the cover big.\n- Little tutorial: the first time you open the big player it lights up the hidden bar and explains it. One tap closes it for good.\n- New in Settings: a switch for the hidden bar, and a button to see the tutorial again.\n- Mini player: the time disappears right when you let go of the progress bar."
     }
   ]
 }
