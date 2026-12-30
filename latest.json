@@ -1,8 +1,12 @@
 {
-  "version": "13.4",
-  "sha256": "29638012c6d94701fb0def1d4785d37adb5f943b82295b395dbc99763b0b8bbd",
-  "notes": "- Hold a cover: a moment after it opens it turns into the largest one there is, and that's also the one you save.\n- Big player and album pages: the cover is as sharp as your screen can show.\n- Close and save buttons on a held cover: you can see them on white covers too.",
+  "version": "13.5",
+  "sha256": "7a2dc84e8d87739fab744ce6dab7e38924c8d9424563991e99610f6185735e60",
+  "notes": "- 15 new worlds when you spin a cover: a graffiti stairwell, a blizzard, a glass airport, a chrome angel, a three-eyed machine, a fighter jet, two giant trees, a vine staircase with a cat, a train that grew over, a river, a laundromat in space, a flooded station with jellyfish, a night market and a whale made of stars.\n- They're far more detailed than the old ones, and they move: water, light, snow, rain, leaves, planets.\n- Your main playlist: another world each time you open it, and none twice until you've seen them all.\n- Every other playlist and album: gets its own world and keeps it.\n- The new worlds download by themselves once, about 13 MB. Until they're in you'll still see the old ones. They wait if Low Data Mode is on.",
   "history": [
+    {
+      "version": "13.5",
+      "notes": "\n- 15 new worlds when you spin a cover: a graffiti stairwell, a blizzard, a glass airport, a chrome angel, a three-eyed machine, a fighter jet, two giant trees, a vine staircase with a cat, a train that grew over, a river, a laundromat in space, a flooded station with jellyfish, a night market and a whale made of stars.\n- They're far more detailed than the old ones, and they move: water, light, snow, rain, leaves, planets.\n- Your main playlist: another world each time you open it, and none twice until you've seen them all.\n- Every other playlist and album: gets its own world and keeps it.\n- The new worlds download by themselves once, about 13 MB. Until they're in you'll still see the old ones. They wait if Low Data Mode is on."
+    },
     {
       "version": "13.4",
       "notes": "\n- Hold a cover: a moment after it opens it turns into the largest one there is, and that's also the one you save.\n- Big player and album pages: the cover is as sharp as your screen can show.\n- Close and save buttons on a held cover: you can see them on white covers too."
@@ -58,10 +62,6 @@
     {
       "version": "12.1",
       "notes": "\n- Mini player and tab bar: real glass again. A blur that was put under it made it look flat and grey.\n- New pages: they get glass right away again, instead of waiting until they're checked.\n- Glitch catcher: it doesn't remove glass anymore. It only writes that down."
-    },
-    {
-      "version": "12.0",
-      "notes": "\n- Album songs: the name, artist and your plays are spaced evenly, and the ring doesn't touch the number under it.\n- Pressing the playing song: no more square light sticking out around the round shape.\n- Clock and battery: a soft shadow behind them when a big cover is up there, so you can read them on white.\n- Mini player lyrics: the old line disappears before it reaches the song's name.\n- Plus button: no glass circle, so it matches the buttons beside it."
     }
   ]
 }

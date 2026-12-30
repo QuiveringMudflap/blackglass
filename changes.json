@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "13.5",
+   "d": "2026-12-30",
+   "t": "15 new worlds behind the covers, and your main playlist shows a different one each time.",
+   "n": "- 15 new worlds when you spin a cover: a graffiti stairwell, a blizzard, a glass airport, a chrome angel, a three-eyed machine, a fighter jet, two giant trees, a vine staircase with a cat, a train that grew over, a river, a laundromat in space, a flooded station with jellyfish, a night market and a whale made of stars.\n- They're far more detailed than the old ones, and they move: water, light, snow, rain, leaves, planets.\n- Your main playlist: another world each time you open it, and none twice until you've seen them all.\n- Every other playlist and album: gets its own world and keeps it.\n- The new worlds download by themselves once, about 13 MB. Until they're in you'll still see the old ones. They wait if Low Data Mode is on."
+  },
+  {
    "v": "13.4",
    "d": "2026-12-29",
    "t": "Big covers are up to three times sharper.",
