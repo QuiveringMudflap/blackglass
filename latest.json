@@ -1,8 +1,12 @@
 {
-  "version": "14.5",
-  "sha256": "9d43807e7362e33e796be0cfa5b5a71e87f9b2fdef3bb2cecfcb7fae6969196f",
-  "notes": "- Artist pages: hidden video sections no longer make the whole page measure itself again while you scroll, and your spot stays put.\n- Safety net: if a hidden section keeps coming back, that page is left alone and shows it instead of jumping around.\n- No more X: Spotify's new X next to the save button is hidden and can't be pressed by accident.",
+  "version": "14.6",
+  "sha256": "9b42e16a8baa08eb67c97a209bc435b6bc686bf082309e604fb96f9574a27611",
+  "notes": "- Crash fixed: an artist photo with black corners on Home made BlackGlass swap the same picture forever until Spotify closed.\n- Safe mode: this version starts with it off again.",
   "history": [
+    {
+      "version": "14.6",
+      "notes": "\n- Crash fixed: an artist photo with black corners on Home made BlackGlass swap the same picture forever until Spotify closed.\n- Safe mode: this version starts with it off again."
+    },
     {
       "version": "14.5",
       "notes": "\n- Artist pages: hidden video sections no longer make the whole page measure itself again while you scroll, and your spot stays put.\n- Safety net: if a hidden section keeps coming back, that page is left alone and shows it instead of jumping around.\n- No more X: Spotify's new X next to the save button is hidden and can't be pressed by accident."
@@ -58,10 +62,6 @@
     {
       "version": "13.2",
       "notes": "\n- Prism: a new living look. Blurry light that drifts and splits into rainbow, on black, with soft grain. It's first in the list in Settings > Theme > Living.\n- Prism song: the same thing in the colours of whatever is playing.\n- Offline: no more strip along the bottom. A small Offline chip shows over the mini player for a few seconds instead.\n- Mini player bar: when you let go, the dot, the time and the thick line go at the same moment.\n- Pressed songs: a song you hold down lights up softly instead of turning black."
-    },
-    {
-      "version": "13.1",
-      "notes": "\n- Home: with the streak and today's time up top, the filters now scroll until the last one is fully clear of them.\n- Artist pages: \"See more\" sits lower, so it no longer touches the last song."
     }
   ]
 }
