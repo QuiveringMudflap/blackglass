@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "14.5",
+   "d": "2026-12-31",
+   "t": "Artist pages should stop freaking out while you scroll, and the X on the song title is gone.",
+   "n": "- Artist pages: hidden video sections no longer make the whole page measure itself again while you scroll, and your spot stays put.\n- Safety net: if a hidden section keeps coming back, that page is left alone and shows it instead of jumping around.\n- No more X: Spotify's new X next to the save button is hidden and can't be pressed by accident."
+  },
+  {
    "v": "14.4",
    "d": "2026-12-31",
    "t": "You can always swipe out of the player again, lyrics are on time, and a bunch of ugly edges are gone.",

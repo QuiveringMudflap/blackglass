@@ -1,8 +1,12 @@
 {
-  "version": "14.4",
-  "sha256": "b861f32976c8aad7cf5387380c982000c85cbfc2fa9894a09d8de84211a45648",
-  "notes": "- Player closes again: if Spotify doesn't react to your swipe down, BlackGlass closes the player itself.\n- Lyrics on time: they use Spotify's own times for the exact song now, and follow the progress bar while the player is open.\n- Pressed buttons: in the side menu and Create, a button lights up in its own shape. No more black slab or slivers at the sides.\n- Create menu: ends right after the last button instead of leaving an empty space.\n- Listening time on Home: a playlist's number of songs got stuck in front of it. Now it's only the time.\n- Artist pick: no more red corners.\n- Cosmic Car Wash: deleted from the 3D covers.",
+  "version": "14.5",
+  "sha256": "9d43807e7362e33e796be0cfa5b5a71e87f9b2fdef3bb2cecfcb7fae6969196f",
+  "notes": "- Artist pages: hidden video sections no longer make the whole page measure itself again while you scroll, and your spot stays put.\n- Safety net: if a hidden section keeps coming back, that page is left alone and shows it instead of jumping around.\n- No more X: Spotify's new X next to the save button is hidden and can't be pressed by accident.",
   "history": [
+    {
+      "version": "14.5",
+      "notes": "\n- Artist pages: hidden video sections no longer make the whole page measure itself again while you scroll, and your spot stays put.\n- Safety net: if a hidden section keeps coming back, that page is left alone and shows it instead of jumping around.\n- No more X: Spotify's new X next to the save button is hidden and can't be pressed by accident."
+    },
     {
       "version": "14.4",
       "notes": "\n- Player closes again: if Spotify doesn't react to your swipe down, BlackGlass closes the player itself.\n- Lyrics on time: they use Spotify's own times for the exact song now, and follow the progress bar while the player is open.\n- Pressed buttons: in the side menu and Create, a button lights up in its own shape. No more black slab or slivers at the sides.\n- Create menu: ends right after the last button instead of leaving an empty space.\n- Listening time on Home: a playlist's number of songs got stuck in front of it. Now it's only the time.\n- Artist pick: no more red corners.\n- Cosmic Car Wash: deleted from the 3D covers."
@@ -58,10 +62,6 @@
     {
       "version": "13.1",
       "notes": "\n- Home: with the streak and today's time up top, the filters now scroll until the last one is fully clear of them.\n- Artist pages: \"See more\" sits lower, so it no longer touches the last song."
-    },
-    {
-      "version": "13.0",
-      "notes": "\n- Mini player lyrics: undone the change from 12.0, so they work the way they did before. Long lines still come in parts.\n- Settings: the rows of a card no longer slide in one by one, which left gaps and overlaps between them."
     }
   ]
 }
