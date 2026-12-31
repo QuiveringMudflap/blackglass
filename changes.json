@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "14.8",
+   "d": "2026-12-31",
+   "t": "A real burning flame for your streak, the player comes up quicker, and no more black box in the side menu.",
+   "n": "- Streak page: the flame burns and throws sparks, the number counts up, and the ring runs from red to gold with a bright tip. The yellow blob at its start is gone.\n- Small flames: the same fire everywhere, on Home, in the week and in the pop-ups.\n- Right side swipe: swiping up there always brings up the player now, also when the list was still rolling. The switch for it is under Mini player: From the right side too.\n- Opening the player: it reacts after half the distance and the small player keeps rising while Spotify gets the big one ready.\n- Side menu: a row you hold keeps its glass and round corners instead of turning into a black box."
+  },
+  {
    "v": "14.7",
    "d": "2026-12-31",
    "t": "The tab bar highlights look right now, and reports go to GitHub.",

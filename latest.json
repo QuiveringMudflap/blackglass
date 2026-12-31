@@ -1,8 +1,12 @@
 {
-  "version": "14.7",
-  "sha256": "91771ac40301051dd067eaf25cb1ed89cc1ecabe815a6ce822d6353ad8e4b325",
-  "notes": "- Glow: it's soft light behind the icon now, inside the bar, instead of a flat grey circle poking out.\n- Pill on Bubbles: the bubble you're on lights up and gets a bit bigger, with a sharp icon.\n- Glow on Bubbles: the light shines out from behind the bubble you're on.\n- Dot: sits lower when the button names are on, so it isn't on top of the word.\n- Crash window: a button that copies the report and opens a new issue on GitHub. Same for the screen report and the glitch list in settings.",
+  "version": "14.8",
+  "sha256": "bef94256f6bc906da61686e8d5133ab19dab7d1c9bcd5df2fad00c7a6d6c4e7e",
+  "notes": "- Streak page: the flame burns and throws sparks, the number counts up, and the ring runs from red to gold with a bright tip. The yellow blob at its start is gone.\n- Small flames: the same fire everywhere, on Home, in the week and in the pop-ups.\n- Right side swipe: swiping up there always brings up the player now, also when the list was still rolling. The switch for it is under Mini player: From the right side too.\n- Opening the player: it reacts after half the distance and the small player keeps rising while Spotify gets the big one ready.\n- Side menu: a row you hold keeps its glass and round corners instead of turning into a black box.",
   "history": [
+    {
+      "version": "14.8",
+      "notes": "\n- Streak page: the flame burns and throws sparks, the number counts up, and the ring runs from red to gold with a bright tip. The yellow blob at its start is gone.\n- Small flames: the same fire everywhere, on Home, in the week and in the pop-ups.\n- Right side swipe: swiping up there always brings up the player now, also when the list was still rolling. The switch for it is under Mini player: From the right side too.\n- Opening the player: it reacts after half the distance and the small player keeps rising while Spotify gets the big one ready.\n- Side menu: a row you hold keeps its glass and round corners instead of turning into a black box."
+    },
     {
       "version": "14.7",
       "notes": "\n- Glow: it's soft light behind the icon now, inside the bar, instead of a flat grey circle poking out.\n- Pill on Bubbles: the bubble you're on lights up and gets a bit bigger, with a sharp icon.\n- Glow on Bubbles: the light shines out from behind the bubble you're on.\n- Dot: sits lower when the button names are on, so it isn't on top of the word.\n- Crash window: a button that copies the report and opens a new issue on GitHub. Same for the screen report and the glitch list in settings."
@@ -58,10 +62,6 @@
     {
       "version": "13.4",
       "notes": "\n- Hold a cover: a moment after it opens it turns into the largest one there is, and that's also the one you save.\n- Big player and album pages: the cover is as sharp as your screen can show.\n- Close and save buttons on a held cover: you can see them on white covers too."
-    },
-    {
-      "version": "13.3",
-      "notes": "\n- Glass: edges you see through cards, chips and the search bar are smooth instead of pixelated.\n- Big player: no more line under the Credits card.\n- Settings: every row stays right against the next one."
     }
   ]
 }
