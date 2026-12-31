@@ -1,8 +1,12 @@
 {
-  "version": "14.3",
-  "sha256": "018c74d416a450e87dc96588f9897a3d7851a5e7d6c4ad02a2d935b1ede05852",
-  "notes": "- Swipe signs are glass: the pin, the queue sign and the others sit in a clear glass bubble that grows as you swipe, instead of on a flat coloured square.\n- No dark box: a row you were touching left a dark box behind when you started to swipe it. It's gone as soon as you move.",
+  "version": "14.4",
+  "sha256": "b861f32976c8aad7cf5387380c982000c85cbfc2fa9894a09d8de84211a45648",
+  "notes": "- Player closes again: if Spotify doesn't react to your swipe down, BlackGlass closes the player itself.\n- Lyrics on time: they use Spotify's own times for the exact song now, and follow the progress bar while the player is open.\n- Pressed buttons: in the side menu and Create, a button lights up in its own shape. No more black slab or slivers at the sides.\n- Create menu: ends right after the last button instead of leaving an empty space.\n- Listening time on Home: a playlist's number of songs got stuck in front of it. Now it's only the time.\n- Artist pick: no more red corners.\n- Cosmic Car Wash: deleted from the 3D covers.",
   "history": [
+    {
+      "version": "14.4",
+      "notes": "\n- Player closes again: if Spotify doesn't react to your swipe down, BlackGlass closes the player itself.\n- Lyrics on time: they use Spotify's own times for the exact song now, and follow the progress bar while the player is open.\n- Pressed buttons: in the side menu and Create, a button lights up in its own shape. No more black slab or slivers at the sides.\n- Create menu: ends right after the last button instead of leaving an empty space.\n- Listening time on Home: a playlist's number of songs got stuck in front of it. Now it's only the time.\n- Artist pick: no more red corners.\n- Cosmic Car Wash: deleted from the 3D covers."
+    },
     {
       "version": "14.3",
       "notes": "\n- Swipe signs are glass: the pin, the queue sign and the others sit in a clear glass bubble that grows as you swipe, instead of on a flat coloured square.\n- No dark box: a row you were touching left a dark box behind when you started to swipe it. It's gone as soon as you move."
@@ -58,10 +62,6 @@
     {
       "version": "13.0",
       "notes": "\n- Mini player lyrics: undone the change from 12.0, so they work the way they did before. Long lines still come in parts.\n- Settings: the rows of a card no longer slide in one by one, which left gaps and overlaps between them."
-    },
-    {
-      "version": "12.9",
-      "notes": "\n- Home: the two chips now stand right behind the last filter that fits, with the same gap as the others. The rest of the filters are a swipe away.\n- Time chip: a bit smaller, with words the size of the filters."
     }
   ]
 }

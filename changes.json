@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "14.4",
+   "d": "2026-12-31",
+   "t": "You can always swipe out of the player again, lyrics are on time, and a bunch of ugly edges are gone.",
+   "n": "- Player closes again: if Spotify doesn't react to your swipe down, BlackGlass closes the player itself.\n- Lyrics on time: they use Spotify's own times for the exact song now, and follow the progress bar while the player is open.\n- Pressed buttons: in the side menu and Create, a button lights up in its own shape. No more black slab or slivers at the sides.\n- Create menu: ends right after the last button instead of leaving an empty space.\n- Listening time on Home: a playlist's number of songs got stuck in front of it. Now it's only the time.\n- Artist pick: no more red corners.\n- Cosmic Car Wash: deleted from the 3D covers."
+  },
+  {
    "v": "14.3",
    "d": "2026-12-31",
    "t": "Swiping a row looks clean now. No more grey square and dark box.",
