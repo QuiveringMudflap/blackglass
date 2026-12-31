@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "14.3",
+   "d": "2026-12-31",
+   "t": "Swiping a row looks clean now. No more grey square and dark box.",
+   "n": "- Swipe signs are glass: the pin, the queue sign and the others sit in a clear glass bubble that grows as you swipe, instead of on a flat coloured square.\n- No dark box: a row you were touching left a dark box behind when you started to swipe it. It's gone as soon as you move."
+  },
+  {
    "v": "14.2",
    "d": "2026-12-30",
    "t": "The graffiti staircase is a real 3D place now, with a skater sitting on the steps. Your main playlist shows it first.",

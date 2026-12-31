@@ -1,8 +1,12 @@
 {
-  "version": "14.2",
-  "sha256": "6f7a8bd59b22e2ca79f855286a5c1d63baa89641825ffd964649101b47cbe69c",
-  "notes": "- Graffiti Stairs is built from real things: curved wall, steps, window, twisted railing. Tilt it and you look past the bars, down on the steps and out of the window\n- New person on the steps: a made-up skater with a huge hoodie, baggy jeans, headphones and his board. The girl from before is gone\n- The light is real: the window lights him, and he throws a soft shadow on the steps\n- Soft light falls in from the window, with a bit of dust in it\n- Fixed tiny dots that could light up like a lamp on edges in the 3D worlds",
+  "version": "14.3",
+  "sha256": "018c74d416a450e87dc96588f9897a3d7851a5e7d6c4ad02a2d935b1ede05852",
+  "notes": "- Swipe signs are glass: the pin, the queue sign and the others sit in a clear glass bubble that grows as you swipe, instead of on a flat coloured square.\n- No dark box: a row you were touching left a dark box behind when you started to swipe it. It's gone as soon as you move.",
   "history": [
+    {
+      "version": "14.3",
+      "notes": "\n- Swipe signs are glass: the pin, the queue sign and the others sit in a clear glass bubble that grows as you swipe, instead of on a flat coloured square.\n- No dark box: a row you were touching left a dark box behind when you started to swipe it. It's gone as soon as you move."
+    },
     {
       "version": "14.2",
       "notes": "\n- Graffiti Stairs is built from real things: curved wall, steps, window, twisted railing. Tilt it and you look past the bars, down on the steps and out of the window\n- New person on the steps: a made-up skater with a huge hoodie, baggy jeans, headphones and his board. The girl from before is gone\n- The light is real: the window lights him, and he throws a soft shadow on the steps\n- Soft light falls in from the window, with a bit of dust in it\n- Fixed tiny dots that could light up like a lamp on edges in the 3D worlds"
@@ -58,10 +62,6 @@
     {
       "version": "12.9",
       "notes": "\n- Home: the two chips now stand right behind the last filter that fits, with the same gap as the others. The rest of the filters are a swipe away.\n- Time chip: a bit smaller, with words the size of the filters."
-    },
-    {
-      "version": "12.8",
-      "notes": "\n- Time listened today: 3h 1m instead of 3:01. Under an hour it's just the minutes, like 42m."
     }
   ]
 }
