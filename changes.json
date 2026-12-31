@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "14.7",
+   "d": "2026-12-31",
+   "t": "The tab bar highlights look right now, and reports go to GitHub.",
+   "n": "- Glow: it's soft light behind the icon now, inside the bar, instead of a flat grey circle poking out.\n- Pill on Bubbles: the bubble you're on lights up and gets a bit bigger, with a sharp icon.\n- Glow on Bubbles: the light shines out from behind the bubble you're on.\n- Dot: sits lower when the button names are on, so it isn't on top of the word.\n- Crash window: a button that copies the report and opens a new issue on GitHub. Same for the screen report and the glitch list in settings."
+  },
+  {
    "v": "14.6",
    "d": "2026-12-31",
    "t": "Fixes the crash right after opening Spotify.",

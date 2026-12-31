@@ -1,8 +1,12 @@
 {
-  "version": "14.6",
-  "sha256": "9b42e16a8baa08eb67c97a209bc435b6bc686bf082309e604fb96f9574a27611",
-  "notes": "- Crash fixed: an artist photo with black corners on Home made BlackGlass swap the same picture forever until Spotify closed.\n- Safe mode: this version starts with it off again.",
+  "version": "14.7",
+  "sha256": "91771ac40301051dd067eaf25cb1ed89cc1ecabe815a6ce822d6353ad8e4b325",
+  "notes": "- Glow: it's soft light behind the icon now, inside the bar, instead of a flat grey circle poking out.\n- Pill on Bubbles: the bubble you're on lights up and gets a bit bigger, with a sharp icon.\n- Glow on Bubbles: the light shines out from behind the bubble you're on.\n- Dot: sits lower when the button names are on, so it isn't on top of the word.\n- Crash window: a button that copies the report and opens a new issue on GitHub. Same for the screen report and the glitch list in settings.",
   "history": [
+    {
+      "version": "14.7",
+      "notes": "\n- Glow: it's soft light behind the icon now, inside the bar, instead of a flat grey circle poking out.\n- Pill on Bubbles: the bubble you're on lights up and gets a bit bigger, with a sharp icon.\n- Glow on Bubbles: the light shines out from behind the bubble you're on.\n- Dot: sits lower when the button names are on, so it isn't on top of the word.\n- Crash window: a button that copies the report and opens a new issue on GitHub. Same for the screen report and the glitch list in settings."
+    },
     {
       "version": "14.6",
       "notes": "\n- Crash fixed: an artist photo with black corners on Home made BlackGlass swap the same picture forever until Spotify closed.\n- Safe mode: this version starts with it off again."
@@ -58,10 +62,6 @@
     {
       "version": "13.3",
       "notes": "\n- Glass: edges you see through cards, chips and the search bar are smooth instead of pixelated.\n- Big player: no more line under the Credits card.\n- Settings: every row stays right against the next one."
-    },
-    {
-      "version": "13.2",
-      "notes": "\n- Prism: a new living look. Blurry light that drifts and splits into rainbow, on black, with soft grain. It's first in the list in Settings > Theme > Living.\n- Prism song: the same thing in the colours of whatever is playing.\n- Offline: no more strip along the bottom. A small Offline chip shows over the mini player for a few seconds instead.\n- Mini player bar: when you let go, the dot, the time and the thick line go at the same moment.\n- Pressed songs: a song you hold down lights up softly instead of turning black."
     }
   ]
 }
