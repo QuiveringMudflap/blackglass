@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "15.6",
+   "d": "2027-01-01",
+   "t": "covers in the queue really go on to the right, and the streak fire throws real sparks.",
+   "n": "- Longer covers in the queue: the picture itself carries on behind the title, so a field stays a field. People and words stay where they are. Covers that can't go on keep the soft fade.\n- New sparks: thin glowing streaks that ride the hot air, cool down to dark red and sometimes pop in a bunch.\n- New small flames: one clean flame on Home and in the week row.\n- Dev mode: a see-through button that's always on the screen and copies a picture and the report with one tap. It's off until you turn it on, under help in the settings."
+  },
+  {
    "v": "15.5",
    "d": "2027-01-01",
    "t": "scrolling should feel lighter again.",

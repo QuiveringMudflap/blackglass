@@ -1,8 +1,12 @@
 {
-  "version": "15.5",
-  "sha256": "8f180bf6b99491db13af90ac40815416f6dccdf393dfa13741c8019a193a79d0",
-  "notes": "- Lighter background: the Prism background now takes the phone far less work to draw, and looks the same.",
+  "version": "15.6",
+  "sha256": "05e982a87aa5eadf441a3d5c22eadeb70612bb07bdf8919d1f301862ca13d05d",
+  "notes": "- Longer covers in the queue: the picture itself carries on behind the title, so a field stays a field. People and words stay where they are. Covers that can't go on keep the soft fade.\n- New sparks: thin glowing streaks that ride the hot air, cool down to dark red and sometimes pop in a bunch.\n- New small flames: one clean flame on Home and in the week row.\n- Dev mode: a see-through button that's always on the screen and copies a picture and the report with one tap. It's off until you turn it on, under help in the settings.",
   "history": [
+    {
+      "version": "15.6",
+      "notes": "\n- Longer covers in the queue: the picture itself carries on behind the title, so a field stays a field. People and words stay where they are. Covers that can't go on keep the soft fade.\n- New sparks: thin glowing streaks that ride the hot air, cool down to dark red and sometimes pop in a bunch.\n- New small flames: one clean flame on Home and in the week row.\n- Dev mode: a see-through button that's always on the screen and copies a picture and the report with one tap. It's off until you turn it on, under help in the settings."
+    },
     {
       "version": "15.5",
       "notes": "\n- Lighter background: the Prism background now takes the phone far less work to draw, and looks the same."
@@ -58,10 +62,6 @@
     {
       "version": "14.2",
       "notes": "\n- Graffiti Stairs is built from real things: curved wall, steps, window, twisted railing. Tilt it and you look past the bars, down on the steps and out of the window\n- New person on the steps: a made-up skater with a huge hoodie, baggy jeans, headphones and his board. The girl from before is gone\n- The light is real: the window lights him, and he throws a soft shadow on the steps\n- Soft light falls in from the window, with a bit of dust in it\n- Fixed tiny dots that could light up like a lamp on edges in the 3D worlds"
-    },
-    {
-      "version": "14.1",
-      "notes": "\n- Cat Stairs rebuilt: real walls, steps, a railing, a cat and about 130,000 separate leaves. Look left along the wall, look right under the other stairs\n- The three-eyed girl rebuilt: real head, hair cables, hand and computer, with a city behind her that you only see when you turn\n- Her eyes follow you when you turn the cover, and she blinks\n- The sky on her computer screen moves\n- No more grain over covers: the film grain on the page now goes around them\n- The frame of every turning cover has smooth edges, no more jagged steps\n- Your main playlist shows these two first, the girl and then the cat\n- The other worlds are still the old kind. They get the same treatment next"
     }
   ]
 }
