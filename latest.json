@@ -1,8 +1,12 @@
 {
-  "version": "15.9",
-  "sha256": "4b4769073ff4184cabc1a192b9a43d86963a3db2c98c48b64d3c5d81f2e73c53",
-  "notes": "- Closing the player: if you pull it down and Spotify doesn't react, BlackGlass now closes it itself.",
+  "version": "16.0",
+  "sha256": "adba4f3a0a0b4b46cbaac63a0a1857af3eac62201506871a0db366ef5c4bc9e5",
+  "notes": "- No more gap: the plus menu ends right under its last button.\n- Two by two: Playlist and Collaborative playlist on top, Blend and Jam below, each with its icon over its name.\n- Shorter: it's about half as tall, close to your thumb.\n- White icons: the grey circles behind them are gone.\n- Easy to close: tap anywhere above it, or swipe it down.",
   "history": [
+    {
+      "version": "16.0",
+      "notes": "\n- No more gap: the plus menu ends right under its last button.\n- Two by two: Playlist and Collaborative playlist on top, Blend and Jam below, each with its icon over its name.\n- Shorter: it's about half as tall, close to your thumb.\n- White icons: the grey circles behind them are gone.\n- Easy to close: tap anywhere above it, or swipe it down."
+    },
     {
       "version": "15.9",
       "notes": "\n- Closing the player: if you pull it down and Spotify doesn't react, BlackGlass now closes it itself."
@@ -58,10 +62,6 @@
     {
       "version": "14.6",
       "notes": "\n- Crash fixed: an artist photo with black corners on Home made BlackGlass swap the same picture forever until Spotify closed.\n- Safe mode: this version starts with it off again."
-    },
-    {
-      "version": "14.5",
-      "notes": "\n- Artist pages: hidden video sections no longer make the whole page measure itself again while you scroll, and your spot stays put.\n- Safety net: if a hidden section keeps coming back, that page is left alone and shows it instead of jumping around.\n- No more X: Spotify's new X next to the save button is hidden and can't be pressed by accident."
     }
   ]
 }

@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "16.0",
+   "d": "2027-01-01",
+   "t": "The plus menu is now four tiles, two by two, and the empty gap at the bottom is gone.",
+   "n": "- No more gap: the plus menu ends right under its last button.\n- Two by two: Playlist and Collaborative playlist on top, Blend and Jam below, each with its icon over its name.\n- Shorter: it's about half as tall, close to your thumb.\n- White icons: the grey circles behind them are gone.\n- Easy to close: tap anywhere above it, or swipe it down."
+  },
+  {
    "v": "15.9",
    "d": "2027-01-01",
    "t": "you can always swipe the player away again.",
