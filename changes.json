@@ -1,6 +1,13 @@
 {
  "all": [
   {
+   "v": "16.2",
+   "d": "2027-01-01",
+   "t": "The plus menu no longer has a tall empty pane of glass above its four tiles.",
+   "n": "- Empty glass gone: the glass behind the plus menu now ends right above the tiles.\n- Rounder: all four corners of the menu follow the corners of the tiles.",
+   "s": "3e511abb0c7b115a2cf33b348d29792045b6a92d509241cc18a49fa28943bc21"
+  },
+  {
    "v": "16.1",
    "d": "2027-01-01",
    "t": "The player opens the moment you tap, and queue covers keep their real colours.",
