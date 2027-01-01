@@ -1,8 +1,12 @@
 {
-  "version": "16.2",
-  "sha256": "3e511abb0c7b115a2cf33b348d29792045b6a92d509241cc18a49fa28943bc21",
-  "notes": "- Empty glass gone: the glass behind the plus menu now ends right above the tiles.\n- Rounder: all four corners of the menu follow the corners of the tiles.",
+  "version": "16.3",
+  "sha256": "399e50faae2988a5053162221b5940b713b8f1f1c4df172cecac5de93976c06d",
+  "notes": "- Double tap: it likes the song again. Since 16.1 the second tap was always counted as too slow, so only the player opened.\n- Same speed: one tap still opens the player right away.",
   "history": [
+    {
+      "version": "16.3",
+      "notes": "\n- Double tap: it likes the song again. Since 16.1 the second tap was always counted as too slow, so only the player opened.\n- Same speed: one tap still opens the player right away."
+    },
     {
       "version": "16.2",
       "notes": "\n- Empty glass gone: the glass behind the plus menu now ends right above the tiles.\n- Rounder: all four corners of the menu follow the corners of the tiles."
@@ -58,10 +62,6 @@
     {
       "version": "14.9",
       "notes": "\n- Glass transparency: a slider under Glass and movement, with real glass over a moving page so you see it before you pick it. Every piece of glass in the app follows.\n- Dynamic: a switch in the same place, on to begin with. Each piece of glass has its own level then, the way it always was.\n- Easier to read: when the glass is nearly clear, words on the small player and buttons get a soft shade.\n- Artist pages: the box about the artist is glass with round corners, and Follow is filled in."
-    },
-    {
-      "version": "14.8",
-      "notes": "\n- Streak page: the flame burns and throws sparks, the number counts up, and the ring runs from red to gold with a bright tip. The yellow blob at its start is gone.\n- Small flames: the same fire everywhere, on Home, in the week and in the pop-ups.\n- Right side swipe: swiping up there always brings up the player now, also when the list was still rolling. The switch for it is under Mini player: From the right side too.\n- Opening the player: it reacts after half the distance and the small player keeps rising while Spotify gets the big one ready.\n- Side menu: a row you hold keeps its glass and round corners instead of turning into a black box."
     }
   ]
 }

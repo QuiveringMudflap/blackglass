@@ -1,6 +1,13 @@
 {
  "all": [
   {
+   "v": "16.3",
+   "d": "2027-01-01",
+   "t": "Double-tapping the mini player likes songs again.",
+   "n": "- Double tap: it likes the song again. Since 16.1 the second tap was always counted as too slow, so only the player opened.\n- Same speed: one tap still opens the player right away.",
+   "s": "399e50faae2988a5053162221b5940b713b8f1f1c4df172cecac5de93976c06d"
+  },
+  {
    "v": "16.2",
    "d": "2027-01-01",
    "t": "The plus menu no longer has a tall empty pane of glass above its four tiles.",
