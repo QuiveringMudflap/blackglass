@@ -1,8 +1,12 @@
 {
-  "version": "15.2",
-  "sha256": "549c01609893473ac7868b974decdbb47ee62596e54dd5fd7d40bce8f24983ec",
-  "notes": "- New fire: worked out as real burning gas, so it licks, splits and tears off bits. No visible jump when it starts over.\n- It gives light: the page, the ring and the top of the number flicker along with it.\n- New sparks: tiny and uneven, drifting off in different directions.\n- Small flames: Home and the week use a still from the same fire.\n- Light on the phone: it stops when you scroll it out of sight or leave the page.",
+  "version": "15.3",
+  "sha256": "99f747e38271e47cdc67b0913f38830497c584431af1d1ad3d70f47180ce775a",
+  "notes": "- Top 200 that updates itself: when a song passes the last one in plays, it goes in and the last one drops out. You get a small message when it happens.\n- Renamed artists: a song that Spotify moved to another artist name keeps its real number of plays in that list.\n- Reports: they now say what the last swap did.",
   "history": [
+    {
+      "version": "15.3",
+      "notes": "\n- Top 200 that updates itself: when a song passes the last one in plays, it goes in and the last one drops out. You get a small message when it happens.\n- Renamed artists: a song that Spotify moved to another artist name keeps its real number of plays in that list.\n- Reports: they now say what the last swap did."
+    },
     {
       "version": "15.2",
       "notes": "\n- New fire: worked out as real burning gas, so it licks, splits and tears off bits. No visible jump when it starts over.\n- It gives light: the page, the ring and the top of the number flicker along with it.\n- New sparks: tiny and uneven, drifting off in different directions.\n- Small flames: Home and the week use a still from the same fire.\n- Light on the phone: it stops when you scroll it out of sight or leave the page."
@@ -58,10 +62,6 @@
     {
       "version": "13.9",
       "notes": "\n- Cat world: the cat on the stairs hasn't opened since 13.7, and your phone kept downloading it again. Fixed."
-    },
-    {
-      "version": "13.8",
-      "notes": "\n- Smoother background: it's now fixed to the list, so it can't trail behind however fast you scroll. Your finger doesn't push the colours around while you scroll either. The same goes for the background behind glass, and for pages sliding in and out.\n- No more repeats: with \"Best ones near the top\" on, a good song no longer comes back a few songs later. It only picks ones you haven't heard for at least a day, never the same artist twice close together, and it remembers after a restart.\n- Date added: songs in a playlist show the day you added them, small, after your own plays. There's a switch for it under Playlists and artists.\n- Swipe up for the player: from the mini player, the tab bar, just above them, or the lower right side of the page. Swiping down there still scrolls. Two switches for it under Mini player.\n- Home shortcuts: swiping up on the mini player used to open those. It does again if you turn off \"Swipe up to open the player\".\n- Heart: when it breaks, the little spike on top is gone.\n- Share menu: the dark square behind Search is gone, this time in the right place.\n- Worlds: one of the worlds behind your covers is gone. A playlist that had it gets another one."
     }
   ]
 }

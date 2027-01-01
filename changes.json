@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "15.3",
+   "d": "2027-01-01",
+   "t": "Most Played is your real lifetime top 200, and keeps itself right.",
+   "n": "- Top 200 that updates itself: when a song passes the last one in plays, it goes in and the last one drops out. You get a small message when it happens.\n- Renamed artists: a song that Spotify moved to another artist name keeps its real number of plays in that list.\n- Reports: they now say what the last swap did."
+  },
+  {
    "v": "15.2",
    "d": "2027-01-01",
    "t": "the fire on the streak page looks like actual fire now.",
