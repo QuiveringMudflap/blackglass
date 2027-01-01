@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "15.0",
+   "d": "2027-01-01",
+   "t": "The glass on artist pages is really there now.",
+   "n": "- Artist box: glass behind the photo, name and text, with round corners. 14.9 looked for it in the wrong way and never found it.\n- Outlined buttons: Follow, See more and the others like them are filled with glass, on every page that has them."
+  },
+  {
    "v": "14.9",
    "d": "2027-01-01",
    "t": "One slider for how see-through all the glass is, with a live preview, and the artist box has its glass.",
