@@ -1,8 +1,12 @@
 {
-  "version": "15.3",
-  "sha256": "99f747e38271e47cdc67b0913f38830497c584431af1d1ad3d70f47180ce775a",
-  "notes": "- Top 200 that updates itself: when a song passes the last one in plays, it goes in and the last one drops out. You get a small message when it happens.\n- Renamed artists: a song that Spotify moved to another artist name keeps its real number of plays in that list.\n- Reports: they now say what the last swap did.",
+  "version": "15.4",
+  "sha256": "ec80b038b15dd202681ab59f48ace03d686ebd63ea3d76af4f5604251921d409",
+  "notes": "- Cover flash: after you swipe a big cover away, the page behind it just fades back in, without going dark again first.",
   "history": [
+    {
+      "version": "15.4",
+      "notes": "\n- Cover flash: after you swipe a big cover away, the page behind it just fades back in, without going dark again first."
+    },
     {
       "version": "15.3",
       "notes": "\n- Top 200 that updates itself: when a song passes the last one in plays, it goes in and the last one drops out. You get a small message when it happens.\n- Renamed artists: a song that Spotify moved to another artist name keeps its real number of plays in that list.\n- Reports: they now say what the last swap did."
@@ -58,10 +62,6 @@
     {
       "version": "14.0",
       "notes": "\n- Cat Stairs: rebuilt from scratch. Thick hanging vines, a proper window, worn steps with sunlit edges, a rusty railing and a new cat with real fur.\n- Tilting: the worlds now lie behind a frame with thick sides, and looking in from the side shows more of the room. No more smearing or mirrored bits.\n- Steep angles: past about 55 degrees it turns into glass that reflects your cover.\n- Sharper: worlds stay crisp at a slant."
-    },
-    {
-      "version": "13.9",
-      "notes": "\n- Cat world: the cat on the stairs hasn't opened since 13.7, and your phone kept downloading it again. Fixed."
     }
   ]
 }

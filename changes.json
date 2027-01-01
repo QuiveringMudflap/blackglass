@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "15.4",
+   "d": "2027-01-01",
+   "t": "no more black flash when you swipe a cover away.",
+   "n": "- Cover flash: after you swipe a big cover away, the page behind it just fades back in, without going dark again first."
+  },
+  {
    "v": "15.3",
    "d": "2027-01-01",
    "t": "Most Played is your real lifetime top 200, and keeps itself right.",
