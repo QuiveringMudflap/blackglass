@@ -1,8 +1,12 @@
 {
-  "version": "16.0",
-  "sha256": "adba4f3a0a0b4b46cbaac63a0a1857af3eac62201506871a0db366ef5c4bc9e5",
-  "notes": "- No more gap: the plus menu ends right under its last button.\n- Two by two: Playlist and Collaborative playlist on top, Blend and Jam below, each with its icon over its name.\n- Shorter: it's about half as tall, close to your thumb.\n- White icons: the grey circles behind them are gone.\n- Easy to close: tap anywhere above it, or swipe it down.",
+  "version": "16.1",
+  "sha256": "a227561619c0f59ecd494fe770908872067b7c48a5640cc946d43439741a7edd",
+  "notes": "- Opens instantly: one tap on the mini player no longer waits to see if a second one follows.\n- Grows open: the mini player itself stretches out to the full screen, and the title and buttons come in after it.\n- Double tap: the second tap likes the song and folds the player neatly back into the mini player.\n- Queue colours: bright covers no longer turn grey, and every cover keeps its own colours to the end of the row.\n- Queue words: they have a shadow now, so you can read them on any cover.\n- People on covers: when someone fills the whole cover, its colours carry on instead of turning into the background.\n- Updates: What changed and Check for updates now always agree, and the Updates page checks again when you open it.",
   "history": [
+    {
+      "version": "16.1",
+      "notes": "\n- Opens instantly: one tap on the mini player no longer waits to see if a second one follows.\n- Grows open: the mini player itself stretches out to the full screen, and the title and buttons come in after it.\n- Double tap: the second tap likes the song and folds the player neatly back into the mini player.\n- Queue colours: bright covers no longer turn grey, and every cover keeps its own colours to the end of the row.\n- Queue words: they have a shadow now, so you can read them on any cover.\n- People on covers: when someone fills the whole cover, its colours carry on instead of turning into the background.\n- Updates: What changed and Check for updates now always agree, and the Updates page checks again when you open it."
+    },
     {
       "version": "16.0",
       "notes": "\n- No more gap: the plus menu ends right under its last button.\n- Two by two: Playlist and Collaborative playlist on top, Blend and Jam below, each with its icon over its name.\n- Shorter: it's about half as tall, close to your thumb.\n- White icons: the grey circles behind them are gone.\n- Easy to close: tap anywhere above it, or swipe it down."
@@ -58,10 +62,6 @@
     {
       "version": "14.7",
       "notes": "\n- Glow: it's soft light behind the icon now, inside the bar, instead of a flat grey circle poking out.\n- Pill on Bubbles: the bubble you're on lights up and gets a bit bigger, with a sharp icon.\n- Glow on Bubbles: the light shines out from behind the bubble you're on.\n- Dot: sits lower when the button names are on, so it isn't on top of the word.\n- Crash window: a button that copies the report and opens a new issue on GitHub. Same for the screen report and the glitch list in settings."
-    },
-    {
-      "version": "14.6",
-      "notes": "\n- Crash fixed: an artist photo with black corners on Home made BlackGlass swap the same picture forever until Spotify closed.\n- Safe mode: this version starts with it off again."
     }
   ]
 }
