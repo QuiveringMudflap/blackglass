@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "15.8",
+   "d": "2027-01-01",
+   "t": "another go at the dev button, done the way that's known to work.",
+   "n": "- Dev button: it now lies in the app itself, like our little messages, instead of in a window of its own. The first time, a message tells you where it is."
+  },
+  {
    "v": "15.7",
    "d": "2027-01-01",
    "t": "the dev button really shows up now.",

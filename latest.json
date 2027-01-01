@@ -1,8 +1,12 @@
 {
-  "version": "15.7",
-  "sha256": "f12f4e198ecdf82ec7cce680f6cca0f3fdcc4973e3226263b086ced6271de92d",
-  "notes": "- Dev button: it never appeared in 15.6. Now it does, and it beats for a few seconds so you can see where it is.\n- Two fingers: holding two fingers keeps working until you've used the button once, so you're never without either.",
+  "version": "15.8",
+  "sha256": "3202b12ec247cf9fc4b628272ef668b649743cab735b4d54a6785bb26eaed15d",
+  "notes": "- Dev button: it now lies in the app itself, like our little messages, instead of in a window of its own. The first time, a message tells you where it is.",
   "history": [
+    {
+      "version": "15.8",
+      "notes": "\n- Dev button: it now lies in the app itself, like our little messages, instead of in a window of its own. The first time, a message tells you where it is."
+    },
     {
       "version": "15.7",
       "notes": "\n- Dev button: it never appeared in 15.6. Now it does, and it beats for a few seconds so you can see where it is.\n- Two fingers: holding two fingers keeps working until you've used the button once, so you're never without either."
@@ -58,10 +62,6 @@
     {
       "version": "14.4",
       "notes": "\n- Player closes again: if Spotify doesn't react to your swipe down, BlackGlass closes the player itself.\n- Lyrics on time: they use Spotify's own times for the exact song now, and follow the progress bar while the player is open.\n- Pressed buttons: in the side menu and Create, a button lights up in its own shape. No more black slab or slivers at the sides.\n- Create menu: ends right after the last button instead of leaving an empty space.\n- Listening time on Home: a playlist's number of songs got stuck in front of it. Now it's only the time.\n- Artist pick: no more red corners.\n- Cosmic Car Wash: deleted from the 3D covers."
-    },
-    {
-      "version": "14.3",
-      "notes": "\n- Swipe signs are glass: the pin, the queue sign and the others sit in a clear glass bubble that grows as you swipe, instead of on a flat coloured square.\n- No dark box: a row you were touching left a dark box behind when you started to swipe it. It's gone as soon as you move."
     }
   ]
 }
