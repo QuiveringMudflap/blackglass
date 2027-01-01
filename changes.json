@@ -1,6 +1,13 @@
 {
  "all": [
   {
+   "v": "16.4",
+   "d": "2027-01-01",
+   "t": "Double-tapping the mini player likes the song again, done in a way that iOS can't block.",
+   "n": "- Double tap: the second tap likes the song, and the mini player folds neatly back into place.\n- One tap: the mini player starts growing the moment you let go, and the player takes over while it's still moving.",
+   "s": "e68d66ff588c6ade58895ee3a8b66188a300528018bb4fa7d1cddfc63fbeb74c"
+  },
+  {
    "v": "16.3",
    "d": "2027-01-01",
    "t": "Double-tapping the mini player likes songs again.",

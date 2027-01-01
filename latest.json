@@ -1,8 +1,12 @@
 {
-  "version": "16.3",
-  "sha256": "399e50faae2988a5053162221b5940b713b8f1f1c4df172cecac5de93976c06d",
-  "notes": "- Double tap: it likes the song again. Since 16.1 the second tap was always counted as too slow, so only the player opened.\n- Same speed: one tap still opens the player right away.",
+  "version": "16.4",
+  "sha256": "e68d66ff588c6ade58895ee3a8b66188a300528018bb4fa7d1cddfc63fbeb74c",
+  "notes": "- Double tap: the second tap likes the song, and the mini player folds neatly back into place.\n- One tap: the mini player starts growing the moment you let go, and the player takes over while it's still moving.",
   "history": [
+    {
+      "version": "16.4",
+      "notes": "\n- Double tap: the second tap likes the song, and the mini player folds neatly back into place.\n- One tap: the mini player starts growing the moment you let go, and the player takes over while it's still moving."
+    },
     {
       "version": "16.3",
       "notes": "\n- Double tap: it likes the song again. Since 16.1 the second tap was always counted as too slow, so only the player opened.\n- Same speed: one tap still opens the player right away."
@@ -58,10 +62,6 @@
     {
       "version": "15.0",
       "notes": "\n- Artist box: glass behind the photo, name and text, with round corners. 14.9 looked for it in the wrong way and never found it.\n- Outlined buttons: Follow, See more and the others like them are filled with glass, on every page that has them."
-    },
-    {
-      "version": "14.9",
-      "notes": "\n- Glass transparency: a slider under Glass and movement, with real glass over a moving page so you see it before you pick it. Every piece of glass in the app follows.\n- Dynamic: a switch in the same place, on to begin with. Each piece of glass has its own level then, the way it always was.\n- Easier to read: when the glass is nearly clear, words on the small player and buttons get a soft shade.\n- Artist pages: the box about the artist is glass with round corners, and Follow is filled in."
     }
   ]
 }
