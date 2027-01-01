@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "14.9",
+   "d": "2027-01-01",
+   "t": "One slider for how see-through all the glass is, with a live preview, and the artist box has its glass.",
+   "n": "- Glass transparency: a slider under Glass and movement, with real glass over a moving page so you see it before you pick it. Every piece of glass in the app follows.\n- Dynamic: a switch in the same place, on to begin with. Each piece of glass has its own level then, the way it always was.\n- Easier to read: when the glass is nearly clear, words on the small player and buttons get a soft shade.\n- Artist pages: the box about the artist is glass with round corners, and Follow is filled in."
+  },
+  {
    "v": "14.8",
    "d": "2026-12-31",
    "t": "A real burning flame for your streak, the player comes up quicker, and no more black box in the side menu.",

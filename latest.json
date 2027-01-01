@@ -1,8 +1,12 @@
 {
-  "version": "14.8",
-  "sha256": "bef94256f6bc906da61686e8d5133ab19dab7d1c9bcd5df2fad00c7a6d6c4e7e",
-  "notes": "- Streak page: the flame burns and throws sparks, the number counts up, and the ring runs from red to gold with a bright tip. The yellow blob at its start is gone.\n- Small flames: the same fire everywhere, on Home, in the week and in the pop-ups.\n- Right side swipe: swiping up there always brings up the player now, also when the list was still rolling. The switch for it is under Mini player: From the right side too.\n- Opening the player: it reacts after half the distance and the small player keeps rising while Spotify gets the big one ready.\n- Side menu: a row you hold keeps its glass and round corners instead of turning into a black box.",
+  "version": "14.9",
+  "sha256": "0ebc74f2b0460449c4503d092f3071666fdf8b01bbcbec3370e57c02a1b42901",
+  "notes": "- Glass transparency: a slider under Glass and movement, with real glass over a moving page so you see it before you pick it. Every piece of glass in the app follows.\n- Dynamic: a switch in the same place, on to begin with. Each piece of glass has its own level then, the way it always was.\n- Easier to read: when the glass is nearly clear, words on the small player and buttons get a soft shade.\n- Artist pages: the box about the artist is glass with round corners, and Follow is filled in.",
   "history": [
+    {
+      "version": "14.9",
+      "notes": "\n- Glass transparency: a slider under Glass and movement, with real glass over a moving page so you see it before you pick it. Every piece of glass in the app follows.\n- Dynamic: a switch in the same place, on to begin with. Each piece of glass has its own level then, the way it always was.\n- Easier to read: when the glass is nearly clear, words on the small player and buttons get a soft shade.\n- Artist pages: the box about the artist is glass with round corners, and Follow is filled in."
+    },
     {
       "version": "14.8",
       "notes": "\n- Streak page: the flame burns and throws sparks, the number counts up, and the ring runs from red to gold with a bright tip. The yellow blob at its start is gone.\n- Small flames: the same fire everywhere, on Home, in the week and in the pop-ups.\n- Right side swipe: swiping up there always brings up the player now, also when the list was still rolling. The switch for it is under Mini player: From the right side too.\n- Opening the player: it reacts after half the distance and the small player keeps rising while Spotify gets the big one ready.\n- Side menu: a row you hold keeps its glass and round corners instead of turning into a black box."
@@ -58,10 +62,6 @@
     {
       "version": "13.5",
       "notes": "\n- 15 new worlds when you spin a cover: a graffiti stairwell, a blizzard, a glass airport, a chrome angel, a three-eyed machine, a fighter jet, two giant trees, a vine staircase with a cat, a train that grew over, a river, a laundromat in space, a flooded station with jellyfish, a night market and a whale made of stars.\n- They're far more detailed than the old ones, and they move: water, light, snow, rain, leaves, planets.\n- Your main playlist: another world each time you open it, and none twice until you've seen them all.\n- Every other playlist and album: gets its own world and keeps it.\n- The new worlds download by themselves once, about 13 MB. Until they're in you'll still see the old ones. They wait if Low Data Mode is on."
-    },
-    {
-      "version": "13.4",
-      "notes": "\n- Hold a cover: a moment after it opens it turns into the largest one there is, and that's also the one you save.\n- Big player and album pages: the cover is as sharp as your screen can show.\n- Close and save buttons on a held cover: you can see them on white covers too."
     }
   ]
 }
