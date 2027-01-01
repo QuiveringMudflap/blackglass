@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "15.1",
+   "d": "2027-01-01",
+   "t": "scrolling should feel lighter, and screen reports now measure it.",
+   "n": "- Lighter scrolling: the film grain steps aside while a list flies by, and comes back once it stands still.\n- Calmer background: it no longer draws twice as many pictures just because your finger is on the list.\n- Less work per row: checks that ran for every word on every row now wait or are remembered.\n- Scroll score: every screen report now says how smooth scrolling was, and how much of that time was BlackGlass."
+  },
+  {
    "v": "15.0",
    "d": "2027-01-01",
    "t": "The glass on artist pages is really there now.",
