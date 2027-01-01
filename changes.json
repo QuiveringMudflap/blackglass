@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "15.9",
+   "d": "2027-01-01",
+   "t": "you can always swipe the player away again.",
+   "n": "- Closing the player: if you pull it down and Spotify doesn't react, BlackGlass now closes it itself."
+  },
+  {
    "v": "15.8",
    "d": "2027-01-01",
    "t": "another go at the dev button, done the way that's known to work.",

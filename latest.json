@@ -1,8 +1,12 @@
 {
-  "version": "15.8",
-  "sha256": "3202b12ec247cf9fc4b628272ef668b649743cab735b4d54a6785bb26eaed15d",
-  "notes": "- Dev button: it now lies in the app itself, like our little messages, instead of in a window of its own. The first time, a message tells you where it is.",
+  "version": "15.9",
+  "sha256": "4b4769073ff4184cabc1a192b9a43d86963a3db2c98c48b64d3c5d81f2e73c53",
+  "notes": "- Closing the player: if you pull it down and Spotify doesn't react, BlackGlass now closes it itself.",
   "history": [
+    {
+      "version": "15.9",
+      "notes": "\n- Closing the player: if you pull it down and Spotify doesn't react, BlackGlass now closes it itself."
+    },
     {
       "version": "15.8",
       "notes": "\n- Dev button: it now lies in the app itself, like our little messages, instead of in a window of its own. The first time, a message tells you where it is."
@@ -58,10 +62,6 @@
     {
       "version": "14.5",
       "notes": "\n- Artist pages: hidden video sections no longer make the whole page measure itself again while you scroll, and your spot stays put.\n- Safety net: if a hidden section keeps coming back, that page is left alone and shows it instead of jumping around.\n- No more X: Spotify's new X next to the save button is hidden and can't be pressed by accident."
-    },
-    {
-      "version": "14.4",
-      "notes": "\n- Player closes again: if Spotify doesn't react to your swipe down, BlackGlass closes the player itself.\n- Lyrics on time: they use Spotify's own times for the exact song now, and follow the progress bar while the player is open.\n- Pressed buttons: in the side menu and Create, a button lights up in its own shape. No more black slab or slivers at the sides.\n- Create menu: ends right after the last button instead of leaving an empty space.\n- Listening time on Home: a playlist's number of songs got stuck in front of it. Now it's only the time.\n- Artist pick: no more red corners.\n- Cosmic Car Wash: deleted from the 3D covers."
     }
   ]
 }
