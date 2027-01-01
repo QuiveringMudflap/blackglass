@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "15.2",
+   "d": "2027-01-01",
+   "t": "the fire on the streak page looks like actual fire now.",
+   "n": "- New fire: worked out as real burning gas, so it licks, splits and tears off bits. No visible jump when it starts over.\n- It gives light: the page, the ring and the top of the number flicker along with it.\n- New sparks: tiny and uneven, drifting off in different directions.\n- Small flames: Home and the week use a still from the same fire.\n- Light on the phone: it stops when you scroll it out of sight or leave the page."
+  },
+  {
    "v": "15.1",
    "d": "2027-01-01",
    "t": "scrolling should feel lighter, and screen reports now measure it.",
