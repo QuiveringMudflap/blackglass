@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "15.5",
+   "d": "2027-01-01",
+   "t": "scrolling should feel lighter again.",
+   "n": "- Lighter background: the Prism background now takes the phone far less work to draw, and looks the same."
+  },
+  {
    "v": "15.4",
    "d": "2027-01-01",
    "t": "no more black flash when you swipe a cover away.",

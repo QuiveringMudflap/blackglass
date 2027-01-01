@@ -1,8 +1,12 @@
 {
-  "version": "15.4",
-  "sha256": "ec80b038b15dd202681ab59f48ace03d686ebd63ea3d76af4f5604251921d409",
-  "notes": "- Cover flash: after you swipe a big cover away, the page behind it just fades back in, without going dark again first.",
+  "version": "15.5",
+  "sha256": "8f180bf6b99491db13af90ac40815416f6dccdf393dfa13741c8019a193a79d0",
+  "notes": "- Lighter background: the Prism background now takes the phone far less work to draw, and looks the same.",
   "history": [
+    {
+      "version": "15.5",
+      "notes": "\n- Lighter background: the Prism background now takes the phone far less work to draw, and looks the same."
+    },
     {
       "version": "15.4",
       "notes": "\n- Cover flash: after you swipe a big cover away, the page behind it just fades back in, without going dark again first."
@@ -58,10 +62,6 @@
     {
       "version": "14.1",
       "notes": "\n- Cat Stairs rebuilt: real walls, steps, a railing, a cat and about 130,000 separate leaves. Look left along the wall, look right under the other stairs\n- The three-eyed girl rebuilt: real head, hair cables, hand and computer, with a city behind her that you only see when you turn\n- Her eyes follow you when you turn the cover, and she blinks\n- The sky on her computer screen moves\n- No more grain over covers: the film grain on the page now goes around them\n- The frame of every turning cover has smooth edges, no more jagged steps\n- Your main playlist shows these two first, the girl and then the cat\n- The other worlds are still the old kind. They get the same treatment next"
-    },
-    {
-      "version": "14.0",
-      "notes": "\n- Cat Stairs: rebuilt from scratch. Thick hanging vines, a proper window, worn steps with sunlit edges, a rusty railing and a new cat with real fur.\n- Tilting: the worlds now lie behind a frame with thick sides, and looking in from the side shows more of the room. No more smearing or mirrored bits.\n- Steep angles: past about 55 degrees it turns into glass that reflects your cover.\n- Sharper: worlds stay crisp at a slant."
     }
   ]
 }
