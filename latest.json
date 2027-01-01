@@ -1,8 +1,12 @@
 {
-  "version": "15.6",
-  "sha256": "05e982a87aa5eadf441a3d5c22eadeb70612bb07bdf8919d1f301862ca13d05d",
-  "notes": "- Longer covers in the queue: the picture itself carries on behind the title, so a field stays a field. People and words stay where they are. Covers that can't go on keep the soft fade.\n- New sparks: thin glowing streaks that ride the hot air, cool down to dark red and sometimes pop in a bunch.\n- New small flames: one clean flame on Home and in the week row.\n- Dev mode: a see-through button that's always on the screen and copies a picture and the report with one tap. It's off until you turn it on, under help in the settings.",
+  "version": "15.7",
+  "sha256": "f12f4e198ecdf82ec7cce680f6cca0f3fdcc4973e3226263b086ced6271de92d",
+  "notes": "- Dev button: it never appeared in 15.6. Now it does, and it beats for a few seconds so you can see where it is.\n- Two fingers: holding two fingers keeps working until you've used the button once, so you're never without either.",
   "history": [
+    {
+      "version": "15.7",
+      "notes": "\n- Dev button: it never appeared in 15.6. Now it does, and it beats for a few seconds so you can see where it is.\n- Two fingers: holding two fingers keeps working until you've used the button once, so you're never without either."
+    },
     {
       "version": "15.6",
       "notes": "\n- Longer covers in the queue: the picture itself carries on behind the title, so a field stays a field. People and words stay where they are. Covers that can't go on keep the soft fade.\n- New sparks: thin glowing streaks that ride the hot air, cool down to dark red and sometimes pop in a bunch.\n- New small flames: one clean flame on Home and in the week row.\n- Dev mode: a see-through button that's always on the screen and copies a picture and the report with one tap. It's off until you turn it on, under help in the settings."
@@ -58,10 +62,6 @@
     {
       "version": "14.3",
       "notes": "\n- Swipe signs are glass: the pin, the queue sign and the others sit in a clear glass bubble that grows as you swipe, instead of on a flat coloured square.\n- No dark box: a row you were touching left a dark box behind when you started to swipe it. It's gone as soon as you move."
-    },
-    {
-      "version": "14.2",
-      "notes": "\n- Graffiti Stairs is built from real things: curved wall, steps, window, twisted railing. Tilt it and you look past the bars, down on the steps and out of the window\n- New person on the steps: a made-up skater with a huge hoodie, baggy jeans, headphones and his board. The girl from before is gone\n- The light is real: the window lights him, and he throws a soft shadow on the steps\n- Soft light falls in from the window, with a bit of dust in it\n- Fixed tiny dots that could light up like a lamp on edges in the 3D worlds"
     }
   ]
 }

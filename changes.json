@@ -1,6 +1,12 @@
 {
  "all": [
   {
+   "v": "15.7",
+   "d": "2027-01-01",
+   "t": "the dev button really shows up now.",
+   "n": "- Dev button: it never appeared in 15.6. Now it does, and it beats for a few seconds so you can see where it is.\n- Two fingers: holding two fingers keeps working until you've used the button once, so you're never without either."
+  },
+  {
    "v": "15.6",
    "d": "2027-01-01",
    "t": "covers in the queue really go on to the right, and the streak fire throws real sparks.",
