@@ -1,8 +1,12 @@
 {
-  "version": "17.0",
-  "sha256": "1dbe0a3f57d088163fd8bbe408f10a052f297c96a2c399cc5714c29aa43b2160",
-  "notes": "- Name behind the artist: works on photos that were refused before. Faces that fill the photo get a small step back, and the letters shine through their hair.\n- See-through letters: back, stronger, and they turn dark on light subjects.\n- Not only people: animals and other things in front of the photo count too.\n- Hair: loose strands now belong to the person instead of the wall.\n- Artist photo: no dark band and no hard line at the bottom, it melts into the background on every artist page.\n- Monthly listeners: more space between the number and the words, and the full number for artists with a second name.\n- Singles in search: show plays and the goodness ring like songs do.\n- Download, share and dots: stay at the left edge while you swipe back.\n- Dev button: always on top, easier to see, and it comes back by itself if anything hides it.",
+  "version": "17.1",
+  "sha256": "fc066c131b5d890a154e7aa5b262fa8731b631c3019ca25fde42a408c114a30e",
+  "notes": "- Name style: new setting under Artists. Chrome, graffiti, neon, gothic, metal, drip, stretched and more, each shown with whoever's playing.\n- Dynamic: every artist gets their own letters and keeps them, matched to the music they make if you allow it.\n- Song length: small and grey next to the play count, in playlists and on albums. Can be turned off.\n- Goodness ring: in playlists sorted by your plays, tapping it likes the song instead of playing it.\n- Dev button: no more popups at the top. The tick and the number say it.\n- Player: the empty box that flashed at the very bottom shouldn't show up anymore.",
   "history": [
+    {
+      "version": "17.1",
+      "notes": "\n- Name style: new setting under Artists. Chrome, graffiti, neon, gothic, metal, drip, stretched and more, each shown with whoever's playing.\n- Dynamic: every artist gets their own letters and keeps them, matched to the music they make if you allow it.\n- Song length: small and grey next to the play count, in playlists and on albums. Can be turned off.\n- Goodness ring: in playlists sorted by your plays, tapping it likes the song instead of playing it.\n- Dev button: no more popups at the top. The tick and the number say it.\n- Player: the empty box that flashed at the very bottom shouldn't show up anymore."
+    },
     {
       "version": "17.0",
       "notes": "\n- Name behind the artist: works on photos that were refused before. Faces that fill the photo get a small step back, and the letters shine through their hair.\n- See-through letters: back, stronger, and they turn dark on light subjects.\n- Not only people: animals and other things in front of the photo count too.\n- Hair: loose strands now belong to the person instead of the wall.\n- Artist photo: no dark band and no hard line at the bottom, it melts into the background on every artist page.\n- Monthly listeners: more space between the number and the words, and the full number for artists with a second name.\n- Singles in search: show plays and the goodness ring like songs do.\n- Download, share and dots: stay at the left edge while you swipe back.\n- Dev button: always on top, easier to see, and it comes back by itself if anything hides it."
@@ -58,10 +62,6 @@
     {
       "version": "15.7",
       "notes": "\n- Dev button: it never appeared in 15.6. Now it does, and it beats for a few seconds so you can see where it is.\n- Two fingers: holding two fingers keeps working until you've used the button once, so you're never without either."
-    },
-    {
-      "version": "15.6",
-      "notes": "\n- Longer covers in the queue: the picture itself carries on behind the title, so a field stays a field. People and words stay where they are. Covers that can't go on keep the soft fade.\n- New sparks: thin glowing streaks that ride the hot air, cool down to dark red and sometimes pop in a bunch.\n- New small flames: one clean flame on Home and in the week row.\n- Dev mode: a see-through button that's always on the screen and copies a picture and the report with one tap. It's off until you turn it on, under help in the settings."
     }
   ]
 }

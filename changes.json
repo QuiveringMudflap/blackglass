@@ -1,6 +1,13 @@
 {
  "all": [
   {
+   "v": "17.1",
+   "d": "2027-01-02",
+   "t": "18 styles for the name behind an artist, a Dynamic mode where every artist gets their own letters, song lengths everywhere, and the ring likes songs again in Most Played.",
+   "n": "- Name style: new setting under Artists. Chrome, graffiti, neon, gothic, metal, drip, stretched and more, each shown with whoever's playing.\n- Dynamic: every artist gets their own letters and keeps them, matched to the music they make if you allow it.\n- Song length: small and grey next to the play count, in playlists and on albums. Can be turned off.\n- Goodness ring: in playlists sorted by your plays, tapping it likes the song instead of playing it.\n- Dev button: no more popups at the top. The tick and the number say it.\n- Player: the empty box that flashed at the very bottom shouldn't show up anymore.",
+   "s": "fc066c131b5d890a154e7aa5b262fa8731b631c3019ca25fde42a408c114a30e"
+  },
+  {
    "v": "17.0",
    "d": "2027-01-02",
    "t": "The name goes behind way more artists (and animals), hair counts now, photos melt straight into the background, and the dev button never leaves.",
