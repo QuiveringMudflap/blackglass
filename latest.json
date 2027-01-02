@@ -1,8 +1,12 @@
 {
-  "version": "17.3",
-  "sha256": "ecbb114b497cec1cfd1cc326f26f3193865d5c94cbb04e42fcb2c4b2cc00f1c5",
-  "notes": "- Empty settings page: coming back from Name style, the list could jump past its own end, so there was nothing to see. It now stays where you were.\n- Big heads: when somebody fills the photo, it takes a small step back and the name goes behind the top of their head, in capitals across the page if it's short.\n- Cleaner cutouts: a shadow on the wall next to somebody is no longer taken for part of them.\n- Softer photos: the photo on an artist's page fades into the background slowly, over a third of its height.\n- Fonts thrown out: the dripping one, the slanted comic one, the hollow bubble one and about twenty others. Artists who had one get a new one.\n- Pixel gothic: its own choice in Name style, and Dynamic hands it out more often.\n- Dynamic listens better: what Spotify says about an artist now helps to pick letters that suit their music.\n- Names stay on the page: slanted letters no longer run into the edge of the screen.\n- Monthly listeners: always large and in full, with the exact number as soon as it's known.",
+  "version": "17.4",
+  "sha256": "231349415e53dbbc23eb93a4e8cd65e693cc788fc32e8b3e9a173a8596ede67d",
+  "notes": "- Chrome: made again from nothing. The letters are round metal now, and mirror a room with a floor, a horizon and lamps. Pick it in Name style, or let Dynamic hand it out.\n- New fonts: 12 more for Dynamic, among them a second gothic pixel one. Every artist gets a fresh pick.\n- Runaway playlists: a long playlist that goes down by itself, with no finger on it, is stopped until you touch it again. Screen reports say what pushed it.\n- Song length: sits right beside the number of plays, without the big gap.\n- Volume boost: the orange warning is on two lines and no longer cut off.",
   "history": [
+    {
+      "version": "17.4",
+      "notes": "\n- Chrome: made again from nothing. The letters are round metal now, and mirror a room with a floor, a horizon and lamps. Pick it in Name style, or let Dynamic hand it out.\n- New fonts: 12 more for Dynamic, among them a second gothic pixel one. Every artist gets a fresh pick.\n- Runaway playlists: a long playlist that goes down by itself, with no finger on it, is stopped until you touch it again. Screen reports say what pushed it.\n- Song length: sits right beside the number of plays, without the big gap.\n- Volume boost: the orange warning is on two lines and no longer cut off."
+    },
     {
       "version": "17.3",
       "notes": "\n- Empty settings page: coming back from Name style, the list could jump past its own end, so there was nothing to see. It now stays where you were.\n- Big heads: when somebody fills the photo, it takes a small step back and the name goes behind the top of their head, in capitals across the page if it's short.\n- Cleaner cutouts: a shadow on the wall next to somebody is no longer taken for part of them.\n- Softer photos: the photo on an artist's page fades into the background slowly, over a third of its height.\n- Fonts thrown out: the dripping one, the slanted comic one, the hollow bubble one and about twenty others. Artists who had one get a new one.\n- Pixel gothic: its own choice in Name style, and Dynamic hands it out more often.\n- Dynamic listens better: what Spotify says about an artist now helps to pick letters that suit their music.\n- Names stay on the page: slanted letters no longer run into the edge of the screen.\n- Monthly listeners: always large and in full, with the exact number as soon as it's known."
@@ -58,10 +62,6 @@
     {
       "version": "16.0",
       "notes": "\n- No more gap: the plus menu ends right under its last button.\n- Two by two: Playlist and Collaborative playlist on top, Blend and Jam below, each with its icon over its name.\n- Shorter: it's about half as tall, close to your thumb.\n- White icons: the grey circles behind them are gone.\n- Easy to close: tap anywhere above it, or swipe it down."
-    },
-    {
-      "version": "15.9",
-      "notes": "\n- Closing the player: if you pull it down and Spotify doesn't react, BlackGlass now closes it itself."
     }
   ]
 }

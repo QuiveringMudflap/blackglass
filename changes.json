@@ -1,6 +1,13 @@
 {
  "all": [
   {
+   "v": "17.4",
+   "d": "2027-01-02",
+   "t": "real chrome names, 12 new fonts, a brake for playlists that scroll off by themselves, and two small text fixes.",
+   "n": "- Chrome: made again from nothing. The letters are round metal now, and mirror a room with a floor, a horizon and lamps. Pick it in Name style, or let Dynamic hand it out.\n- New fonts: 12 more for Dynamic, among them a second gothic pixel one. Every artist gets a fresh pick.\n- Runaway playlists: a long playlist that goes down by itself, with no finger on it, is stopped until you touch it again. Screen reports say what pushed it.\n- Song length: sits right beside the number of plays, without the big gap.\n- Volume boost: the orange warning is on two lines and no longer cut off.",
+   "s": "231349415e53dbbc23eb93a4e8cd65e693cc788fc32e8b3e9a173a8596ede67d"
+  },
+  {
    "v": "17.3",
    "d": "2027-01-02",
    "t": "the settings page that came up empty is fixed, names now go behind people who fill the whole photo, and the ugly fonts are gone.",
