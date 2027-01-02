@@ -1,6 +1,13 @@
 {
  "all": [
   {
+   "v": "17.2",
+   "d": "2027-01-02",
+   "t": "The artist's name is in its place the moment you open their page, and the rows in Most Played can do everything normal rows can.",
+   "n": "- Name behind the artist: no more sitting in the old spot first and then blinking up. For artists you've opened before it's ready before the page is.\n- New artists: their photo is worked on the moment you tap their name, and the photo and the name show up together.\n- Monthly listeners: for artists you've opened before, the full number is there right away.\n- Most Played: tap an artist's name to open their page, like in every other playlist.\n- Most Played: hold a song for its menu, which now also has Like, Add to playlist and Share.",
+   "s": "75eb4e7060dfa8ac08fb53975676d951a99c200c7b1914d23e3eeb86ed4f2b35"
+  },
+  {
    "v": "17.1",
    "d": "2027-01-02",
    "t": "18 styles for the name behind an artist, a Dynamic mode where every artist gets their own letters, song lengths everywhere, and the ring likes songs again in Most Played.",

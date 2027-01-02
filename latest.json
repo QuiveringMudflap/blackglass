@@ -1,8 +1,12 @@
 {
-  "version": "17.1",
-  "sha256": "fc066c131b5d890a154e7aa5b262fa8731b631c3019ca25fde42a408c114a30e",
-  "notes": "- Name style: new setting under Artists. Chrome, graffiti, neon, gothic, metal, drip, stretched and more, each shown with whoever's playing.\n- Dynamic: every artist gets their own letters and keeps them, matched to the music they make if you allow it.\n- Song length: small and grey next to the play count, in playlists and on albums. Can be turned off.\n- Goodness ring: in playlists sorted by your plays, tapping it likes the song instead of playing it.\n- Dev button: no more popups at the top. The tick and the number say it.\n- Player: the empty box that flashed at the very bottom shouldn't show up anymore.",
+  "version": "17.2",
+  "sha256": "75eb4e7060dfa8ac08fb53975676d951a99c200c7b1914d23e3eeb86ed4f2b35",
+  "notes": "- Name behind the artist: no more sitting in the old spot first and then blinking up. For artists you've opened before it's ready before the page is.\n- New artists: their photo is worked on the moment you tap their name, and the photo and the name show up together.\n- Monthly listeners: for artists you've opened before, the full number is there right away.\n- Most Played: tap an artist's name to open their page, like in every other playlist.\n- Most Played: hold a song for its menu, which now also has Like, Add to playlist and Share.",
   "history": [
+    {
+      "version": "17.2",
+      "notes": "\n- Name behind the artist: no more sitting in the old spot first and then blinking up. For artists you've opened before it's ready before the page is.\n- New artists: their photo is worked on the moment you tap their name, and the photo and the name show up together.\n- Monthly listeners: for artists you've opened before, the full number is there right away.\n- Most Played: tap an artist's name to open their page, like in every other playlist.\n- Most Played: hold a song for its menu, which now also has Like, Add to playlist and Share."
+    },
     {
       "version": "17.1",
       "notes": "\n- Name style: new setting under Artists. Chrome, graffiti, neon, gothic, metal, drip, stretched and more, each shown with whoever's playing.\n- Dynamic: every artist gets their own letters and keeps them, matched to the music they make if you allow it.\n- Song length: small and grey next to the play count, in playlists and on albums. Can be turned off.\n- Goodness ring: in playlists sorted by your plays, tapping it likes the song instead of playing it.\n- Dev button: no more popups at the top. The tick and the number say it.\n- Player: the empty box that flashed at the very bottom shouldn't show up anymore."
@@ -58,10 +62,6 @@
     {
       "version": "15.8",
       "notes": "\n- Dev button: it now lies in the app itself, like our little messages, instead of in a window of its own. The first time, a message tells you where it is."
-    },
-    {
-      "version": "15.7",
-      "notes": "\n- Dev button: it never appeared in 15.6. Now it does, and it beats for a few seconds so you can see where it is.\n- Two fingers: holding two fingers keeps working until you've used the button once, so you're never without either."
     }
   ]
 }
