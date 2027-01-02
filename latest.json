@@ -1,8 +1,12 @@
 {
-  "version": "17.6",
-  "sha256": "88bd9f3a346cec574bdd0b69fb801413f447b5421085a48e436e7857b3d43587",
-  "notes": "- Whole photo: an artist's page used to cut off the lowest fifth of their picture. Now all of it is there, and the listeners, Follow, play and the songs start lower.\n- Scrolling: the extra part folds away as you scroll up, so the top bar ends up where it always was.\n- Softer start: the fade into the background begins further down, so you see more of them.\n- Chrome names: gone, from Name style and from Dynamic. Artists who had it keep their letters, in plain colour.",
+  "version": "17.7",
+  "sha256": "cb86fcbe42fb64e0a89281a14731f211f5a23b099cd6a6a9badaee0ef0537f4e",
+  "notes": "- Back arrow: it had slid down onto the artist's name together with the rest of the page. It now stays where it belongs.",
   "history": [
+    {
+      "version": "17.7",
+      "notes": "\n- Back arrow: it had slid down onto the artist's name together with the rest of the page. It now stays where it belongs."
+    },
     {
       "version": "17.6",
       "notes": "\n- Whole photo: an artist's page used to cut off the lowest fifth of their picture. Now all of it is there, and the listeners, Follow, play and the songs start lower.\n- Scrolling: the extra part folds away as you scroll up, so the top bar ends up where it always was.\n- Softer start: the fade into the background begins further down, so you see more of them.\n- Chrome names: gone, from Name style and from Dynamic. Artists who had it keep their letters, in plain colour."
@@ -58,10 +62,6 @@
     {
       "version": "16.3",
       "notes": "\n- Double tap: it likes the song again. Since 16.1 the second tap was always counted as too slow, so only the player opened.\n- Same speed: one tap still opens the player right away."
-    },
-    {
-      "version": "16.2",
-      "notes": "\n- Empty glass gone: the glass behind the plus menu now ends right above the tiles.\n- Rounder: all four corners of the menu follow the corners of the tiles."
     }
   ]
 }

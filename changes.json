@@ -1,6 +1,13 @@
 {
  "all": [
   {
+   "v": "17.7",
+   "d": "2027-01-02",
+   "t": "the back arrow on artist pages is back at the top.",
+   "n": "- Back arrow: it had slid down onto the artist's name together with the rest of the page. It now stays where it belongs.",
+   "s": "cb86fcbe42fb64e0a89281a14731f211f5a23b099cd6a6a9badaee0ef0537f4e"
+  },
+  {
    "v": "17.6",
    "d": "2027-01-02",
    "t": "artist pages show the whole photo, everything under it sits lower, and the chrome names are gone.",
