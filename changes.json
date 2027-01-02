@@ -1,6 +1,13 @@
 {
  "all": [
   {
+   "v": "18.8",
+   "d": "2027-01-02",
+   "t": "all the glass now comes from one set. Same edge, same pill height, same corners, everywhere.",
+   "n": "- Bars: the tab bar, the chosen tab, the Jam bar and message bars are clear lenses. The mini player takes the colour of the song.\n- Play buttons: the one on playlists and artists is now the same as the one in the player.\n- Pills: all 36 high with one edge. Filters are clear, and the one you picked is brighter with a thicker edge.\n- Follow, See more and Show all: the same soft clear pill. Show all used to be just words.\n- Round buttons: the same clear glass, the back button on artist pages too.\n- Search bars: the one on a playlist now looks like the one in settings.\n- Streak on Home: milk glass.\n- Menus: every menu and sheet is smoke glass, nothing blurred. Rows inside are clear with a bright edge.\n- Boxes in the middle of the screen: jelly.\n- Cards, big shortcuts and stats: soft clear with the same corners.\n- Lyrics box: the colour of the song.",
+   "s": "29bf5eb2bc942bb7bed84a77a506631ce6dd7f02a705811c545b3c2f0a74f7f0"
+  },
+  {
    "v": "18.7",
    "d": "2027-01-02",
    "t": "the dark circle in the Follow button is gone.",

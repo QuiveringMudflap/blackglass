@@ -1,8 +1,12 @@
 {
-  "version": "18.7",
-  "sha256": "a76d3e3cdf3f6f854b0f6bdfcdb8d576dc8df53dab145e17702e0196ffbaea14",
-  "notes": "- Follow button: tapping it pressed a round dent into the glass. That was the circle. It's gone.\n- Three dots next to it: had the same round dent when you tapped them. Gone too.",
+  "version": "18.8",
+  "sha256": "29bf5eb2bc942bb7bed84a77a506631ce6dd7f02a705811c545b3c2f0a74f7f0",
+  "notes": "- Bars: the tab bar, the chosen tab, the Jam bar and message bars are clear lenses. The mini player takes the colour of the song.\n- Play buttons: the one on playlists and artists is now the same as the one in the player.\n- Pills: all 36 high with one edge. Filters are clear, and the one you picked is brighter with a thicker edge.\n- Follow, See more and Show all: the same soft clear pill. Show all used to be just words.\n- Round buttons: the same clear glass, the back button on artist pages too.\n- Search bars: the one on a playlist now looks like the one in settings.\n- Streak on Home: milk glass.\n- Menus: every menu and sheet is smoke glass, nothing blurred. Rows inside are clear with a bright edge.\n- Boxes in the middle of the screen: jelly.\n- Cards, big shortcuts and stats: soft clear with the same corners.\n- Lyrics box: the colour of the song.",
   "history": [
+    {
+      "version": "18.8",
+      "notes": "\n- Bars: the tab bar, the chosen tab, the Jam bar and message bars are clear lenses. The mini player takes the colour of the song.\n- Play buttons: the one on playlists and artists is now the same as the one in the player.\n- Pills: all 36 high with one edge. Filters are clear, and the one you picked is brighter with a thicker edge.\n- Follow, See more and Show all: the same soft clear pill. Show all used to be just words.\n- Round buttons: the same clear glass, the back button on artist pages too.\n- Search bars: the one on a playlist now looks like the one in settings.\n- Streak on Home: milk glass.\n- Menus: every menu and sheet is smoke glass, nothing blurred. Rows inside are clear with a bright edge.\n- Boxes in the middle of the screen: jelly.\n- Cards, big shortcuts and stats: soft clear with the same corners.\n- Lyrics box: the colour of the song."
+    },
     {
       "version": "18.7",
       "notes": "\n- Follow button: tapping it pressed a round dent into the glass. That was the circle. It's gone.\n- Three dots next to it: had the same round dent when you tapped them. Gone too."
@@ -58,10 +62,6 @@
     {
       "version": "17.4",
       "notes": "\n- Chrome: made again from nothing. The letters are round metal now, and mirror a room with a floor, a horizon and lamps. Pick it in Name style, or let Dynamic hand it out.\n- New fonts: 12 more for Dynamic, among them a second gothic pixel one. Every artist gets a fresh pick.\n- Runaway playlists: a long playlist that goes down by itself, with no finger on it, is stopped until you touch it again. Screen reports say what pushed it.\n- Song length: sits right beside the number of plays, without the big gap.\n- Volume boost: the orange warning is on two lines and no longer cut off."
-    },
-    {
-      "version": "17.3",
-      "notes": "\n- Empty settings page: coming back from Name style, the list could jump past its own end, so there was nothing to see. It now stays where you were.\n- Big heads: when somebody fills the photo, it takes a small step back and the name goes behind the top of their head, in capitals across the page if it's short.\n- Cleaner cutouts: a shadow on the wall next to somebody is no longer taken for part of them.\n- Softer photos: the photo on an artist's page fades into the background slowly, over a third of its height.\n- Fonts thrown out: the dripping one, the slanted comic one, the hollow bubble one and about twenty others. Artists who had one get a new one.\n- Pixel gothic: its own choice in Name style, and Dynamic hands it out more often.\n- Dynamic listens better: what Spotify says about an artist now helps to pick letters that suit their music.\n- Names stay on the page: slanted letters no longer run into the edge of the screen.\n- Monthly listeners: always large and in full, with the exact number as soon as it's known."
     }
   ]
 }
