@@ -1,6 +1,13 @@
 {
  "all": [
   {
+   "v": "16.6",
+   "d": "2027-01-02",
+   "t": "Artists are cut out of their photo with their name behind them. The player grows out of the mini player in half a second, and double tap just likes. Loading rows look like the real thing, and lyrics turn up on more songs.",
+   "n": "- Artist pages: the person is cut out of their photo and their name stands big behind them, drifting a little slower than the page as you scroll. Nobody in the photo, or no room for the name, and the page stays as it was. The switch is under Playlists and artists.\n- Mini player: a tap grows the small cover straight into the big one in about half a second, and the rest of the page comes up with it.\n- Double tap: two quick taps like the song and that's it. Nothing opens and closes again.\n- Mini player circle: the round progress grip is whole now, not cut off.\n- Loading rows: the same shape and height as the songs and albums that replace them, in soft light shapes instead of black bars.\n- Albums: the name at the top no longer flickers, and the songs go all the way up instead of fading out early.\n- Spotify code page: clear glass without the blocky blur, and the little icon no longer zooms in like an album cover.\n- Holding a song: the row no longer turns black for a moment.\n- Follow: the dark box with a hard edge under the photo is gone, and the three dots next to it can be pressed where you see them. Anything unseen lying over Follow is put aside.\n- Lyrics: looks under other artists on the song, and slowed or sped up versions use the original's words with the timing stretched. If nobody has them, the mini player follows the lines Spotify itself lights up.",
+   "s": "18319a2393193412c98b87f32809c5fb52c19797944f7407106b643060c1dd68"
+  },
+  {
    "v": "16.5",
    "d": "2027-01-02",
    "t": "Tapping an empty spot in the player no longer makes the buttons disappear.",

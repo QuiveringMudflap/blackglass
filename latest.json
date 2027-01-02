@@ -1,8 +1,12 @@
 {
-  "version": "16.5",
-  "sha256": "7e2f14b618910419b6e5dd680e121ff59edaff6c01246920d6a4caad50321268",
-  "notes": "- The player's buttons stay put. On songs with a looping video, a tap on an empty spot made Spotify hide play, skip and the rest so you could watch it. That tap is switched off.\n- They come back by themselves. If Spotify ever hides them anyway, they return after about half a second.\n- Nothing else changes. Swiping songs, pulling the player down, the cover, the ring and every button work like before.",
+  "version": "16.6",
+  "sha256": "18319a2393193412c98b87f32809c5fb52c19797944f7407106b643060c1dd68",
+  "notes": "- Artist pages: the person is cut out of their photo and their name stands big behind them, drifting a little slower than the page as you scroll. Nobody in the photo, or no room for the name, and the page stays as it was. The switch is under Playlists and artists.\n- Mini player: a tap grows the small cover straight into the big one in about half a second, and the rest of the page comes up with it.\n- Double tap: two quick taps like the song and that's it. Nothing opens and closes again.\n- Mini player circle: the round progress grip is whole now, not cut off.\n- Loading rows: the same shape and height as the songs and albums that replace them, in soft light shapes instead of black bars.\n- Albums: the name at the top no longer flickers, and the songs go all the way up instead of fading out early.\n- Spotify code page: clear glass without the blocky blur, and the little icon no longer zooms in like an album cover.\n- Holding a song: the row no longer turns black for a moment.\n- Follow: the dark box with a hard edge under the photo is gone, and the three dots next to it can be pressed where you see them. Anything unseen lying over Follow is put aside.\n- Lyrics: looks under other artists on the song, and slowed or sped up versions use the original's words with the timing stretched. If nobody has them, the mini player follows the lines Spotify itself lights up.",
   "history": [
+    {
+      "version": "16.6",
+      "notes": "\n- Artist pages: the person is cut out of their photo and their name stands big behind them, drifting a little slower than the page as you scroll. Nobody in the photo, or no room for the name, and the page stays as it was. The switch is under Playlists and artists.\n- Mini player: a tap grows the small cover straight into the big one in about half a second, and the rest of the page comes up with it.\n- Double tap: two quick taps like the song and that's it. Nothing opens and closes again.\n- Mini player circle: the round progress grip is whole now, not cut off.\n- Loading rows: the same shape and height as the songs and albums that replace them, in soft light shapes instead of black bars.\n- Albums: the name at the top no longer flickers, and the songs go all the way up instead of fading out early.\n- Spotify code page: clear glass without the blocky blur, and the little icon no longer zooms in like an album cover.\n- Holding a song: the row no longer turns black for a moment.\n- Follow: the dark box with a hard edge under the photo is gone, and the three dots next to it can be pressed where you see them. Anything unseen lying over Follow is put aside.\n- Lyrics: looks under other artists on the song, and slowed or sped up versions use the original's words with the timing stretched. If nobody has them, the mini player follows the lines Spotify itself lights up."
+    },
     {
       "version": "16.5",
       "notes": "\n- The player's buttons stay put. On songs with a looping video, a tap on an empty spot made Spotify hide play, skip and the rest so you could watch it. That tap is switched off.\n- They come back by themselves. If Spotify ever hides them anyway, they return after about half a second.\n- Nothing else changes. Swiping songs, pulling the player down, the cover, the ring and every button work like before."
@@ -58,10 +62,6 @@
     {
       "version": "15.2",
       "notes": "\n- New fire: worked out as real burning gas, so it licks, splits and tears off bits. No visible jump when it starts over.\n- It gives light: the page, the ring and the top of the number flicker along with it.\n- New sparks: tiny and uneven, drifting off in different directions.\n- Small flames: Home and the week use a still from the same fire.\n- Light on the phone: it stops when you scroll it out of sight or leave the page."
-    },
-    {
-      "version": "15.1",
-      "notes": "\n- Lighter scrolling: the film grain steps aside while a list flies by, and comes back once it stands still.\n- Calmer background: it no longer draws twice as many pictures just because your finger is on the list.\n- Less work per row: checks that ran for every word on every row now wait or are remembered.\n- Scroll score: every screen report now says how smooth scrolling was, and how much of that time was BlackGlass."
     }
   ]
 }
