@@ -1,6 +1,13 @@
 {
  "all": [
   {
+   "v": "17.0",
+   "d": "2027-01-02",
+   "t": "The name goes behind way more artists (and animals), hair counts now, photos melt straight into the background, and the dev button never leaves.",
+   "n": "- Name behind the artist: works on photos that were refused before. Faces that fill the photo get a small step back, and the letters shine through their hair.\n- See-through letters: back, stronger, and they turn dark on light subjects.\n- Not only people: animals and other things in front of the photo count too.\n- Hair: loose strands now belong to the person instead of the wall.\n- Artist photo: no dark band and no hard line at the bottom, it melts into the background on every artist page.\n- Monthly listeners: more space between the number and the words, and the full number for artists with a second name.\n- Singles in search: show plays and the goodness ring like songs do.\n- Download, share and dots: stay at the left edge while you swipe back.\n- Dev button: always on top, easier to see, and it comes back by itself if anything hides it.",
+   "s": "1dbe0a3f57d088163fd8bbe408f10a052f297c96a2c399cc5714c29aa43b2160"
+  },
+  {
    "v": "16.9",
    "d": "2027-01-02",
    "t": "Names really stand behind artists now, also when they fill the whole photo, and they're always centred. The dev button collects everything you copy until you reset it.",
