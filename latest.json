@@ -1,8 +1,12 @@
 {
-  "version": "18.3",
-  "sha256": "78cc77eae2051ec290c80b62db8e361e8fbfd9563f184f5f7015e98a55eb5be7",
-  "notes": "- Crash fixed: 18.2 could close Spotify within seconds, because of the new glass on the Jam bar above the mini player.\n- Extra safety: glass can no longer be put straight into other glass by this part of the plugin, which is what made iOS stop the app.\n- Everything else from 18.2 is in here too: the queue swipe, the Jam pages and the softer artist photos.",
+  "version": "18.4",
+  "sha256": "9c08d5eebaed108c7f06090bb556c814f26e2c2232425ff7e25559c0b615cb21",
+  "notes": "- Boxes gone: 18.2 and 18.3 put a glass box round ordinary rows everywhere: the sort menu, the three dots menu, Suggested songs and the headings on your top artists page.\n- Jam bar: only the real Jam bar above the mini player gets that glass now.\n- Everything else from 18.2 and 18.3 stays as it was.",
   "history": [
+    {
+      "version": "18.4",
+      "notes": "\n- Boxes gone: 18.2 and 18.3 put a glass box round ordinary rows everywhere: the sort menu, the three dots menu, Suggested songs and the headings on your top artists page.\n- Jam bar: only the real Jam bar above the mini player gets that glass now.\n- Everything else from 18.2 and 18.3 stays as it was."
+    },
     {
       "version": "18.3",
       "notes": "\n- Crash fixed: 18.2 could close Spotify within seconds, because of the new glass on the Jam bar above the mini player.\n- Extra safety: glass can no longer be put straight into other glass by this part of the plugin, which is what made iOS stop the app.\n- Everything else from 18.2 is in here too: the queue swipe, the Jam pages and the softer artist photos."
@@ -58,10 +62,6 @@
     {
       "version": "17.0",
       "notes": "\n- Name behind the artist: works on photos that were refused before. Faces that fill the photo get a small step back, and the letters shine through their hair.\n- See-through letters: back, stronger, and they turn dark on light subjects.\n- Not only people: animals and other things in front of the photo count too.\n- Hair: loose strands now belong to the person instead of the wall.\n- Artist photo: no dark band and no hard line at the bottom, it melts into the background on every artist page.\n- Monthly listeners: more space between the number and the words, and the full number for artists with a second name.\n- Singles in search: show plays and the goodness ring like songs do.\n- Download, share and dots: stay at the left edge while you swipe back.\n- Dev button: always on top, easier to see, and it comes back by itself if anything hides it."
-    },
-    {
-      "version": "16.9",
-      "notes": "\n- Name behind the artist: when someone fills the photo, it takes a step back and the backdrop goes on around them, so the name fits behind their head in solid white. If the backdrop is too busy for that, you get the normal name.\n- Name placement: always in the middle of the page.\n- Thin outline: only for small overlaps, with no lines inside the letters and no cutout round the face.\n- Dev button: every tap adds its picture and report to what you copied before. The small number says how many there are, and the smaller button underneath clears them."
     }
   ]
 }

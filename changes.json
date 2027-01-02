@@ -1,6 +1,13 @@
 {
  "all": [
   {
+   "v": "18.4",
+   "d": "2027-01-02",
+   "t": "The boxes round every row in menus, lists and headings are gone again.",
+   "n": "- Boxes gone: 18.2 and 18.3 put a glass box round ordinary rows everywhere: the sort menu, the three dots menu, Suggested songs and the headings on your top artists page.\n- Jam bar: only the real Jam bar above the mini player gets that glass now.\n- Everything else from 18.2 and 18.3 stays as it was.",
+   "s": "9c08d5eebaed108c7f06090bb556c814f26e2c2232425ff7e25559c0b615cb21"
+  },
+  {
    "v": "18.3",
    "d": "2027-01-02",
    "t": "Fixes the crash in 18.2.",
