@@ -1,8 +1,12 @@
 {
-  "version": "18.2",
-  "sha256": "e2c32b324c8d3879db7836c323f8139e26e68c4362e59802c99a3d1bdccbe6f1",
-  "notes": "- Queue swipe: the cover, the song name and the handle now slide together with your finger. No more stretching, ghost outline or vanishing cover.\n- Jam bar: the flat purple block above the mini player is now the same glass as the player, with the same corners and a little air between them.\n- Jam queue: clear glass instead of a purple wall, and the same long covers and buttons as your normal queue, also when it's only half open.\n- Jam details and guest settings: clear glass, one piece of glass per button instead of two, and the lines are gone.\n- Artist photos: the photo runs further down and melts into its own colours behind the listeners and Follow.",
+  "version": "18.3",
+  "sha256": "78cc77eae2051ec290c80b62db8e361e8fbfd9563f184f5f7015e98a55eb5be7",
+  "notes": "- Crash fixed: 18.2 could close Spotify within seconds, because of the new glass on the Jam bar above the mini player.\n- Extra safety: glass can no longer be put straight into other glass by this part of the plugin, which is what made iOS stop the app.\n- Everything else from 18.2 is in here too: the queue swipe, the Jam pages and the softer artist photos.",
   "history": [
+    {
+      "version": "18.3",
+      "notes": "\n- Crash fixed: 18.2 could close Spotify within seconds, because of the new glass on the Jam bar above the mini player.\n- Extra safety: glass can no longer be put straight into other glass by this part of the plugin, which is what made iOS stop the app.\n- Everything else from 18.2 is in here too: the queue swipe, the Jam pages and the softer artist photos."
+    },
     {
       "version": "18.2",
       "notes": "\n- Queue swipe: the cover, the song name and the handle now slide together with your finger. No more stretching, ghost outline or vanishing cover.\n- Jam bar: the flat purple block above the mini player is now the same glass as the player, with the same corners and a little air between them.\n- Jam queue: clear glass instead of a purple wall, and the same long covers and buttons as your normal queue, also when it's only half open.\n- Jam details and guest settings: clear glass, one piece of glass per button instead of two, and the lines are gone.\n- Artist photos: the photo runs further down and melts into its own colours behind the listeners and Follow."
@@ -58,10 +62,6 @@
     {
       "version": "16.9",
       "notes": "\n- Name behind the artist: when someone fills the photo, it takes a step back and the backdrop goes on around them, so the name fits behind their head in solid white. If the backdrop is too busy for that, you get the normal name.\n- Name placement: always in the middle of the page.\n- Thin outline: only for small overlaps, with no lines inside the letters and no cutout round the face.\n- Dev button: every tap adds its picture and report to what you copied before. The small number says how many there are, and the smaller button underneath clears them."
-    },
-    {
-      "version": "16.8",
-      "notes": "\n- Monthly listeners: large and bold under the photo, down to the last listener instead of 55.3M, and it counts up when the page opens. If Spotify doesn't give the full number, you see its short one. The switch is under Playlists and artists."
     }
   ]
 }

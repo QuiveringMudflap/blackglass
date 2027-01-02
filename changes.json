@@ -1,6 +1,13 @@
 {
  "all": [
   {
+   "v": "18.3",
+   "d": "2027-01-02",
+   "t": "Fixes the crash in 18.2.",
+   "n": "- Crash fixed: 18.2 could close Spotify within seconds, because of the new glass on the Jam bar above the mini player.\n- Extra safety: glass can no longer be put straight into other glass by this part of the plugin, which is what made iOS stop the app.\n- Everything else from 18.2 is in here too: the queue swipe, the Jam pages and the softer artist photos.",
+   "s": "78cc77eae2051ec290c80b62db8e361e8fbfd9563f184f5f7015e98a55eb5be7"
+  },
+  {
    "v": "18.2",
    "d": "2027-01-02",
    "t": "Swiping songs in the queue moves as one piece, Jam gets real clear glass, and artist photos fade into their own colours instead of black.",
