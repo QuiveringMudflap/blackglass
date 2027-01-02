@@ -1,8 +1,12 @@
 {
-  "version": "18.8",
-  "sha256": "29bf5eb2bc942bb7bed84a77a506631ce6dd7f02a705811c545b3c2f0a74f7f0",
-  "notes": "- Bars: the tab bar, the chosen tab, the Jam bar and message bars are clear lenses. The mini player takes the colour of the song.\n- Play buttons: the one on playlists and artists is now the same as the one in the player.\n- Pills: all 36 high with one edge. Filters are clear, and the one you picked is brighter with a thicker edge.\n- Follow, See more and Show all: the same soft clear pill. Show all used to be just words.\n- Round buttons: the same clear glass, the back button on artist pages too.\n- Search bars: the one on a playlist now looks like the one in settings.\n- Streak on Home: milk glass.\n- Menus: every menu and sheet is smoke glass, nothing blurred. Rows inside are clear with a bright edge.\n- Boxes in the middle of the screen: jelly.\n- Cards, big shortcuts and stats: soft clear with the same corners.\n- Lyrics box: the colour of the song.",
+  "version": "18.9",
+  "sha256": "0b41a140b7b1d8c5d783e89b7b92864a402e385612c65759549df1b7bbd0f86e",
+  "notes": "- Every menu has the living background. Your page no longer shines through the words, and the boxes are the soft cards from the stats page instead of bright outlined glass.\n- Save is filled with your colour and Cancel stays quiet beside it, in every menu that has them.\n- Name and details: the second sheet of glass that ran right through Cancel and Save is gone.\n- Swipe out of photos: a short swipe in any direction closes a big cover or photo, and it follows your finger.\n- Big names on plain photos: artists with nobody in their photo get their name large and centred. It turns dark on white photos.\n- No more chewed names: when a photo is too blurry to cut somebody out cleanly, the name stays whole above their head.\n- One search bar: settings has its old bar back, and the Search tab, playlists, your library and menus all have that same one.\n- The play button on playlists and artists has its old glass again.",
   "history": [
+    {
+      "version": "18.9",
+      "notes": "\n- Every menu has the living background. Your page no longer shines through the words, and the boxes are the soft cards from the stats page instead of bright outlined glass.\n- Save is filled with your colour and Cancel stays quiet beside it, in every menu that has them.\n- Name and details: the second sheet of glass that ran right through Cancel and Save is gone.\n- Swipe out of photos: a short swipe in any direction closes a big cover or photo, and it follows your finger.\n- Big names on plain photos: artists with nobody in their photo get their name large and centred. It turns dark on white photos.\n- No more chewed names: when a photo is too blurry to cut somebody out cleanly, the name stays whole above their head.\n- One search bar: settings has its old bar back, and the Search tab, playlists, your library and menus all have that same one.\n- The play button on playlists and artists has its old glass again."
+    },
     {
       "version": "18.8",
       "notes": "\n- Bars: the tab bar, the chosen tab, the Jam bar and message bars are clear lenses. The mini player takes the colour of the song.\n- Play buttons: the one on playlists and artists is now the same as the one in the player.\n- Pills: all 36 high with one edge. Filters are clear, and the one you picked is brighter with a thicker edge.\n- Follow, See more and Show all: the same soft clear pill. Show all used to be just words.\n- Round buttons: the same clear glass, the back button on artist pages too.\n- Search bars: the one on a playlist now looks like the one in settings.\n- Streak on Home: milk glass.\n- Menus: every menu and sheet is smoke glass, nothing blurred. Rows inside are clear with a bright edge.\n- Boxes in the middle of the screen: jelly.\n- Cards, big shortcuts and stats: soft clear with the same corners.\n- Lyrics box: the colour of the song."
@@ -58,10 +62,6 @@
     {
       "version": "17.5",
       "notes": "\n- Artist names: with \"Ask which artist\" off, BlackGlass never found out how Spotify opens a page, so every tap said \"Couldn't open\". Now that setting only decides whether you're asked.\n- Other ways to a page: the same goes for playlists, albums and artists opened from the song menu, Stats, Friends and the big pill.\n- First tap: right after opening the app there's now a second way in, so it doesn't have to wait for you to open something else first."
-    },
-    {
-      "version": "17.4",
-      "notes": "\n- Chrome: made again from nothing. The letters are round metal now, and mirror a room with a floor, a horizon and lamps. Pick it in Name style, or let Dynamic hand it out.\n- New fonts: 12 more for Dynamic, among them a second gothic pixel one. Every artist gets a fresh pick.\n- Runaway playlists: a long playlist that goes down by itself, with no finger on it, is stopped until you touch it again. Screen reports say what pushed it.\n- Song length: sits right beside the number of plays, without the big gap.\n- Volume boost: the orange warning is on two lines and no longer cut off."
     }
   ]
 }

@@ -1,6 +1,13 @@
 {
  "all": [
   {
+   "v": "18.9",
+   "d": "2027-01-02",
+   "t": "every menu looks like the stats page now, a quick swipe closes a big photo, and plain artist photos get a huge name in the middle.",
+   "n": "- Every menu has the living background. Your page no longer shines through the words, and the boxes are the soft cards from the stats page instead of bright outlined glass.\n- Save is filled with your colour and Cancel stays quiet beside it, in every menu that has them.\n- Name and details: the second sheet of glass that ran right through Cancel and Save is gone.\n- Swipe out of photos: a short swipe in any direction closes a big cover or photo, and it follows your finger.\n- Big names on plain photos: artists with nobody in their photo get their name large and centred. It turns dark on white photos.\n- No more chewed names: when a photo is too blurry to cut somebody out cleanly, the name stays whole above their head.\n- One search bar: settings has its old bar back, and the Search tab, playlists, your library and menus all have that same one.\n- The play button on playlists and artists has its old glass again.",
+   "s": "0b41a140b7b1d8c5d783e89b7b92864a402e385612c65759549df1b7bbd0f86e"
+  },
+  {
    "v": "18.8",
    "d": "2027-01-02",
    "t": "all the glass now comes from one set. Same edge, same pill height, same corners, everywhere.",
