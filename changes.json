@@ -1,6 +1,13 @@
 {
  "all": [
   {
+   "v": "17.6",
+   "d": "2027-01-02",
+   "t": "artist pages show the whole photo, everything under it sits lower, and the chrome names are gone.",
+   "n": "- Whole photo: an artist's page used to cut off the lowest fifth of their picture. Now all of it is there, and the listeners, Follow, play and the songs start lower.\n- Scrolling: the extra part folds away as you scroll up, so the top bar ends up where it always was.\n- Softer start: the fade into the background begins further down, so you see more of them.\n- Chrome names: gone, from Name style and from Dynamic. Artists who had it keep their letters, in plain colour.",
+   "s": "88bd9f3a346cec574bdd0b69fb801413f447b5421085a48e436e7857b3d43587"
+  },
+  {
    "v": "17.5",
    "d": "2027-01-02",
    "t": "tapping an artist's name works again, also with \"Ask which artist\" switched off.",

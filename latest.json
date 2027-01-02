@@ -1,8 +1,12 @@
 {
-  "version": "17.5",
-  "sha256": "fd3b0cbb39fef5e515e6e410fdc9e4c8bbb5513e0fc7ba166ffe44804d848cd3",
-  "notes": "- Artist names: with \"Ask which artist\" off, BlackGlass never found out how Spotify opens a page, so every tap said \"Couldn't open\". Now that setting only decides whether you're asked.\n- Other ways to a page: the same goes for playlists, albums and artists opened from the song menu, Stats, Friends and the big pill.\n- First tap: right after opening the app there's now a second way in, so it doesn't have to wait for you to open something else first.",
+  "version": "17.6",
+  "sha256": "88bd9f3a346cec574bdd0b69fb801413f447b5421085a48e436e7857b3d43587",
+  "notes": "- Whole photo: an artist's page used to cut off the lowest fifth of their picture. Now all of it is there, and the listeners, Follow, play and the songs start lower.\n- Scrolling: the extra part folds away as you scroll up, so the top bar ends up where it always was.\n- Softer start: the fade into the background begins further down, so you see more of them.\n- Chrome names: gone, from Name style and from Dynamic. Artists who had it keep their letters, in plain colour.",
   "history": [
+    {
+      "version": "17.6",
+      "notes": "\n- Whole photo: an artist's page used to cut off the lowest fifth of their picture. Now all of it is there, and the listeners, Follow, play and the songs start lower.\n- Scrolling: the extra part folds away as you scroll up, so the top bar ends up where it always was.\n- Softer start: the fade into the background begins further down, so you see more of them.\n- Chrome names: gone, from Name style and from Dynamic. Artists who had it keep their letters, in plain colour."
+    },
     {
       "version": "17.5",
       "notes": "\n- Artist names: with \"Ask which artist\" off, BlackGlass never found out how Spotify opens a page, so every tap said \"Couldn't open\". Now that setting only decides whether you're asked.\n- Other ways to a page: the same goes for playlists, albums and artists opened from the song menu, Stats, Friends and the big pill.\n- First tap: right after opening the app there's now a second way in, so it doesn't have to wait for you to open something else first."
@@ -58,10 +62,6 @@
     {
       "version": "16.2",
       "notes": "\n- Empty glass gone: the glass behind the plus menu now ends right above the tiles.\n- Rounder: all four corners of the menu follow the corners of the tiles."
-    },
-    {
-      "version": "16.1",
-      "notes": "\n- Opens instantly: one tap on the mini player no longer waits to see if a second one follows.\n- Grows open: the mini player itself stretches out to the full screen, and the title and buttons come in after it.\n- Double tap: the second tap likes the song and folds the player neatly back into the mini player.\n- Queue colours: bright covers no longer turn grey, and every cover keeps its own colours to the end of the row.\n- Queue words: they have a shadow now, so you can read them on any cover.\n- People on covers: when someone fills the whole cover, its colours carry on instead of turning into the background.\n- Updates: What changed and Check for updates now always agree, and the Updates page checks again when you open it."
     }
   ]
 }
