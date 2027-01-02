@@ -1,8 +1,12 @@
 {
-  "version": "17.8",
-  "sha256": "381b092ec6d21f8905761fe130b74e1c7b2349cacd4e80a70011a6065f7191bc",
-  "notes": "- Names in photos: when an artist's name is already written in their photo, no title goes over it. Your phone reads the photo itself and remembers the answer.\n- Hide the name: the three dots on an artist's page have \"Hide the name here\" for any photo it misses. The same row brings it back.\n- Follow button: it no longer slides off the left side of the page. The glass grows along with the word, and the heart stays where it is.\n- Swipe up for the player: on the side it's now only a thin strip along the very right edge. Swiping on the mini player is the same as before.\n- Messages: \"Added to Your Library\" and others like it have a solid dark background, so you can read them over a list.\n- Mini player lyrics: a line that's on its way out no longer runs over the song's name.",
+  "version": "17.9",
+  "sha256": "36555a5e6777b5cdaecaf8b2908163944557fae96e21202979c55b2056bd9459",
+  "notes": "- Share pictures: sharing a playlist gives you four to swipe through: Prism, Full cover, Cover wall and Ticket. They're made on your phone from its cover, name and songs. The one you leave it on goes along with the link, and is there first next time.\n- Spotify code page: the whole code shows, with the button under it instead of on top of it.\n- Swipe up on the mini player: it no longer stops working after you've opened and closed the player.\n- New dot on Home: only there when a NEW label is waiting somewhere in Settings.\n- Fewer settings: gone are the ones another setting overruled, the ones that were there twice, and the ones that only made sense one way. Glass, dark pages, smooth player and the rest stay as switches, on from the start.",
   "history": [
+    {
+      "version": "17.9",
+      "notes": "\n- Share pictures: sharing a playlist gives you four to swipe through: Prism, Full cover, Cover wall and Ticket. They're made on your phone from its cover, name and songs. The one you leave it on goes along with the link, and is there first next time.\n- Spotify code page: the whole code shows, with the button under it instead of on top of it.\n- Swipe up on the mini player: it no longer stops working after you've opened and closed the player.\n- New dot on Home: only there when a NEW label is waiting somewhere in Settings.\n- Fewer settings: gone are the ones another setting overruled, the ones that were there twice, and the ones that only made sense one way. Glass, dark pages, smooth player and the rest stay as switches, on from the start."
+    },
     {
       "version": "17.8",
       "notes": "\n- Names in photos: when an artist's name is already written in their photo, no title goes over it. Your phone reads the photo itself and remembers the answer.\n- Hide the name: the three dots on an artist's page have \"Hide the name here\" for any photo it misses. The same row brings it back.\n- Follow button: it no longer slides off the left side of the page. The glass grows along with the word, and the heart stays where it is.\n- Swipe up for the player: on the side it's now only a thin strip along the very right edge. Swiping on the mini player is the same as before.\n- Messages: \"Added to Your Library\" and others like it have a solid dark background, so you can read them over a list.\n- Mini player lyrics: a line that's on its way out no longer runs over the song's name."
@@ -58,10 +62,6 @@
     {
       "version": "16.5",
       "notes": "\n- The player's buttons stay put. On songs with a looping video, a tap on an empty spot made Spotify hide play, skip and the rest so you could watch it. That tap is switched off.\n- They come back by themselves. If Spotify ever hides them anyway, they return after about half a second.\n- Nothing else changes. Swiping songs, pulling the player down, the cover, the ring and every button work like before."
-    },
-    {
-      "version": "16.4",
-      "notes": "\n- Double tap: the second tap likes the song, and the mini player folds neatly back into place.\n- One tap: the mini player starts growing the moment you let go, and the player takes over while it's still moving."
     }
   ]
 }

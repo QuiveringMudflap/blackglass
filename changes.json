@@ -1,6 +1,13 @@
 {
  "all": [
   {
+   "v": "17.9",
+   "d": "2027-01-02",
+   "t": "Share a playlist with one of four new pictures, the Spotify code page is straight again, swiping up keeps working, and Settings lost the rows that did nothing.",
+   "n": "- Share pictures: sharing a playlist gives you four to swipe through: Prism, Full cover, Cover wall and Ticket. They're made on your phone from its cover, name and songs. The one you leave it on goes along with the link, and is there first next time.\n- Spotify code page: the whole code shows, with the button under it instead of on top of it.\n- Swipe up on the mini player: it no longer stops working after you've opened and closed the player.\n- New dot on Home: only there when a NEW label is waiting somewhere in Settings.\n- Fewer settings: gone are the ones another setting overruled, the ones that were there twice, and the ones that only made sense one way. Glass, dark pages, smooth player and the rest stay as switches, on from the start.",
+   "s": "36555a5e6777b5cdaecaf8b2908163944557fae96e21202979c55b2056bd9459"
+  },
+  {
    "v": "17.8",
    "d": "2027-01-02",
    "t": "No more doubled names on artist photos, Follow stays on the screen, and swipe up only works along the very edge.",
