@@ -1,6 +1,13 @@
 {
  "all": [
   {
+   "v": "18.2",
+   "d": "2027-01-02",
+   "t": "Swiping songs in the queue moves as one piece, Jam gets real clear glass, and artist photos fade into their own colours instead of black.",
+   "n": "- Queue swipe: the cover, the song name and the handle now slide together with your finger. No more stretching, ghost outline or vanishing cover.\n- Jam bar: the flat purple block above the mini player is now the same glass as the player, with the same corners and a little air between them.\n- Jam queue: clear glass instead of a purple wall, and the same long covers and buttons as your normal queue, also when it's only half open.\n- Jam details and guest settings: clear glass, one piece of glass per button instead of two, and the lines are gone.\n- Artist photos: the photo runs further down and melts into its own colours behind the listeners and Follow.",
+   "s": "e2c32b324c8d3879db7836c323f8139e26e68c4362e59802c99a3d1bdccbe6f1"
+  },
+  {
    "v": "18.1",
    "d": "2027-01-02",
    "t": "Artist names in nicer letters that never cross a face, and a Follow button that stays the same size.",

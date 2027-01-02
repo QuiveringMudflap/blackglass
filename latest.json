@@ -1,8 +1,12 @@
 {
-  "version": "18.1",
-  "sha256": "c40f590e3f04acd9d99a1287356d342dbdaf26fc160842f5443dde8bc08e1a8e",
-  "notes": "- Name styles: Dynamic no longer gives anybody brush, marker or handwriting letters. Whoever had those gets new ones: gothic, big and bold, wide, pixel or a clean serif.\n- Names and faces: a name never runs across a face any more, and neither does its outline. Two words can stand on either side of a head.\n- Follow button: one size for Follow and Following. Only the word changes, and the glass, the dots and the heart stay where they are.",
+  "version": "18.2",
+  "sha256": "e2c32b324c8d3879db7836c323f8139e26e68c4362e59802c99a3d1bdccbe6f1",
+  "notes": "- Queue swipe: the cover, the song name and the handle now slide together with your finger. No more stretching, ghost outline or vanishing cover.\n- Jam bar: the flat purple block above the mini player is now the same glass as the player, with the same corners and a little air between them.\n- Jam queue: clear glass instead of a purple wall, and the same long covers and buttons as your normal queue, also when it's only half open.\n- Jam details and guest settings: clear glass, one piece of glass per button instead of two, and the lines are gone.\n- Artist photos: the photo runs further down and melts into its own colours behind the listeners and Follow.",
   "history": [
+    {
+      "version": "18.2",
+      "notes": "\n- Queue swipe: the cover, the song name and the handle now slide together with your finger. No more stretching, ghost outline or vanishing cover.\n- Jam bar: the flat purple block above the mini player is now the same glass as the player, with the same corners and a little air between them.\n- Jam queue: clear glass instead of a purple wall, and the same long covers and buttons as your normal queue, also when it's only half open.\n- Jam details and guest settings: clear glass, one piece of glass per button instead of two, and the lines are gone.\n- Artist photos: the photo runs further down and melts into its own colours behind the listeners and Follow."
+    },
     {
       "version": "18.1",
       "notes": "\n- Name styles: Dynamic no longer gives anybody brush, marker or handwriting letters. Whoever had those gets new ones: gothic, big and bold, wide, pixel or a clean serif.\n- Names and faces: a name never runs across a face any more, and neither does its outline. Two words can stand on either side of a head.\n- Follow button: one size for Follow and Following. Only the word changes, and the glass, the dots and the heart stay where they are."
@@ -58,10 +62,6 @@
     {
       "version": "16.8",
       "notes": "\n- Monthly listeners: large and bold under the photo, down to the last listener instead of 55.3M, and it counts up when the page opens. If Spotify doesn't give the full number, you see its short one. The switch is under Playlists and artists."
-    },
-    {
-      "version": "16.7",
-      "notes": "\n- Switching tabs: the background stays up the whole time and only what's on the page slides in. Before, the page came in over black and the glass bars went grey with it.\n- Tab bar drop: it follows your finger, gets longer and thinner the faster you go, and wobbles into place. The icon under it looks a little bigger, like through a real drop.\n- Tab bar highlight: what you press is lit right away and stays lit. On plus it stays there until you close the menu.\n- Name behind the artist: works on photos where the person fills nearly everything. Letters they cover show as a thin line, never across the face. Only a photo without a person keeps the normal page."
     }
   ]
 }
