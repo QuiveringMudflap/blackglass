@@ -1,6 +1,13 @@
 {
  "all": [
   {
+   "v": "18.1",
+   "d": "2027-01-02",
+   "t": "Artist names in nicer letters that never cross a face, and a Follow button that stays the same size.",
+   "n": "- Name styles: Dynamic no longer gives anybody brush, marker or handwriting letters. Whoever had those gets new ones: gothic, big and bold, wide, pixel or a clean serif.\n- Names and faces: a name never runs across a face any more, and neither does its outline. Two words can stand on either side of a head.\n- Follow button: one size for Follow and Following. Only the word changes, and the glass, the dots and the heart stay where they are.",
+   "s": "c40f590e3f04acd9d99a1287356d342dbdaf26fc160842f5443dde8bc08e1a8e"
+  },
+  {
    "v": "18.0",
    "d": "2027-01-02",
    "t": "Sharing a playlist no longer closes Spotify.",

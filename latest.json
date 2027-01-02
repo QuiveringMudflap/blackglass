@@ -1,8 +1,12 @@
 {
-  "version": "18.0",
-  "sha256": "239202edd596c392f9d1b546ebe70e3e17bee3f2335d8b3179de7bb6c86d7c6e",
-  "notes": "- Crash fixed: in 17.9, sharing a playlist for the first time closed the app. That was our mistake.",
+  "version": "18.1",
+  "sha256": "c40f590e3f04acd9d99a1287356d342dbdaf26fc160842f5443dde8bc08e1a8e",
+  "notes": "- Name styles: Dynamic no longer gives anybody brush, marker or handwriting letters. Whoever had those gets new ones: gothic, big and bold, wide, pixel or a clean serif.\n- Names and faces: a name never runs across a face any more, and neither does its outline. Two words can stand on either side of a head.\n- Follow button: one size for Follow and Following. Only the word changes, and the glass, the dots and the heart stay where they are.",
   "history": [
+    {
+      "version": "18.1",
+      "notes": "\n- Name styles: Dynamic no longer gives anybody brush, marker or handwriting letters. Whoever had those gets new ones: gothic, big and bold, wide, pixel or a clean serif.\n- Names and faces: a name never runs across a face any more, and neither does its outline. Two words can stand on either side of a head.\n- Follow button: one size for Follow and Following. Only the word changes, and the glass, the dots and the heart stay where they are."
+    },
     {
       "version": "18.0",
       "notes": "\n- Crash fixed: in 17.9, sharing a playlist for the first time closed the app. That was our mistake."
@@ -58,10 +62,6 @@
     {
       "version": "16.7",
       "notes": "\n- Switching tabs: the background stays up the whole time and only what's on the page slides in. Before, the page came in over black and the glass bars went grey with it.\n- Tab bar drop: it follows your finger, gets longer and thinner the faster you go, and wobbles into place. The icon under it looks a little bigger, like through a real drop.\n- Tab bar highlight: what you press is lit right away and stays lit. On plus it stays there until you close the menu.\n- Name behind the artist: works on photos where the person fills nearly everything. Letters they cover show as a thin line, never across the face. Only a photo without a person keeps the normal page."
-    },
-    {
-      "version": "16.6",
-      "notes": "\n- Artist pages: the person is cut out of their photo and their name stands big behind them, drifting a little slower than the page as you scroll. Nobody in the photo, or no room for the name, and the page stays as it was. The switch is under Playlists and artists.\n- Mini player: a tap grows the small cover straight into the big one in about half a second, and the rest of the page comes up with it.\n- Double tap: two quick taps like the song and that's it. Nothing opens and closes again.\n- Mini player circle: the round progress grip is whole now, not cut off.\n- Loading rows: the same shape and height as the songs and albums that replace them, in soft light shapes instead of black bars.\n- Albums: the name at the top no longer flickers, and the songs go all the way up instead of fading out early.\n- Spotify code page: clear glass without the blocky blur, and the little icon no longer zooms in like an album cover.\n- Holding a song: the row no longer turns black for a moment.\n- Follow: the dark box with a hard edge under the photo is gone, and the three dots next to it can be pressed where you see them. Anything unseen lying over Follow is put aside.\n- Lyrics: looks under other artists on the song, and slowed or sped up versions use the original's words with the timing stretched. If nobody has them, the mini player follows the lines Spotify itself lights up."
     }
   ]
 }
