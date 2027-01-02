@@ -1,8 +1,12 @@
 {
-  "version": "17.2",
-  "sha256": "75eb4e7060dfa8ac08fb53975676d951a99c200c7b1914d23e3eeb86ed4f2b35",
-  "notes": "- Name behind the artist: no more sitting in the old spot first and then blinking up. For artists you've opened before it's ready before the page is.\n- New artists: their photo is worked on the moment you tap their name, and the photo and the name show up together.\n- Monthly listeners: for artists you've opened before, the full number is there right away.\n- Most Played: tap an artist's name to open their page, like in every other playlist.\n- Most Played: hold a song for its menu, which now also has Like, Add to playlist and Share.",
+  "version": "17.3",
+  "sha256": "ecbb114b497cec1cfd1cc326f26f3193865d5c94cbb04e42fcb2c4b2cc00f1c5",
+  "notes": "- Empty settings page: coming back from Name style, the list could jump past its own end, so there was nothing to see. It now stays where you were.\n- Big heads: when somebody fills the photo, it takes a small step back and the name goes behind the top of their head, in capitals across the page if it's short.\n- Cleaner cutouts: a shadow on the wall next to somebody is no longer taken for part of them.\n- Softer photos: the photo on an artist's page fades into the background slowly, over a third of its height.\n- Fonts thrown out: the dripping one, the slanted comic one, the hollow bubble one and about twenty others. Artists who had one get a new one.\n- Pixel gothic: its own choice in Name style, and Dynamic hands it out more often.\n- Dynamic listens better: what Spotify says about an artist now helps to pick letters that suit their music.\n- Names stay on the page: slanted letters no longer run into the edge of the screen.\n- Monthly listeners: always large and in full, with the exact number as soon as it's known.",
   "history": [
+    {
+      "version": "17.3",
+      "notes": "\n- Empty settings page: coming back from Name style, the list could jump past its own end, so there was nothing to see. It now stays where you were.\n- Big heads: when somebody fills the photo, it takes a small step back and the name goes behind the top of their head, in capitals across the page if it's short.\n- Cleaner cutouts: a shadow on the wall next to somebody is no longer taken for part of them.\n- Softer photos: the photo on an artist's page fades into the background slowly, over a third of its height.\n- Fonts thrown out: the dripping one, the slanted comic one, the hollow bubble one and about twenty others. Artists who had one get a new one.\n- Pixel gothic: its own choice in Name style, and Dynamic hands it out more often.\n- Dynamic listens better: what Spotify says about an artist now helps to pick letters that suit their music.\n- Names stay on the page: slanted letters no longer run into the edge of the screen.\n- Monthly listeners: always large and in full, with the exact number as soon as it's known."
+    },
     {
       "version": "17.2",
       "notes": "\n- Name behind the artist: no more sitting in the old spot first and then blinking up. For artists you've opened before it's ready before the page is.\n- New artists: their photo is worked on the moment you tap their name, and the photo and the name show up together.\n- Monthly listeners: for artists you've opened before, the full number is there right away.\n- Most Played: tap an artist's name to open their page, like in every other playlist.\n- Most Played: hold a song for its menu, which now also has Like, Add to playlist and Share."
@@ -58,10 +62,6 @@
     {
       "version": "15.9",
       "notes": "\n- Closing the player: if you pull it down and Spotify doesn't react, BlackGlass now closes it itself."
-    },
-    {
-      "version": "15.8",
-      "notes": "\n- Dev button: it now lies in the app itself, like our little messages, instead of in a window of its own. The first time, a message tells you where it is."
     }
   ]
 }

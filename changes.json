@@ -1,6 +1,13 @@
 {
  "all": [
   {
+   "v": "17.3",
+   "d": "2027-01-02",
+   "t": "the settings page that came up empty is fixed, names now go behind people who fill the whole photo, and the ugly fonts are gone.",
+   "n": "- Empty settings page: coming back from Name style, the list could jump past its own end, so there was nothing to see. It now stays where you were.\n- Big heads: when somebody fills the photo, it takes a small step back and the name goes behind the top of their head, in capitals across the page if it's short.\n- Cleaner cutouts: a shadow on the wall next to somebody is no longer taken for part of them.\n- Softer photos: the photo on an artist's page fades into the background slowly, over a third of its height.\n- Fonts thrown out: the dripping one, the slanted comic one, the hollow bubble one and about twenty others. Artists who had one get a new one.\n- Pixel gothic: its own choice in Name style, and Dynamic hands it out more often.\n- Dynamic listens better: what Spotify says about an artist now helps to pick letters that suit their music.\n- Names stay on the page: slanted letters no longer run into the edge of the screen.\n- Monthly listeners: always large and in full, with the exact number as soon as it's known.",
+   "s": "ecbb114b497cec1cfd1cc326f26f3193865d5c94cbb04e42fcb2c4b2cc00f1c5"
+  },
+  {
    "v": "17.2",
    "d": "2027-01-02",
    "t": "The artist's name is in its place the moment you open their page, and the rows in Most Played can do everything normal rows can.",
