@@ -1,6 +1,13 @@
 {
  "all": [
   {
+   "v": "17.5",
+   "d": "2027-01-02",
+   "t": "tapping an artist's name works again, also with \"Ask which artist\" switched off.",
+   "n": "- Artist names: with \"Ask which artist\" off, BlackGlass never found out how Spotify opens a page, so every tap said \"Couldn't open\". Now that setting only decides whether you're asked.\n- Other ways to a page: the same goes for playlists, albums and artists opened from the song menu, Stats, Friends and the big pill.\n- First tap: right after opening the app there's now a second way in, so it doesn't have to wait for you to open something else first.",
+   "s": "fd3b0cbb39fef5e515e6e410fdc9e4c8bbb5513e0fc7ba166ffe44804d848cd3"
+  },
+  {
    "v": "17.4",
    "d": "2027-01-02",
    "t": "real chrome names, 12 new fonts, a brake for playlists that scroll off by themselves, and two small text fixes.",
