@@ -1,6 +1,13 @@
 {
  "all": [
   {
+   "v": "18.0",
+   "d": "2027-01-02",
+   "t": "Sharing a playlist no longer closes Spotify.",
+   "n": "- Crash fixed: in 17.9, sharing a playlist for the first time closed the app. That was our mistake.",
+   "s": "239202edd596c392f9d1b546ebe70e3e17bee3f2335d8b3179de7bb6c86d7c6e"
+  },
+  {
    "v": "17.9",
    "d": "2027-01-02",
    "t": "Share a playlist with one of four new pictures, the Spotify code page is straight again, swiping up keeps working, and Settings lost the rows that did nothing.",

@@ -1,8 +1,12 @@
 {
-  "version": "17.9",
-  "sha256": "36555a5e6777b5cdaecaf8b2908163944557fae96e21202979c55b2056bd9459",
-  "notes": "- Share pictures: sharing a playlist gives you four to swipe through: Prism, Full cover, Cover wall and Ticket. They're made on your phone from its cover, name and songs. The one you leave it on goes along with the link, and is there first next time.\n- Spotify code page: the whole code shows, with the button under it instead of on top of it.\n- Swipe up on the mini player: it no longer stops working after you've opened and closed the player.\n- New dot on Home: only there when a NEW label is waiting somewhere in Settings.\n- Fewer settings: gone are the ones another setting overruled, the ones that were there twice, and the ones that only made sense one way. Glass, dark pages, smooth player and the rest stay as switches, on from the start.",
+  "version": "18.0",
+  "sha256": "239202edd596c392f9d1b546ebe70e3e17bee3f2335d8b3179de7bb6c86d7c6e",
+  "notes": "- Crash fixed: in 17.9, sharing a playlist for the first time closed the app. That was our mistake.",
   "history": [
+    {
+      "version": "18.0",
+      "notes": "\n- Crash fixed: in 17.9, sharing a playlist for the first time closed the app. That was our mistake."
+    },
     {
       "version": "17.9",
       "notes": "\n- Share pictures: sharing a playlist gives you four to swipe through: Prism, Full cover, Cover wall and Ticket. They're made on your phone from its cover, name and songs. The one you leave it on goes along with the link, and is there first next time.\n- Spotify code page: the whole code shows, with the button under it instead of on top of it.\n- Swipe up on the mini player: it no longer stops working after you've opened and closed the player.\n- New dot on Home: only there when a NEW label is waiting somewhere in Settings.\n- Fewer settings: gone are the ones another setting overruled, the ones that were there twice, and the ones that only made sense one way. Glass, dark pages, smooth player and the rest stay as switches, on from the start."
@@ -58,10 +62,6 @@
     {
       "version": "16.6",
       "notes": "\n- Artist pages: the person is cut out of their photo and their name stands big behind them, drifting a little slower than the page as you scroll. Nobody in the photo, or no room for the name, and the page stays as it was. The switch is under Playlists and artists.\n- Mini player: a tap grows the small cover straight into the big one in about half a second, and the rest of the page comes up with it.\n- Double tap: two quick taps like the song and that's it. Nothing opens and closes again.\n- Mini player circle: the round progress grip is whole now, not cut off.\n- Loading rows: the same shape and height as the songs and albums that replace them, in soft light shapes instead of black bars.\n- Albums: the name at the top no longer flickers, and the songs go all the way up instead of fading out early.\n- Spotify code page: clear glass without the blocky blur, and the little icon no longer zooms in like an album cover.\n- Holding a song: the row no longer turns black for a moment.\n- Follow: the dark box with a hard edge under the photo is gone, and the three dots next to it can be pressed where you see them. Anything unseen lying over Follow is put aside.\n- Lyrics: looks under other artists on the song, and slowed or sped up versions use the original's words with the timing stretched. If nobody has them, the mini player follows the lines Spotify itself lights up."
-    },
-    {
-      "version": "16.5",
-      "notes": "\n- The player's buttons stay put. On songs with a looping video, a tap on an empty spot made Spotify hide play, skip and the rest so you could watch it. That tap is switched off.\n- They come back by themselves. If Spotify ever hides them anyway, they return after about half a second.\n- Nothing else changes. Swiping songs, pulling the player down, the cover, the ring and every button work like before."
     }
   ]
 }
