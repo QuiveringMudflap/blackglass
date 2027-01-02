@@ -1,6 +1,13 @@
 {
  "all": [
   {
+   "v": "18.7",
+   "d": "2027-01-02",
+   "t": "the dark circle in the Follow button is gone.",
+   "n": "- Follow button: tapping it pressed a round dent into the glass. That was the circle. It's gone.\n- Three dots next to it: had the same round dent when you tapped them. Gone too.",
+   "s": "a76d3e3cdf3f6f854b0f6bdfcdb8d576dc8df53dab145e17702e0196ffbaea14"
+  },
+  {
    "v": "18.6",
    "d": "2027-01-02",
    "t": "The double edge on the pills is gone, and the bright white message bar is liquid glass.",
