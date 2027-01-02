@@ -1,6 +1,13 @@
 {
  "all": [
   {
+   "v": "18.6",
+   "d": "2027-01-02",
+   "t": "The double edge on the pills is gone, and the bright white message bar is liquid glass.",
+   "n": "- Pills: Add, Edit, Sort and Name & details have one clean edge again, also after you've tapped them. Same for the filters on Home, Search and your library.\n- Message bar: \"Removed from Your Library\" and messages like it are liquid glass now, matching the mini player, with white words.",
+   "s": "3ee629f6695e9ee99aa5ce08f799da23dd7fa4ec61cf7c1f121e4f9f1749c8d2"
+  },
+  {
    "v": "18.5",
    "d": "2027-01-02",
    "t": "The dark patch inside the Follow button is gone.",

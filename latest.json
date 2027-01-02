@@ -1,8 +1,12 @@
 {
-  "version": "18.5",
-  "sha256": "47880431e20754de8bb7accdd09d10479a03a01635a394e0c1e462d17e6afe0e",
-  "notes": "- Follow button: Spotify's own smaller button was hidden behind ours, but its glass still showed through as a dark shape. That glass is taken out now and can't come back while the button is hidden.\n- Same for the three dots next to it.",
+  "version": "18.6",
+  "sha256": "3ee629f6695e9ee99aa5ce08f799da23dd7fa4ec61cf7c1f121e4f9f1749c8d2",
+  "notes": "- Pills: Add, Edit, Sort and Name & details have one clean edge again, also after you've tapped them. Same for the filters on Home, Search and your library.\n- Message bar: \"Removed from Your Library\" and messages like it are liquid glass now, matching the mini player, with white words.",
   "history": [
+    {
+      "version": "18.6",
+      "notes": "\n- Pills: Add, Edit, Sort and Name & details have one clean edge again, also after you've tapped them. Same for the filters on Home, Search and your library.\n- Message bar: \"Removed from Your Library\" and messages like it are liquid glass now, matching the mini player, with white words."
+    },
     {
       "version": "18.5",
       "notes": "\n- Follow button: Spotify's own smaller button was hidden behind ours, but its glass still showed through as a dark shape. That glass is taken out now and can't come back while the button is hidden.\n- Same for the three dots next to it."
@@ -58,10 +62,6 @@
     {
       "version": "17.2",
       "notes": "\n- Name behind the artist: no more sitting in the old spot first and then blinking up. For artists you've opened before it's ready before the page is.\n- New artists: their photo is worked on the moment you tap their name, and the photo and the name show up together.\n- Monthly listeners: for artists you've opened before, the full number is there right away.\n- Most Played: tap an artist's name to open their page, like in every other playlist.\n- Most Played: hold a song for its menu, which now also has Like, Add to playlist and Share."
-    },
-    {
-      "version": "17.1",
-      "notes": "\n- Name style: new setting under Artists. Chrome, graffiti, neon, gothic, metal, drip, stretched and more, each shown with whoever's playing.\n- Dynamic: every artist gets their own letters and keeps them, matched to the music they make if you allow it.\n- Song length: small and grey next to the play count, in playlists and on albums. Can be turned off.\n- Goodness ring: in playlists sorted by your plays, tapping it likes the song instead of playing it.\n- Dev button: no more popups at the top. The tick and the number say it.\n- Player: the empty box that flashed at the very bottom shouldn't show up anymore."
     }
   ]
 }
