@@ -1,6 +1,13 @@
 {
  "all": [
   {
+   "v": "16.5",
+   "d": "2027-01-02",
+   "t": "Tapping an empty spot in the player no longer makes the buttons disappear.",
+   "n": "- The player's buttons stay put. On songs with a looping video, a tap on an empty spot made Spotify hide play, skip and the rest so you could watch it. That tap is switched off.\n- They come back by themselves. If Spotify ever hides them anyway, they return after about half a second.\n- Nothing else changes. Swiping songs, pulling the player down, the cover, the ring and every button work like before.",
+   "s": "7e2f14b618910419b6e5dd680e121ff59edaff6c01246920d6a4caad50321268"
+  },
+  {
    "v": "16.4",
    "d": "2027-01-01",
    "t": "Double-tapping the mini player likes the song again, done in a way that iOS can't block.",

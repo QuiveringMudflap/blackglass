@@ -1,8 +1,12 @@
 {
-  "version": "16.4",
-  "sha256": "e68d66ff588c6ade58895ee3a8b66188a300528018bb4fa7d1cddfc63fbeb74c",
-  "notes": "- Double tap: the second tap likes the song, and the mini player folds neatly back into place.\n- One tap: the mini player starts growing the moment you let go, and the player takes over while it's still moving.",
+  "version": "16.5",
+  "sha256": "7e2f14b618910419b6e5dd680e121ff59edaff6c01246920d6a4caad50321268",
+  "notes": "- The player's buttons stay put. On songs with a looping video, a tap on an empty spot made Spotify hide play, skip and the rest so you could watch it. That tap is switched off.\n- They come back by themselves. If Spotify ever hides them anyway, they return after about half a second.\n- Nothing else changes. Swiping songs, pulling the player down, the cover, the ring and every button work like before.",
   "history": [
+    {
+      "version": "16.5",
+      "notes": "\n- The player's buttons stay put. On songs with a looping video, a tap on an empty spot made Spotify hide play, skip and the rest so you could watch it. That tap is switched off.\n- They come back by themselves. If Spotify ever hides them anyway, they return after about half a second.\n- Nothing else changes. Swiping songs, pulling the player down, the cover, the ring and every button work like before."
+    },
     {
       "version": "16.4",
       "notes": "\n- Double tap: the second tap likes the song, and the mini player folds neatly back into place.\n- One tap: the mini player starts growing the moment you let go, and the player takes over while it's still moving."
@@ -58,10 +62,6 @@
     {
       "version": "15.1",
       "notes": "\n- Lighter scrolling: the film grain steps aside while a list flies by, and comes back once it stands still.\n- Calmer background: it no longer draws twice as many pictures just because your finger is on the list.\n- Less work per row: checks that ran for every word on every row now wait or are remembered.\n- Scroll score: every screen report now says how smooth scrolling was, and how much of that time was BlackGlass."
-    },
-    {
-      "version": "15.0",
-      "notes": "\n- Artist box: glass behind the photo, name and text, with round corners. 14.9 looked for it in the wrong way and never found it.\n- Outlined buttons: Follow, See more and the others like them are filled with glass, on every page that has them."
     }
   ]
 }
