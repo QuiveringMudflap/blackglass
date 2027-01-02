@@ -1,6 +1,13 @@
 {
  "all": [
   {
+   "v": "16.8",
+   "d": "2027-01-02",
+   "t": "Monthly listeners on artist pages is now a big, full number.",
+   "n": "- Monthly listeners: large and bold under the photo, down to the last listener instead of 55.3M, and it counts up when the page opens. If Spotify doesn't give the full number, you see its short one. The switch is under Playlists and artists.",
+   "s": "8d4f68297485e7894c5addb56455d7c8f12cd0ac4262e8eb4a275260eb4c47d3"
+  },
+  {
    "v": "16.7",
    "d": "2027-01-02",
    "t": "No more black when you switch tabs. The highlight on the tab bar is one liquid drop that follows your finger, and it stays on what you pressed. The name behind the artist now works on tight photos too.",
