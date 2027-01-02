@@ -1,6 +1,13 @@
 {
  "all": [
   {
+   "v": "16.9",
+   "d": "2027-01-02",
+   "t": "Names really stand behind artists now, also when they fill the whole photo, and they're always centred. The dev button collects everything you copy until you reset it.",
+   "n": "- Name behind the artist: when someone fills the photo, it takes a step back and the backdrop goes on around them, so the name fits behind their head in solid white. If the backdrop is too busy for that, you get the normal name.\n- Name placement: always in the middle of the page.\n- Thin outline: only for small overlaps, with no lines inside the letters and no cutout round the face.\n- Dev button: every tap adds its picture and report to what you copied before. The small number says how many there are, and the smaller button underneath clears them.",
+   "s": "0fd55edcd0e4cf376cd17565ddd8830c62bbda599d67b931fde8b6c1461a08bf"
+  },
+  {
    "v": "16.8",
    "d": "2027-01-02",
    "t": "Monthly listeners on artist pages is now a big, full number.",

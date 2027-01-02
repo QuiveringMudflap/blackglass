@@ -1,8 +1,12 @@
 {
-  "version": "16.8",
-  "sha256": "8d4f68297485e7894c5addb56455d7c8f12cd0ac4262e8eb4a275260eb4c47d3",
-  "notes": "- Monthly listeners: large and bold under the photo, down to the last listener instead of 55.3M, and it counts up when the page opens. If Spotify doesn't give the full number, you see its short one. The switch is under Playlists and artists.",
+  "version": "16.9",
+  "sha256": "0fd55edcd0e4cf376cd17565ddd8830c62bbda599d67b931fde8b6c1461a08bf",
+  "notes": "- Name behind the artist: when someone fills the photo, it takes a step back and the backdrop goes on around them, so the name fits behind their head in solid white. If the backdrop is too busy for that, you get the normal name.\n- Name placement: always in the middle of the page.\n- Thin outline: only for small overlaps, with no lines inside the letters and no cutout round the face.\n- Dev button: every tap adds its picture and report to what you copied before. The small number says how many there are, and the smaller button underneath clears them.",
   "history": [
+    {
+      "version": "16.9",
+      "notes": "\n- Name behind the artist: when someone fills the photo, it takes a step back and the backdrop goes on around them, so the name fits behind their head in solid white. If the backdrop is too busy for that, you get the normal name.\n- Name placement: always in the middle of the page.\n- Thin outline: only for small overlaps, with no lines inside the letters and no cutout round the face.\n- Dev button: every tap adds its picture and report to what you copied before. The small number says how many there are, and the smaller button underneath clears them."
+    },
     {
       "version": "16.8",
       "notes": "\n- Monthly listeners: large and bold under the photo, down to the last listener instead of 55.3M, and it counts up when the page opens. If Spotify doesn't give the full number, you see its short one. The switch is under Playlists and artists."
@@ -58,10 +62,6 @@
     {
       "version": "15.5",
       "notes": "\n- Lighter background: the Prism background now takes the phone far less work to draw, and looks the same."
-    },
-    {
-      "version": "15.4",
-      "notes": "\n- Cover flash: after you swipe a big cover away, the page behind it just fades back in, without going dark again first."
     }
   ]
 }
