@@ -1,6 +1,13 @@
 {
  "all": [
   {
+   "v": "18.5",
+   "d": "2027-01-02",
+   "t": "The dark patch inside the Follow button is gone.",
+   "n": "- Follow button: Spotify's own smaller button was hidden behind ours, but its glass still showed through as a dark shape. That glass is taken out now and can't come back while the button is hidden.\n- Same for the three dots next to it.",
+   "s": "47880431e20754de8bb7accdd09d10479a03a01635a394e0c1e462d17e6afe0e"
+  },
+  {
    "v": "18.4",
    "d": "2027-01-02",
    "t": "The boxes round every row in menus, lists and headings are gone again.",

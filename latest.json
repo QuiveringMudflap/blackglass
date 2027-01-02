@@ -1,8 +1,12 @@
 {
-  "version": "18.4",
-  "sha256": "9c08d5eebaed108c7f06090bb556c814f26e2c2232425ff7e25559c0b615cb21",
-  "notes": "- Boxes gone: 18.2 and 18.3 put a glass box round ordinary rows everywhere: the sort menu, the three dots menu, Suggested songs and the headings on your top artists page.\n- Jam bar: only the real Jam bar above the mini player gets that glass now.\n- Everything else from 18.2 and 18.3 stays as it was.",
+  "version": "18.5",
+  "sha256": "47880431e20754de8bb7accdd09d10479a03a01635a394e0c1e462d17e6afe0e",
+  "notes": "- Follow button: Spotify's own smaller button was hidden behind ours, but its glass still showed through as a dark shape. That glass is taken out now and can't come back while the button is hidden.\n- Same for the three dots next to it.",
   "history": [
+    {
+      "version": "18.5",
+      "notes": "\n- Follow button: Spotify's own smaller button was hidden behind ours, but its glass still showed through as a dark shape. That glass is taken out now and can't come back while the button is hidden.\n- Same for the three dots next to it."
+    },
     {
       "version": "18.4",
       "notes": "\n- Boxes gone: 18.2 and 18.3 put a glass box round ordinary rows everywhere: the sort menu, the three dots menu, Suggested songs and the headings on your top artists page.\n- Jam bar: only the real Jam bar above the mini player gets that glass now.\n- Everything else from 18.2 and 18.3 stays as it was."
@@ -58,10 +62,6 @@
     {
       "version": "17.1",
       "notes": "\n- Name style: new setting under Artists. Chrome, graffiti, neon, gothic, metal, drip, stretched and more, each shown with whoever's playing.\n- Dynamic: every artist gets their own letters and keeps them, matched to the music they make if you allow it.\n- Song length: small and grey next to the play count, in playlists and on albums. Can be turned off.\n- Goodness ring: in playlists sorted by your plays, tapping it likes the song instead of playing it.\n- Dev button: no more popups at the top. The tick and the number say it.\n- Player: the empty box that flashed at the very bottom shouldn't show up anymore."
-    },
-    {
-      "version": "17.0",
-      "notes": "\n- Name behind the artist: works on photos that were refused before. Faces that fill the photo get a small step back, and the letters shine through their hair.\n- See-through letters: back, stronger, and they turn dark on light subjects.\n- Not only people: animals and other things in front of the photo count too.\n- Hair: loose strands now belong to the person instead of the wall.\n- Artist photo: no dark band and no hard line at the bottom, it melts into the background on every artist page.\n- Monthly listeners: more space between the number and the words, and the full number for artists with a second name.\n- Singles in search: show plays and the goodness ring like songs do.\n- Download, share and dots: stay at the left edge while you swipe back.\n- Dev button: always on top, easier to see, and it comes back by itself if anything hides it."
     }
   ]
 }
