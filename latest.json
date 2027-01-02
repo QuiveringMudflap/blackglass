@@ -1,8 +1,12 @@
 {
-  "version": "16.6",
-  "sha256": "18319a2393193412c98b87f32809c5fb52c19797944f7407106b643060c1dd68",
-  "notes": "- Artist pages: the person is cut out of their photo and their name stands big behind them, drifting a little slower than the page as you scroll. Nobody in the photo, or no room for the name, and the page stays as it was. The switch is under Playlists and artists.\n- Mini player: a tap grows the small cover straight into the big one in about half a second, and the rest of the page comes up with it.\n- Double tap: two quick taps like the song and that's it. Nothing opens and closes again.\n- Mini player circle: the round progress grip is whole now, not cut off.\n- Loading rows: the same shape and height as the songs and albums that replace them, in soft light shapes instead of black bars.\n- Albums: the name at the top no longer flickers, and the songs go all the way up instead of fading out early.\n- Spotify code page: clear glass without the blocky blur, and the little icon no longer zooms in like an album cover.\n- Holding a song: the row no longer turns black for a moment.\n- Follow: the dark box with a hard edge under the photo is gone, and the three dots next to it can be pressed where you see them. Anything unseen lying over Follow is put aside.\n- Lyrics: looks under other artists on the song, and slowed or sped up versions use the original's words with the timing stretched. If nobody has them, the mini player follows the lines Spotify itself lights up.",
+  "version": "16.7",
+  "sha256": "344b76acbc3a9f057394c6086d49d1f31b8511f65632bf656aa1896a19a8ff39",
+  "notes": "- Switching tabs: the background stays up the whole time and only what's on the page slides in. Before, the page came in over black and the glass bars went grey with it.\n- Tab bar drop: it follows your finger, gets longer and thinner the faster you go, and wobbles into place. The icon under it looks a little bigger, like through a real drop.\n- Tab bar highlight: what you press is lit right away and stays lit. On plus it stays there until you close the menu.\n- Name behind the artist: works on photos where the person fills nearly everything. Letters they cover show as a thin line, never across the face. Only a photo without a person keeps the normal page.",
   "history": [
+    {
+      "version": "16.7",
+      "notes": "\n- Switching tabs: the background stays up the whole time and only what's on the page slides in. Before, the page came in over black and the glass bars went grey with it.\n- Tab bar drop: it follows your finger, gets longer and thinner the faster you go, and wobbles into place. The icon under it looks a little bigger, like through a real drop.\n- Tab bar highlight: what you press is lit right away and stays lit. On plus it stays there until you close the menu.\n- Name behind the artist: works on photos where the person fills nearly everything. Letters they cover show as a thin line, never across the face. Only a photo without a person keeps the normal page."
+    },
     {
       "version": "16.6",
       "notes": "\n- Artist pages: the person is cut out of their photo and their name stands big behind them, drifting a little slower than the page as you scroll. Nobody in the photo, or no room for the name, and the page stays as it was. The switch is under Playlists and artists.\n- Mini player: a tap grows the small cover straight into the big one in about half a second, and the rest of the page comes up with it.\n- Double tap: two quick taps like the song and that's it. Nothing opens and closes again.\n- Mini player circle: the round progress grip is whole now, not cut off.\n- Loading rows: the same shape and height as the songs and albums that replace them, in soft light shapes instead of black bars.\n- Albums: the name at the top no longer flickers, and the songs go all the way up instead of fading out early.\n- Spotify code page: clear glass without the blocky blur, and the little icon no longer zooms in like an album cover.\n- Holding a song: the row no longer turns black for a moment.\n- Follow: the dark box with a hard edge under the photo is gone, and the three dots next to it can be pressed where you see them. Anything unseen lying over Follow is put aside.\n- Lyrics: looks under other artists on the song, and slowed or sped up versions use the original's words with the timing stretched. If nobody has them, the mini player follows the lines Spotify itself lights up."
@@ -58,10 +62,6 @@
     {
       "version": "15.3",
       "notes": "\n- Top 200 that updates itself: when a song passes the last one in plays, it goes in and the last one drops out. You get a small message when it happens.\n- Renamed artists: a song that Spotify moved to another artist name keeps its real number of plays in that list.\n- Reports: they now say what the last swap did."
-    },
-    {
-      "version": "15.2",
-      "notes": "\n- New fire: worked out as real burning gas, so it licks, splits and tears off bits. No visible jump when it starts over.\n- It gives light: the page, the ring and the top of the number flicker along with it.\n- New sparks: tiny and uneven, drifting off in different directions.\n- Small flames: Home and the week use a still from the same fire.\n- Light on the phone: it stops when you scroll it out of sight or leave the page."
     }
   ]
 }

@@ -1,6 +1,13 @@
 {
  "all": [
   {
+   "v": "16.7",
+   "d": "2027-01-02",
+   "t": "No more black when you switch tabs. The highlight on the tab bar is one liquid drop that follows your finger, and it stays on what you pressed. The name behind the artist now works on tight photos too.",
+   "n": "- Switching tabs: the background stays up the whole time and only what's on the page slides in. Before, the page came in over black and the glass bars went grey with it.\n- Tab bar drop: it follows your finger, gets longer and thinner the faster you go, and wobbles into place. The icon under it looks a little bigger, like through a real drop.\n- Tab bar highlight: what you press is lit right away and stays lit. On plus it stays there until you close the menu.\n- Name behind the artist: works on photos where the person fills nearly everything. Letters they cover show as a thin line, never across the face. Only a photo without a person keeps the normal page.",
+   "s": "344b76acbc3a9f057394c6086d49d1f31b8511f65632bf656aa1896a19a8ff39"
+  },
+  {
    "v": "16.6",
    "d": "2027-01-02",
    "t": "Artists are cut out of their photo with their name behind them. The player grows out of the mini player in half a second, and double tap just likes. Loading rows look like the real thing, and lyrics turn up on more songs.",
