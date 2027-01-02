@@ -1,8 +1,12 @@
 {
-  "version": "17.7",
-  "sha256": "cb86fcbe42fb64e0a89281a14731f211f5a23b099cd6a6a9badaee0ef0537f4e",
-  "notes": "- Back arrow: it had slid down onto the artist's name together with the rest of the page. It now stays where it belongs.",
+  "version": "17.8",
+  "sha256": "381b092ec6d21f8905761fe130b74e1c7b2349cacd4e80a70011a6065f7191bc",
+  "notes": "- Names in photos: when an artist's name is already written in their photo, no title goes over it. Your phone reads the photo itself and remembers the answer.\n- Hide the name: the three dots on an artist's page have \"Hide the name here\" for any photo it misses. The same row brings it back.\n- Follow button: it no longer slides off the left side of the page. The glass grows along with the word, and the heart stays where it is.\n- Swipe up for the player: on the side it's now only a thin strip along the very right edge. Swiping on the mini player is the same as before.\n- Messages: \"Added to Your Library\" and others like it have a solid dark background, so you can read them over a list.\n- Mini player lyrics: a line that's on its way out no longer runs over the song's name.",
   "history": [
+    {
+      "version": "17.8",
+      "notes": "\n- Names in photos: when an artist's name is already written in their photo, no title goes over it. Your phone reads the photo itself and remembers the answer.\n- Hide the name: the three dots on an artist's page have \"Hide the name here\" for any photo it misses. The same row brings it back.\n- Follow button: it no longer slides off the left side of the page. The glass grows along with the word, and the heart stays where it is.\n- Swipe up for the player: on the side it's now only a thin strip along the very right edge. Swiping on the mini player is the same as before.\n- Messages: \"Added to Your Library\" and others like it have a solid dark background, so you can read them over a list.\n- Mini player lyrics: a line that's on its way out no longer runs over the song's name."
+    },
     {
       "version": "17.7",
       "notes": "\n- Back arrow: it had slid down onto the artist's name together with the rest of the page. It now stays where it belongs."
@@ -58,10 +62,6 @@
     {
       "version": "16.4",
       "notes": "\n- Double tap: the second tap likes the song, and the mini player folds neatly back into place.\n- One tap: the mini player starts growing the moment you let go, and the player takes over while it's still moving."
-    },
-    {
-      "version": "16.3",
-      "notes": "\n- Double tap: it likes the song again. Since 16.1 the second tap was always counted as too slow, so only the player opened.\n- Same speed: one tap still opens the player right away."
     }
   ]
 }

@@ -1,6 +1,13 @@
 {
  "all": [
   {
+   "v": "17.8",
+   "d": "2027-01-02",
+   "t": "No more doubled names on artist photos, Follow stays on the screen, and swipe up only works along the very edge.",
+   "n": "- Names in photos: when an artist's name is already written in their photo, no title goes over it. Your phone reads the photo itself and remembers the answer.\n- Hide the name: the three dots on an artist's page have \"Hide the name here\" for any photo it misses. The same row brings it back.\n- Follow button: it no longer slides off the left side of the page. The glass grows along with the word, and the heart stays where it is.\n- Swipe up for the player: on the side it's now only a thin strip along the very right edge. Swiping on the mini player is the same as before.\n- Messages: \"Added to Your Library\" and others like it have a solid dark background, so you can read them over a list.\n- Mini player lyrics: a line that's on its way out no longer runs over the song's name.",
+   "s": "381b092ec6d21f8905761fe130b74e1c7b2349cacd4e80a70011a6065f7191bc"
+  },
+  {
    "v": "17.7",
    "d": "2027-01-02",
    "t": "the back arrow on artist pages is back at the top.",
